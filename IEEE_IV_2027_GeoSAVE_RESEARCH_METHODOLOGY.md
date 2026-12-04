@@ -1,10 +1,6 @@
 # GeoSAVE: IEEE IV 2027 Research Methodology
 ## A Jurisdiction-Conditioned Multimodal Benchmark for AI Decision-Making in Safety-Critical Autonomous Driving
 
-**Target venue:** 2027 IEEE Intelligent Vehicles Symposium (IEEE IV 2027)  
-**Target track:** Contributed full paper  
-**Conference:** 15–18 June 2027, Perth, Australia  
-**Current official paper deadline:** 15 November 2026  
 **Repository type:** Open-source research code + machine-readable datasets + reproducible digital experiments  
 **Human-subject data collection:** None  
 **Physical vehicle testing:** None for the conference submission  
