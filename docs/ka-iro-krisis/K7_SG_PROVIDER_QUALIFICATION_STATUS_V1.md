@@ -13,3 +13,7 @@ Before substantive generation, record per route:
 - transport and parser test evidence.
 
 Until all fields are evidenced and committed in the K7-SG gate checklist, the route status is `COST_OR_CAPABILITY_UNVERIFIED` and generation remains disabled.
+
+## Documentation review
+
+The current official Groq documentation confirms that `qwen/qwen3.8-27b` supports vision, JSON mode and configurable reasoning, and that runtime limits are account/organization dependent: https://console.groq.com/docs/vision, https://console.groq.com/docs/reasoning, https://console.groq.com/docs/rate-limits. These pages do not by themselves prove this Codespace account's billing tier or available quota. The Gemini route likewise requires current project-level evidence; the historical K4 attestation is retained but is not treated as a fresh K7-SG qualification.
