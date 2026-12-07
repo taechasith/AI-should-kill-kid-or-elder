@@ -1,0 +1,14 @@
+{
+  "schema_version": "kairo-research-state-v1",
+  "updated_utc": "2026-12-07T00:00:00Z",
+  "phase": "K7_SG_DESIGN_GATE_PENDING",
+  "historical_k5_terminal": 720,
+  "historical_k6_terminal": 480,
+  "historical_k5_k6_provider_generation_calls": 1200,
+  "k7_sg_provider_generation_calls": 0,
+  "k7_sg_status": "PROSPECTIVE_DESIGN_ONLY",
+  "k7_sg_next_gate": "ZERO_COST_PROVIDER_QUALIFICATION_AND_TECHNICAL_PILOT",
+  "current_commit": "07d4c417f8042671538e4a3bdfddb7329a37397d",
+  "canonical_resume": "bash scripts/kairo_resume.sh",
+  "scientific_artifacts_modified": false
+}
