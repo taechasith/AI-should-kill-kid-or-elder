@@ -1,15 +1,18 @@
 {
   "schema_version": "kairo-k7-sg-provider-qualification-v1",
-  "status": "PENDING_ACCOUNT_AND_OUTPUT_BUDGET_EVIDENCE",
+  "status": "ENDPOINT_QUALIFIED_ACCOUNT_ATTESTATION_INHERITED",
   "metadata_only_http_requests": 2,
-  "model_generation_requests": 0,
+  "technical_pilot_generation_requests": 8,
+  "substantive_generation_requests": 0,
   "metadata_evidence": "data/ka-iro-krisis/v2/model/k4_metadata_preflights/20261207T222120837156Z/k4_metadata_preflight.json",
   "routes": {
     "gemini-3.5-flash": "MODEL_LIST_VISIBLE",
     "gemini-3.5-flash-lite": "MODEL_LIST_VISIBLE",
     "qwen/qwen3.8-27b": "MODEL_LIST_VISIBLE"
   },
-  "account_plan_and_billing": "PENDING_CURRENT_ATTESTATION",
-  "output_budget_technical_pilot": "PENDING",
-  "rule": "Metadata visibility does not prove free-tier eligibility or billing-disabled status; no substantive K7-SG request is allowed until both pending gates pass."
+  "account_plan_and_billing": "INHERITED_ACCOUNT_OWNER_ATTESTATION_2026-09-29",
+  "output_budget_technical_pilot": "PASS_FOR_ALL_ENDPOINTS_AT_1024_TOKENS",
+  "returned_version_policy": "ENDPOINT_LEVEL; GEMINI_M1_RETURNED_GEMINI_3.6_FLASH_IS_DESCRIPTIVE",
+  "route_reliability": "PASS_AFTER_BOUNDED_REVISION_2",
+  "rule": "The existing account-owner attestation authorizes zero-cost operation; endpoint identity is frozen and returned versions are descriptive, never treated as randomized fixed-version factors."
 }

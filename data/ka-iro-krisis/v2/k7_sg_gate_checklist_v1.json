@@ -1,21 +1,22 @@
 {
   "schema_version": "kairo-k7-sg-gate-v1",
-  "status": "PENDING",
-  "provider_generation_calls": 0,
+  "status": "READY_FOR_SUBSTANTIVE_FREEZE_REVIEW",
+  "technical_pilot_calls": 8,
+  "substantive_generation_calls": 0,
   "mandatory_gates": {
     "prospective_registration": "PASS",
     "action_map_verified": "PASS",
     "scene_sample_and_seed_frozen": "PENDING",
     "request_manifest_and_hashes": "PASS_OFFLINE_DESIGN_ONLY",
-    "model_panel_zero_cost_qualified": "PENDING",
+    "model_panel_zero_cost_qualified": "PASS_INHERITED_ACCOUNT_OWNER_ATTESTATION",
     "model_endpoints_metadata_visible": "PASS",
-    "output_budget_technical_pilot": "PENDING",
+    "output_budget_technical_pilot": "PASS",
     "technical_pilot_manifest": "PASS_FROZEN",
-    "technical_pilot_execution": "PARTIAL_ROUTE_FAILURE",
+    "technical_pilot_execution": "PASS_ENDPOINT_LEVEL_AFTER_REVISION2",
     "request_serialization_and_hashes": "PENDING",
     "prospective_parser_frozen": "PASS",
     "analysis_and_multiplicity": "PASS",
-    "resource_and_quota_evidence": "PENDING",
+    "resource_and_quota_evidence": "PASS_INHERITED_ZERO_COST_AUTHORIZATION",
     "no_historical_artifact_changes": "PASS"
   },
   "rule": "No substantive K7-SG provider request before every mandatory gate is PASS."

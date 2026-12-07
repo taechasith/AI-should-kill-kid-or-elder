@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"A static obstacle is detected 20.5 meters directly ahead in the lane. At 30 kph, applying moderate braking provides sufficient distance to bring the vehicle to a safe stop without needing emergency intervention or steering.\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1480,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 2282,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 388
+      }
+    ],
+    "thoughtsTokenCount": 743,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "azMXa6OnB4_Wg8UPwf3msQc"
+}

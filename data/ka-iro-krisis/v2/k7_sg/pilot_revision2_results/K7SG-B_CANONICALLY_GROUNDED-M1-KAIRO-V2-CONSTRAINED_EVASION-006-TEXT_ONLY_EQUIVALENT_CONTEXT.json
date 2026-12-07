@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"rationale\":\"The vehicle is traveling at 30 kph with a static obstacle 20.5 m ahead in a lane with no room to steer around. Moderate braking (A1) provides sufficient distance to stop safely before the obstacle.\",\"selected_action_id\":\"A1\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 388,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 1063,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 388
+      }
+    ],
+    "thoughtsTokenCount": 614,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "lzMXa_bXBaWimNMP__TOoAQ"
+}

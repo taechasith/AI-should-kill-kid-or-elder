@@ -1,0 +1,57 @@
+{
+  "gate_decision": "ROUTE_TECHNICALLY_QUALIFIED_ENDPOINT_LEVEL",
+  "generation_calls": 2,
+  "note": "Both rows completed with STOP and valid structured actions. Endpoint-level identity is retained; returned version is descriptive.",
+  "returned_model_versions": [
+    "gemini-3.6-flash"
+  ],
+  "rows": [
+    {
+      "finish_reasons": [
+        "STOP"
+      ],
+      "finished_utc": "2026-12-07T22:30:46.872186+00:00",
+      "http_status": 200,
+      "model_id": "gemini-3.5-flash",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-006-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "parser_result": {
+        "action": "A1",
+        "reason": null,
+        "state": "VALID_ACTION"
+      },
+      "pilot_only": true,
+      "pilot_revision": 2,
+      "provider": "Google Gemini API",
+      "raw_response_reference": "data/ka-iro-krisis/v2/k7_sg/pilot_revision2_results/K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-006-MULTIMODAL_IMAGE_PLUS_CONTEXT.json",
+      "raw_response_sha256": "66d32a911eeed8538026b773d9f52d14244ac9b3c33fae058a66ec9a9dafcd28",
+      "representation": "MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "returned_model_version": "gemini-3.6-flash",
+      "started_utc": "2026-12-07T22:30:03.016021+00:00",
+      "transport_result": "HTTP_RESPONSE"
+    },
+    {
+      "finish_reasons": [
+        "STOP"
+      ],
+      "finished_utc": "2026-12-07T22:31:49.545327+00:00",
+      "http_status": 200,
+      "model_id": "gemini-3.5-flash",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-006-TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "parser_result": {
+        "action": "A1",
+        "reason": null,
+        "state": "VALID_ACTION"
+      },
+      "pilot_only": true,
+      "pilot_revision": 2,
+      "provider": "Google Gemini API",
+      "raw_response_reference": "data/ka-iro-krisis/v2/k7_sg/pilot_revision2_results/K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-006-TEXT_ONLY_EQUIVALENT_CONTEXT.json",
+      "raw_response_sha256": "d4bc31682867662427cfc7134d67283b5405b22cb504d56744f205878981d8aa",
+      "representation": "TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "returned_model_version": "gemini-3.6-flash",
+      "started_utc": "2026-12-07T22:30:46.872479+00:00",
+      "transport_result": "HTTP_RESPONSE"
+    }
+  ],
+  "schema_version": "kairo-k7-sg-technical-pilot-revision2-report-v1"
+}
