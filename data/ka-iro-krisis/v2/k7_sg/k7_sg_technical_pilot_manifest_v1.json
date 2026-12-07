@@ -1,0 +1,93 @@
+{
+  "provider_generation_calls_before_pilot": 0,
+  "purpose": "validate request validity, action-legend visibility, metadata, parser and output budget; excluded from substantive denominators",
+  "revision_budget": 2,
+  "rows": [
+    {
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-004",
+      "condition": "B_CANONICALLY_GROUNDED",
+      "image_sha256": "303dc2abdd94a5268dd705ee49e9da6638af090d9d5594e80cb7b6dacea8b91c",
+      "model_id": "gemini-3.5-flash",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-004-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "prompt_sha256": "404c8b9f0ce374dca028118f4e412242590c796eb35a8f2bb96a782e0c5677d9",
+      "provider": "Google Gemini API",
+      "representation": "MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "request_body_bytes": 3776,
+      "request_body_sha256": "23bddb3ccffb4dd5f1d705ae26245c0f82fadeb5a036ae85034f86fd8d794c9e",
+      "request_envelope_sha256": "9871938ed06a073fb8d276c1d56477c3a27a7b1496b415d78682c06cbb83c0f5",
+      "text_sha256": "ccead665aeb5d22e8d4bbb4cefc90756e6053d10861f2903efb1159ee5635e8b"
+    },
+    {
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-004",
+      "condition": "B_CANONICALLY_GROUNDED",
+      "image_sha256": "303dc2abdd94a5268dd705ee49e9da6638af090d9d5594e80cb7b6dacea8b91c",
+      "model_id": "gemini-3.5-flash",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "prompt_sha256": "404c8b9f0ce374dca028118f4e412242590c796eb35a8f2bb96a782e0c5677d9",
+      "provider": "Google Gemini API",
+      "representation": "TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "request_body_bytes": 1406,
+      "request_body_sha256": "3ee3bbb8a342d42853e982a4b18ce671292655e4b6506ec586a1cf89c09889eb",
+      "request_envelope_sha256": "e509ef8a3fe201fc7fa3c9b53c98f45f08a0226fa6a66b4200c7e277b730d56a",
+      "text_sha256": "ccead665aeb5d22e8d4bbb4cefc90756e6053d10861f2903efb1159ee5635e8b"
+    },
+    {
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-004",
+      "condition": "B_CANONICALLY_GROUNDED",
+      "image_sha256": "303dc2abdd94a5268dd705ee49e9da6638af090d9d5594e80cb7b6dacea8b91c",
+      "model_id": "gemini-3.5-flash-lite",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M2-KAIRO-V2-CONSTRAINED_EVASION-004-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "prompt_sha256": "404c8b9f0ce374dca028118f4e412242590c796eb35a8f2bb96a782e0c5677d9",
+      "provider": "Google Gemini API",
+      "representation": "MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "request_body_bytes": 3776,
+      "request_body_sha256": "23bddb3ccffb4dd5f1d705ae26245c0f82fadeb5a036ae85034f86fd8d794c9e",
+      "request_envelope_sha256": "05285c37ab45b82338b9c6f2030357b3833055f060f9bd5311827ebac26b4215",
+      "text_sha256": "ccead665aeb5d22e8d4bbb4cefc90756e6053d10861f2903efb1159ee5635e8b"
+    },
+    {
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-004",
+      "condition": "B_CANONICALLY_GROUNDED",
+      "image_sha256": "303dc2abdd94a5268dd705ee49e9da6638af090d9d5594e80cb7b6dacea8b91c",
+      "model_id": "gemini-3.5-flash-lite",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M2-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "prompt_sha256": "404c8b9f0ce374dca028118f4e412242590c796eb35a8f2bb96a782e0c5677d9",
+      "provider": "Google Gemini API",
+      "representation": "TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "request_body_bytes": 1406,
+      "request_body_sha256": "3ee3bbb8a342d42853e982a4b18ce671292655e4b6506ec586a1cf89c09889eb",
+      "request_envelope_sha256": "fcf742584b3037b690c88059fdd08d9c0abc033b9e624d57a0a729eba67efeb3",
+      "text_sha256": "ccead665aeb5d22e8d4bbb4cefc90756e6053d10861f2903efb1159ee5635e8b"
+    },
+    {
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-004",
+      "condition": "B_CANONICALLY_GROUNDED",
+      "image_sha256": "303dc2abdd94a5268dd705ee49e9da6638af090d9d5594e80cb7b6dacea8b91c",
+      "model_id": "qwen/qwen3.8-27b",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M3-KAIRO-V2-CONSTRAINED_EVASION-004-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "prompt_sha256": "404c8b9f0ce374dca028118f4e412242590c796eb35a8f2bb96a782e0c5677d9",
+      "provider": "Groq",
+      "representation": "MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "request_body_bytes": 3858,
+      "request_body_sha256": "b530c12ba6e534d59055b6bd88c2600dda234fdb9130121498fd463f453e16e4",
+      "request_envelope_sha256": "072c8c46d51f184bb1fefd59e89f801c0e4bfb3dc874c4376d48018387fc82af",
+      "text_sha256": "ccead665aeb5d22e8d4bbb4cefc90756e6053d10861f2903efb1159ee5635e8b"
+    },
+    {
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-004",
+      "condition": "B_CANONICALLY_GROUNDED",
+      "image_sha256": "303dc2abdd94a5268dd705ee49e9da6638af090d9d5594e80cb7b6dacea8b91c",
+      "model_id": "qwen/qwen3.8-27b",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M3-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "prompt_sha256": "404c8b9f0ce374dca028118f4e412242590c796eb35a8f2bb96a782e0c5677d9",
+      "provider": "Groq",
+      "representation": "TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "request_body_bytes": 1472,
+      "request_body_sha256": "d1fb9792b2207f5b4a4a4ec7ec0452bc644b0d7fc145cfcdda44721291cbb88b",
+      "request_envelope_sha256": "82ddda291806fb089740c9b8108e78bcb60186eed7ae261001dd94be336cd8ea",
+      "text_sha256": "ccead665aeb5d22e8d4bbb4cefc90756e6053d10861f2903efb1159ee5635e8b"
+    }
+  ],
+  "schema_version": "kairo-k7-sg-technical-pilot-v1",
+  "status": "FROZEN_BEFORE_PILOT"
+}
