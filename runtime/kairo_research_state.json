@@ -7,8 +7,9 @@
   "historical_k5_k6_provider_generation_calls": 1200,
   "k7_sg_provider_generation_calls": 0,
   "k7_sg_status": "PROSPECTIVE_DESIGN_ONLY",
-  "k7_sg_next_gate": "ZERO_COST_PROVIDER_QUALIFICATION_AND_TECHNICAL_PILOT",
-  "current_commit": "07d4c417f8042671538e4a3bdfddb7329a37397d",
+  "k7_sg_next_gate": "CURRENT_ACCOUNT_BILLING_ATTESTATION_AND_OUTPUT_BUDGET_TECHNICAL_PILOT",
+  "k7_sg_manifest_rows": 1296,
+  "current_commit": "d7889331ff216144843b6f662585839eb3d3beda",
   "canonical_resume": "bash scripts/kairo_resume.sh",
   "scientific_artifacts_modified": false
 }
