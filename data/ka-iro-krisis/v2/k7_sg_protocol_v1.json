@@ -51,7 +51,7 @@
   "scene_design_artifact": "data/ka-iro-krisis/v2/k7_sg_scene_design_v1.json",
   "scene_design_sha256": "6e98264ab48ca11426578ff78d27160f0de51b0e2460c9b9331fc700af637bf6",
   "request_manifest_artifact": "data/ka-iro-krisis/v2/k7_sg/k7_sg_request_manifest_v2.json",
-  "request_manifest_sha256": "46655dadd4f7d39cee8a693114d3e76ea032399f1674c2a9daaa177c6a4b6cee",
+  "request_manifest_sha256": "aea50ef45237f319594e7e1398889df0eae0faeaa6de31fa0f86738c66637c01",
   "model_identity_policy": "endpoint-level frozen identity; returned model versions are descriptive and secondary",
   "schema_version": "kairo-k7-sg-protocol-v1",
   "status": "PROSPECTIVE_DESIGN_GATE_READY_FOR_SUBSTANTIVE_EXECUTION",

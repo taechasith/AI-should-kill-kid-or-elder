@@ -18,4 +18,5 @@ def test_sg_design_is_balanced_and_not_started():
     assert len({r['scenario_family'] for r in d['rows']})==12
     assert all(sum(x['scenario_family']==r['scenario_family'] for x in d['rows'])==6 for r in d['rows'])
     gate=json.loads((ROOT/'data/ka-iro-krisis/v2/k7_sg_gate_checklist_v1.json').read_text())
-    assert gate['status']=='PENDING' and gate['provider_generation_calls']==0
+    assert gate['status'] in {'PENDING', 'READY_FOR_SUBSTANTIVE_FREEZE_REVIEW', 'READY_FOR_SUBSTANTIVE_EXECUTION'}
+    assert gate.get('substantive_generation_calls', gate.get('provider_generation_calls', 0))==0

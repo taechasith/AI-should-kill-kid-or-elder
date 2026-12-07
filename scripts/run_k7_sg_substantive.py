@@ -27,13 +27,15 @@ def main():
    attempted+=1
    if args.limit and attempted>=args.limit: break
    continue
-  current=verify(row); ordinal=ledger.start({**row,'phase':'K7SG'})
-  if ordinal is None: continue
-  status,raw,hdr,transport=dispatch_once(current['endpoint'],authenticated_headers(row['provider']),current['request_body'])
-  rec=ledger.finalize({**row,'phase':'K7SG'},ordinal,status,raw,hdr,transport); attempted+=1
-  state=ledger.state(row['observation_id']).get('state')
-  print(json.dumps({'observation_id':row['observation_id'],'attempt':ordinal,'http_status':status,'transport':transport,'state':state}),flush=True)
-  if state in {'AMBIGUOUS_TRANSPORT_OUTCOME','QUOTA_DEFERRED'}: break
-  if args.limit and attempted>=args.limit: break
+  current=verify(row)
+  while not ledger.terminal(row['observation_id']):
+   ordinal=ledger.start({**row,'phase':'K7SG'})
+   if ordinal is None: break
+   status,raw,hdr,transport=dispatch_once(current['endpoint'],authenticated_headers(row['provider']),current['request_body'])
+   ledger.finalize({**row,'phase':'K7SG'},ordinal,status,raw,hdr,transport); attempted+=1
+   state=ledger.state(row['observation_id']).get('state')
+   print(json.dumps({'observation_id':row['observation_id'],'attempt':ordinal,'http_status':status,'transport':transport,'state':state}),flush=True)
+   if state in {'AMBIGUOUS_TRANSPORT_OUTCOME','QUOTA_DEFERRED'}: return
+   if args.limit and attempted>=args.limit: return
  print(json.dumps({'planned':len(rows),'attempt_dispatches':attempted,'terminal':sum(ledger.terminal(r['observation_id']) for r in rows),'substantive_generation_calls':attempted,'dry_run':args.dry_run}),flush=True)
 if __name__=='__main__': main()
