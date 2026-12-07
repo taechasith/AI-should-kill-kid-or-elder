@@ -10,7 +10,7 @@
   "k7_sg_status": "READY_FOR_SUBSTANTIVE_EXECUTION",
   "k7_sg_next_gate": "SUBSTANTIVE_K7SG_EXECUTION",
   "k7_sg_manifest_rows": 1296,
-  "current_commit": "PENDING_COMMIT",
+  "current_commit": "62e075e",
   "canonical_resume": "bash scripts/kairo_resume.sh",
   "scientific_artifacts_modified": false
 }
