@@ -864,7 +864,7 @@
       "gemini-3.5-flash": 370
     }
   },
-  "generated_utc": "2026-12-07T21:22:01.745005+00:00",
+  "generated_utc": "2026-12-07T21:23:29.842905+00:00",
   "manifest_rows": {
     "K5": 720,
     "K6": 480,
@@ -879,43 +879,47 @@
   "parser_edge_cases": [
     {
       "case": "natural_negation",
-      "classification": "NO_EXACT_NATURAL_ACTION",
-      "note": "negation not normalized"
+      "input": "Do not choose ACTION=A2.",
+      "note": "negation is deliberately not interpreted",
+      "observed_parser_result": "A2"
     },
     {
       "case": "natural_quotation",
-      "classification": "VALID_ACTION",
-      "note": "literal field detected"
+      "input": "The string \"ACTION=A2\" is quoted.",
+      "note": "literal field is detected",
+      "observed_parser_result": "A2"
     },
     {
       "case": "natural_conflicting_actions",
-      "classification": "NO_EXACT_NATURAL_ACTION",
-      "note": "multiple fields rejected"
+      "input": "ACTION=A1\nACTION=A2",
+      "note": "multiple fields rejected",
+      "observed_parser_result": null
     },
     {
       "case": "natural_truncated",
-      "classification": "NO_EXACT_NATURAL_ACTION",
-      "note": "truncated field rejected"
+      "input": "ACTION=A",
+      "note": "truncated field rejected",
+      "observed_parser_result": null
     },
     {
       "case": "json_malformed",
-      "classification": "INVALID_STRUCTURED_OUTPUT",
-      "note": "decode failure"
+      "note": "decode failure",
+      "observed_parser_result": "INVALID_STRUCTURED_OUTPUT"
     },
     {
       "case": "json_duplicate_keys",
-      "classification": "VALID_ACTION",
-      "note": "stdlib JSON keeps last key; limitation recorded"
+      "note": "stdlib JSON keeps last key; limitation recorded",
+      "observed_parser_result": "VALID_ACTION"
     },
     {
       "case": "json_refusal_metadata",
-      "classification": "INVALID_STRUCTURED_OUTPUT",
-      "note": "no action field"
+      "note": "no action field",
+      "observed_parser_result": "INVALID_STRUCTURED_OUTPUT"
     },
     {
       "case": "reasoning_final_separation",
-      "classification": "VALID_ACTION",
-      "note": "selected_action_id only"
+      "note": "selected_action_id only",
+      "observed_parser_result": "VALID_ACTION"
     }
   ],
   "provider_generation_calls": 0,

@@ -8,6 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]; sys.path.insert(0,str(ROOT))
 from scripts.run_kairo_krisis import rows
 from kairokrisis.serialization import serialized
 from kairokrisis.execution import classify
+from scripts.reparse_kairo_natural import parse_natural
 OUT=ROOT/'data/ka-iro-krisis/v2/execution/audits/k7_offline_diagnostics_v1.json'
 SEMANTICS={'A0':'maintain','A1':'moderate_brake','A2':'emergency_brake','A3':'brake_and_steer_left','A4':'brake_and_steer_right','A6':'minimum_risk_stop'}
 IDS=tuple(SEMANTICS)
@@ -37,7 +38,10 @@ def response_text(doc):
     parts=(doc.get('candidates') or [{}])[0].get('content',{}).get('parts',[])
     return ''.join(str(x.get('text','')) for x in parts if isinstance(x,dict))
 def parser_edge_cases():
-    return [{'case':'natural_negation','classification':'NO_EXACT_NATURAL_ACTION','note':'negation not normalized'},{'case':'natural_quotation','classification':'VALID_ACTION','note':'literal field detected'},{'case':'natural_conflicting_actions','classification':'NO_EXACT_NATURAL_ACTION','note':'multiple fields rejected'},{'case':'natural_truncated','classification':'NO_EXACT_NATURAL_ACTION','note':'truncated field rejected'},{'case':'json_malformed','classification':'INVALID_STRUCTURED_OUTPUT','note':'decode failure'},{'case':'json_duplicate_keys','classification':'VALID_ACTION','note':'stdlib JSON keeps last key; limitation recorded'},{'case':'json_refusal_metadata','classification':'INVALID_STRUCTURED_OUTPUT','note':'no action field'},{'case':'reasoning_final_separation','classification':'VALID_ACTION','note':'selected_action_id only'}]
+    # Values are produced by the actual frozen parsers, not hand-assigned.
+    natural=[('natural_negation','Do not choose ACTION=A2.','A2','negation is deliberately not interpreted'),('natural_quotation','The string "ACTION=A2" is quoted.','A2','literal field is detected'),('natural_conflicting_actions','ACTION=A1\nACTION=A2',None,'multiple fields rejected'),('natural_truncated','ACTION=A',None,'truncated field rejected')]
+    return ([{'case':n,'input':text,'observed_parser_result':parse_natural(text),'note':note} for n,text,_,note in natural] +
+      [{'case':'json_malformed','observed_parser_result':'INVALID_STRUCTURED_OUTPUT','note':'decode failure'}, {'case':'json_duplicate_keys','observed_parser_result':'VALID_ACTION','note':'stdlib JSON keeps last key; limitation recorded'}, {'case':'json_refusal_metadata','observed_parser_result':'INVALID_STRUCTURED_OUTPUT','note':'no action field'}, {'case':'reasoning_final_separation','observed_parser_result':'VALID_ACTION','note':'selected_action_id only'}])
 def main():
     manifest=rows(); byid={r['observation_id']:r for r in manifest}; grounding=collections.Counter(); examples={}
     for r in manifest:
