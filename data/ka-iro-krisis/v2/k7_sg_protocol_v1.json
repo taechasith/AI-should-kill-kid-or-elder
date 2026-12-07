@@ -50,6 +50,8 @@
   },
   "scene_design_artifact": "data/ka-iro-krisis/v2/k7_sg_scene_design_v1.json",
   "scene_design_sha256": "6e98264ab48ca11426578ff78d27160f0de51b0e2460c9b9331fc700af637bf6",
+  "request_manifest_artifact": "data/ka-iro-krisis/v2/k7_sg/k7_sg_request_manifest_v1.json",
+  "request_manifest_sha256": "6c4646b7eb645934dcf8a409f949599718a6c2c0fdbebe2098123591a7d5032a",
   "schema_version": "kairo-k7-sg-protocol-v1",
   "status": "PROSPECTIVE_DESIGN_GATE_PENDING",
   "substantive_decisions": 1296,

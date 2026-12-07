@@ -1,0 +1,58 @@
+{
+  "account_plan_and_billing": "NOT_INFERRED_BY_METADATA_PROBE",
+  "all_target_models_listed": true,
+  "gate": "K4",
+  "metadata_http_requests_made": 2,
+  "model_generation_requests_made": 0,
+  "next_required_evidence": "Record current non-secret account-plan and billing-disabled attestation before freezing K4 or sending a generation request.",
+  "project_id": "ka-iro-krisis-v2",
+  "providers": [
+    {
+      "credential_environment": "GEMINI_API_KEY",
+      "credential_present": true,
+      "endpoint_purpose": "model-list metadata only",
+      "http_status": 200,
+      "metadata_http_requests_made": 1,
+      "model_generation_requests_made": 0,
+      "probe_status": "MODEL_LIST_VISIBLE",
+      "provider": "Google Gemini API",
+      "raw_response_reference": "data/ka-iro-krisis/v2/model/k4_metadata_preflights/20261207T222120837156Z/gemini_model_list_raw.json",
+      "raw_response_sha256": "cf452accbe43096ce3e30dc36cb7f7a434e98ef9777ec025ae3df2698ff9f427",
+      "sanitized_rate_limit_headers": {},
+      "target_models": [
+        {
+          "listed": true,
+          "model_id": "gemini-3.5-flash"
+        },
+        {
+          "listed": true,
+          "model_id": "gemini-3.5-flash-lite"
+        }
+      ]
+    },
+    {
+      "credential_environment": "GROQ_API_KEY",
+      "credential_present": true,
+      "endpoint_purpose": "model-list metadata only",
+      "http_status": 200,
+      "metadata_http_requests_made": 1,
+      "model_generation_requests_made": 0,
+      "probe_status": "MODEL_LIST_VISIBLE",
+      "provider": "Groq",
+      "raw_response_reference": "data/ka-iro-krisis/v2/model/k4_metadata_preflights/20261207T222120837156Z/groq_model_list_raw.json",
+      "raw_response_sha256": "057e1987b5946373b46e9f894788808f0ef1f2c9d58b078aaec4855e8e2be68e",
+      "sanitized_rate_limit_headers": {},
+      "target_models": [
+        {
+          "listed": true,
+          "model_id": "qwen/qwen3.8-27b"
+        }
+      ]
+    }
+  ],
+  "purpose": "authenticated metadata-only exact-model availability probe; no inference request",
+  "runtime_commit": "0c2875af6592c0e377d0409871058320cd2ea457",
+  "schema_version": "ka-iro-krisis-v2-k4-metadata-preflight-v1",
+  "script_sha256": "abbd603c7bcd731372573ae04a39926bfb61f107cc0a2834b856f45b6f099b9b",
+  "verification_timestamp_utc": "2026-12-07T22:21:20.837156+00:00"
+}

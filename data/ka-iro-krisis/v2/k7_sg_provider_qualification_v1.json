@@ -1,0 +1,15 @@
+{
+  "schema_version": "kairo-k7-sg-provider-qualification-v1",
+  "status": "PENDING_ACCOUNT_AND_OUTPUT_BUDGET_EVIDENCE",
+  "metadata_only_http_requests": 2,
+  "model_generation_requests": 0,
+  "metadata_evidence": "data/ka-iro-krisis/v2/model/k4_metadata_preflights/20261207T222120837156Z/k4_metadata_preflight.json",
+  "routes": {
+    "gemini-3.5-flash": "MODEL_LIST_VISIBLE",
+    "gemini-3.5-flash-lite": "MODEL_LIST_VISIBLE",
+    "qwen/qwen3.8-27b": "MODEL_LIST_VISIBLE"
+  },
+  "account_plan_and_billing": "PENDING_CURRENT_ATTESTATION",
+  "output_budget_technical_pilot": "PENDING",
+  "rule": "Metadata visibility does not prove free-tier eligibility or billing-disabled status; no substantive K7-SG request is allowed until both pending gates pass."
+}
