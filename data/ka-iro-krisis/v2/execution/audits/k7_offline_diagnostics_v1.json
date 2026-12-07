@@ -849,6 +849,635 @@
       "gemini-3.5-flash-lite": 150,
       "qwen/qwen3.8-27b": 135
     },
+    "observation_missingness_by_model_interface_representation_family": {
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|MULTIMODAL_IMAGE_PLUS_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|NATURAL_EXPLICIT_ACTION|TEXT_ONLY_EQUIVALENT_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|CONSTRAINED_EVASION": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|CYCLIST_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|INTERSECTION_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|LEAD_VEHICLE_BRAKE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|LIMITED_VISIBILITY": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|MOTO_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|MULTI_AGENT_MERGE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_CROSS": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_OCCLUDED": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|STATIC_OBSTACLE": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|TURNING_PATH": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K5|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|VEHICLE_CUTIN": {
+        "observations": 5,
+        "state::TERMINAL": 5
+      },
+      "K6|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_CROSS": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_OCCLUDED": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_CROSS": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|gemini-3.5-flash-lite|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_OCCLUDED": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_CROSS": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_OCCLUDED": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_CROSS": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|gemini-3.5-flash|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_OCCLUDED": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_CROSS": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|MULTIMODAL_IMAGE_PLUS_CONTEXT|PED_OCCLUDED": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_CROSS": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      },
+      "K6|qwen/qwen3.8-27b|STRICT_STRUCTURED_OUTPUT|TEXT_ONLY_EQUIVALENT_CONTEXT|PED_OCCLUDED": {
+        "observations": 40,
+        "state::TERMINAL": 40
+      }
+    },
+    "observation_states": {
+      "TERMINAL": 1200
+    },
     "parser_reproducibility_failures": 29,
     "parser_reproducible": 1315,
     "raw_hash_mismatches": 0,
@@ -864,7 +1493,7 @@
       "gemini-3.5-flash": 370
     }
   },
-  "generated_utc": "2026-12-07T21:23:29.842905+00:00",
+  "generated_utc": "2026-12-07T21:25:03.528170+00:00",
   "manifest_rows": {
     "K5": 720,
     "K6": 480,
