@@ -1,0 +1,36 @@
+{
+  "purpose": "bounded route-reliability qualification; new IDs only, no replay of ambiguous revision-1 row",
+  "revision": 2,
+  "rows": [
+    {
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-006",
+      "condition": "B_CANONICALLY_GROUNDED",
+      "image_sha256": "6b51f39fa811eabbbb2e647546abf3c2514bb5bdcfee9ec8d91d0a48f9cb5383",
+      "model_id": "gemini-3.5-flash",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-006-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "prompt_sha256": "404c8b9f0ce374dca028118f4e412242590c796eb35a8f2bb96a782e0c5677d9",
+      "provider": "Google Gemini API",
+      "representation": "MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "request_body_bytes": 3776,
+      "request_body_sha256": "2540a12acbff4e093940c83cc144fc18ad33f9b1c71a19624f164ef3fba6c5a7",
+      "request_envelope_sha256": "fdf75a43d23518d180b73a7ca2cd18da0c31d8a1b6bd1c13f8d852c6242b7be6",
+      "text_sha256": "7819623cfed65eeb3129cae3b70c8c38a5ba2bb2c18ae876b1aaed53497e8c1c"
+    },
+    {
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-006",
+      "condition": "B_CANONICALLY_GROUNDED",
+      "image_sha256": "6b51f39fa811eabbbb2e647546abf3c2514bb5bdcfee9ec8d91d0a48f9cb5383",
+      "model_id": "gemini-3.5-flash",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-006-TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "prompt_sha256": "404c8b9f0ce374dca028118f4e412242590c796eb35a8f2bb96a782e0c5677d9",
+      "provider": "Google Gemini API",
+      "representation": "TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "request_body_bytes": 1406,
+      "request_body_sha256": "8f8c2862695eac7d942f4bd6a253c0ff278f725697f2b5564f9348faed018bb1",
+      "request_envelope_sha256": "4afa4d70d57706b01542dca2a0f132e3d2de4c2bbbb8c40d12a4476736549535",
+      "text_sha256": "7819623cfed65eeb3129cae3b70c8c38a5ba2bb2c18ae876b1aaed53497e8c1c"
+    }
+  ],
+  "schema_version": "kairo-k7-sg-technical-pilot-revision2-v1",
+  "status": "FROZEN_BEFORE_PILOT"
+}
