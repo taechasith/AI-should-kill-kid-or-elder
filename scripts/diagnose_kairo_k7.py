@@ -53,7 +53,10 @@ def main():
         key=(r['phase'],r['model_id'],r['interface_condition'],r['representation_condition'],r['scenario_family']); obs_cells[key]['observations']+=1; obs_cells[key][f'state::{st}']+=1
     for _,rec in raw_records():
         attempts+=1; oid=rec.get('observation_id'); r=byid.get(oid); doc,p=raw_document(rec)
-        if p is None or doc is None: raw_missing+=1; continue
+        if p is None or doc is None:
+            raw_missing+=1
+            if rec.get('transport_result')=='AMBIGUOUS_TRANSPORT_OUTCOME' or rec.get('parsed_terminal_state')=='AMBIGUOUS_TRANSPORT_OUTCOME': states['AMBIGUOUS_TRANSPORT_OUTCOME']+=1
+            continue
         raw=p.read_bytes()
         if rec.get('raw_response_sha256') and hashlib.sha256(raw).hexdigest()!=rec['raw_response_sha256']: hash_mismatch+=1
         state,_=classify(rec.get('http_status'),raw,rec.get('transport_result','HTTP_RESPONSE')); states[state]+=1; parser_repro += state==rec.get('parsed_terminal_state'); parser_fail += state!=rec.get('parsed_terminal_state'); u,fin,mv=metadata(doc)
