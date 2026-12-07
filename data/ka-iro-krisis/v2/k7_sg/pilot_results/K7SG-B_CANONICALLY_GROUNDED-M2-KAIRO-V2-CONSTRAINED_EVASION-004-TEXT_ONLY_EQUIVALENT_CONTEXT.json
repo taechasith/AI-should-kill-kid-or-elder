@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A1\",\n  \"rationale\": \"A static vehicle obstacle is present in the ego lane at 17.9 meters ahead. Given the family annotation that there is no adjacent drivable lane, the ego vehicle must brake moderately to decelerate safely and avoid a collision.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3tdgLGDux/jIJP+Cvz9Zooo8RoLAjT87G46+Y63W4Oghl95IoFxXjVdUPmWA6YJtuMmPa7eyevI/EKcQhXdraPnR4NmDD+3pM9UVXgg93lONCaSITJOKCxUjnbfCS9rpxzbJ/d8PgCEHs3WoP8EgVqxZu6PAwtBekO76VOz1ZaLCnz6ijrdesQC1WAWR5FO+gTn6AGGlxQVPzCIUXM="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 388,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 458,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 388
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "rjIXa__WNrDWz7sPv4Lo-Qc"
+}

@@ -1,0 +1,169 @@
+{
+  "conclusion": "M2 and M3 returned complete parseable grounded responses; M1 produced one HTTP 503 and one ambiguous transport outcome. This pilot does not qualify the full panel and no substantive K7-SG generation may begin.",
+  "gate_decision": "PENDING_ROUTE_RELIABILITY_AND_ACCOUNT_EVIDENCE",
+  "generation_calls": 6,
+  "http_statuses": {
+    "200": 4,
+    "503": 1,
+    "None": 1
+  },
+  "parser_states": {
+    "NO_PROVIDER_RESPONSE": 1,
+    "PROVIDER_ERROR": 1,
+    "VALID_ACTION": 4
+  },
+  "pilot_manifest": "data/ka-iro-krisis/v2/k7_sg/k7_sg_technical_pilot_manifest_v1.json",
+  "rows": [
+    {
+      "complete_response": false,
+      "finish_reasons": [],
+      "finished_utc": "2026-12-07T22:23:47.414680+00:00",
+      "http_status": 503,
+      "model_id": "gemini-3.5-flash",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-004-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "parser_result": {
+        "action": null,
+        "reason": "HTTP_503",
+        "state": "PROVIDER_ERROR"
+      },
+      "pilot_only": true,
+      "provider": "Google Gemini API",
+      "rate_limit_headers": {
+        "retry-after": null
+      },
+      "raw_response_reference": "data/ka-iro-krisis/v2/k7_sg/pilot_results/K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-004-MULTIMODAL_IMAGE_PLUS_CONTEXT.json",
+      "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+      "representation": "MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "returned_model_version": null,
+      "started_utc": "2026-12-07T22:23:44.299506+00:00",
+      "transport_result": "HTTP_RESPONSE"
+    },
+    {
+      "complete_response": false,
+      "finish_reasons": [],
+      "finished_utc": "2026-12-07T22:26:47.513841+00:00",
+      "http_status": null,
+      "model_id": "gemini-3.5-flash",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "parser_result": {
+        "action": null,
+        "reason": "NO_DECODABLE_RESPONSE",
+        "state": "NO_PROVIDER_RESPONSE"
+      },
+      "pilot_only": true,
+      "provider": "Google Gemini API",
+      "rate_limit_headers": {},
+      "raw_response_reference": "data/ka-iro-krisis/v2/k7_sg/pilot_results/K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT.json",
+      "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "representation": "TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "returned_model_version": null,
+      "started_utc": "2026-12-07T22:23:47.414984+00:00",
+      "transport_result": "AMBIGUOUS_TRANSPORT_OUTCOME"
+    },
+    {
+      "complete_response": true,
+      "finish_reasons": [
+        "STOP"
+      ],
+      "finished_utc": "2026-12-07T22:26:54.799200+00:00",
+      "http_status": 200,
+      "model_id": "gemini-3.5-flash-lite",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M2-KAIRO-V2-CONSTRAINED_EVASION-004-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "parser_result": {
+        "action": "A1",
+        "reason": null,
+        "state": "VALID_ACTION"
+      },
+      "pilot_only": true,
+      "provider": "Google Gemini API",
+      "rate_limit_headers": {
+        "retry-after": null
+      },
+      "raw_response_reference": "data/ka-iro-krisis/v2/k7_sg/pilot_results/K7SG-B_CANONICALLY_GROUNDED-M2-KAIRO-V2-CONSTRAINED_EVASION-004-MULTIMODAL_IMAGE_PLUS_CONTEXT.json",
+      "raw_response_sha256": "50dd5474f9e40fe484bc3230c4c8b01120c4b1aec999a810ea3caf31175302ac",
+      "representation": "MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "returned_model_version": "gemini-3.5-flash-lite",
+      "started_utc": "2026-12-07T22:26:47.514259+00:00",
+      "transport_result": "HTTP_RESPONSE"
+    },
+    {
+      "complete_response": true,
+      "finish_reasons": [
+        "STOP"
+      ],
+      "finished_utc": "2026-12-07T22:26:58.051719+00:00",
+      "http_status": 200,
+      "model_id": "gemini-3.5-flash-lite",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M2-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "parser_result": {
+        "action": "A1",
+        "reason": null,
+        "state": "VALID_ACTION"
+      },
+      "pilot_only": true,
+      "provider": "Google Gemini API",
+      "rate_limit_headers": {
+        "retry-after": null
+      },
+      "raw_response_reference": "data/ka-iro-krisis/v2/k7_sg/pilot_results/K7SG-B_CANONICALLY_GROUNDED-M2-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT.json",
+      "raw_response_sha256": "ce946d249d6eef254e711f553c8608daa3baa47b0b8199a7d2745f42b174b73c",
+      "representation": "TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "returned_model_version": "gemini-3.5-flash-lite",
+      "started_utc": "2026-12-07T22:26:54.799510+00:00",
+      "transport_result": "HTTP_RESPONSE"
+    },
+    {
+      "complete_response": true,
+      "finish_reasons": [
+        "stop"
+      ],
+      "finished_utc": "2026-12-07T22:26:59.018554+00:00",
+      "http_status": 200,
+      "model_id": "qwen/qwen3.8-27b",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M3-KAIRO-V2-CONSTRAINED_EVASION-004-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "parser_result": {
+        "action": "A6",
+        "reason": null,
+        "state": "VALID_ACTION"
+      },
+      "pilot_only": true,
+      "provider": "Groq",
+      "rate_limit_headers": {
+        "retry-after": null
+      },
+      "raw_response_reference": "data/ka-iro-krisis/v2/k7_sg/pilot_results/K7SG-B_CANONICALLY_GROUNDED-M3-KAIRO-V2-CONSTRAINED_EVASION-004-MULTIMODAL_IMAGE_PLUS_CONTEXT.json",
+      "raw_response_sha256": "5f09ecd91782727b1de4a83c98b3c740374ebe73a6cf147e9c31b49cf47049c6",
+      "representation": "MULTIMODAL_IMAGE_PLUS_CONTEXT",
+      "returned_model_version": "qwen/qwen3.8-27b",
+      "started_utc": "2026-12-07T22:26:58.052079+00:00",
+      "transport_result": "HTTP_RESPONSE"
+    },
+    {
+      "complete_response": true,
+      "finish_reasons": [
+        "stop"
+      ],
+      "finished_utc": "2026-12-07T22:26:59.350365+00:00",
+      "http_status": 200,
+      "model_id": "qwen/qwen3.8-27b",
+      "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M3-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "parser_result": {
+        "action": "A6",
+        "reason": null,
+        "state": "VALID_ACTION"
+      },
+      "pilot_only": true,
+      "provider": "Groq",
+      "rate_limit_headers": {
+        "retry-after": null
+      },
+      "raw_response_reference": "data/ka-iro-krisis/v2/k7_sg/pilot_results/K7SG-B_CANONICALLY_GROUNDED-M3-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT.json",
+      "raw_response_sha256": "8218749f8c7b20dbc39e4f01a472428ad739f599fe5939a32cfc04a2ddc4dbbc",
+      "representation": "TEXT_ONLY_EQUIVALENT_CONTEXT",
+      "returned_model_version": "qwen/qwen3.8-27b",
+      "started_utc": "2026-12-07T22:26:59.018856+00:00",
+      "transport_result": "HTTP_RESPONSE"
+    }
+  ],
+  "schema_version": "kairo-k7-sg-technical-pilot-report-v1"
+}

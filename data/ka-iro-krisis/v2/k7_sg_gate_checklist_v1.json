@@ -10,6 +10,8 @@
     "model_panel_zero_cost_qualified": "PENDING",
     "model_endpoints_metadata_visible": "PASS",
     "output_budget_technical_pilot": "PENDING",
+    "technical_pilot_manifest": "PASS_FROZEN",
+    "technical_pilot_execution": "PARTIAL_ROUTE_FAILURE",
     "request_serialization_and_hashes": "PENDING",
     "prospective_parser_frozen": "PASS",
     "analysis_and_multiplicity": "PASS",

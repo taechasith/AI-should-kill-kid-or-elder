@@ -1,0 +1,16 @@
+{
+  "finished_utc": "2026-12-07T22:26:59.350365+00:00",
+  "http_status": 200,
+  "model_id": "qwen/qwen3.8-27b",
+  "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M3-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT",
+  "pilot_only": true,
+  "provider": "Groq",
+  "rate_limit_headers": {
+    "retry-after": null
+  },
+  "raw_response_reference": "data/ka-iro-krisis/v2/k7_sg/pilot_results/K7SG-B_CANONICALLY_GROUNDED-M3-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT.json",
+  "raw_response_sha256": "8218749f8c7b20dbc39e4f01a472428ad739f599fe5939a32cfc04a2ddc4dbbc",
+  "representation": "TEXT_ONLY_EQUIVALENT_CONTEXT",
+  "started_utc": "2026-12-07T22:26:59.018856+00:00",
+  "transport_result": "HTTP_RESPONSE"
+}

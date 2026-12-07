@@ -27,5 +27,6 @@ def main():
     raw_path=OUT/(p['observation_id']+'.json'); raw_path.write_bytes(raw)
     record={'observation_id':p['observation_id'],'provider':row['provider'],'model_id':row['model_id'],'representation':row['representation'],'started_utc':started,'finished_utc':datetime.now(timezone.utc).isoformat(),'http_status':status,'transport_result':transport,'raw_response_reference':raw_path.relative_to(ROOT).as_posix(),'raw_response_sha256':hashlib.sha256(raw).hexdigest(),'rate_limit_headers':safe,'pilot_only':True}
     (OUT/(p['observation_id']+'.record.json')).write_text(json.dumps(record,indent=2,sort_keys=True)+'\n'); results.append(record)
-  print(json.dumps({'rows':len(results),'http_statuses':{str(s):sum(x['http_status']==s for x in results) for s in sorted({x['http_status'] for x in results})},'generation_calls':len(results)}))
+  statuses={str(s):sum(x['http_status']==s for x in results) for s in sorted({x['http_status'] for x in results},key=lambda x:str(x))}
+  print(json.dumps({'rows':len(results),'http_statuses':statuses,'generation_calls':len(results)}))
 if __name__=='__main__': main()

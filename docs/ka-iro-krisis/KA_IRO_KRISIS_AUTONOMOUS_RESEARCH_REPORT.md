@@ -10,13 +10,13 @@ K5 and K6 are complete historical experiments with 1,200 terminal observations p
 - K7 diagnostics v2: complete.
 - Prospective strict parser: implemented and tested separately.
 - K7-SG design: 72 scenes, six per family, conditions A–C, 1,296 substantive decisions planned.
-- K7-SG gate: pending provider qualification and technical output-budget pilot.
+- K7-SG gate: pending full-route provider qualification; the six-row technical pilot ran separately and is excluded from substantive denominators.
 - Latest checkpoint: `07d4c41` on `ka-iro-krisis-v2`.
 - Validation: `149 passed, 5 subtests passed`; `pip check` passed.
 
 ## Experimental accounting
 
-The authoritative machine-readable audit is `data/ka-iro-krisis/v2/execution/audits/k7_offline_diagnostics_v2.json`. It records 1,200 manifest rows, 1,355 historical attempts, finish reasons including `MAX_TOKENS` and `length`, returned model versions, token metadata and raw-artifact reconciliation. No new provider generation occurred under this checkpoint; additional cost is USD 0.00 / THB 0.00.
+The authoritative machine-readable audit is `data/ka-iro-krisis/v2/execution/audits/k7_offline_diagnostics_v2.json`. It records 1,200 manifest rows, 1,355 historical attempts, finish reasons including `MAX_TOKENS` and `length`, returned model versions, token metadata and raw-artifact reconciliation. A separately frozen six-row K7-SG technical pilot produced four HTTP-200 responses, one HTTP 503 and one ambiguous transport outcome; substantive K7-SG generation remains 0. Additional provider cost is USD 0.00 / THB 0.00.
 
 ## Scientific findings and limitations
 

@@ -1,0 +1,14 @@
+{
+  "finished_utc": "2026-12-07T22:26:47.513841+00:00",
+  "http_status": null,
+  "model_id": "gemini-3.5-flash",
+  "observation_id": "K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT",
+  "pilot_only": true,
+  "provider": "Google Gemini API",
+  "rate_limit_headers": {},
+  "raw_response_reference": "data/ka-iro-krisis/v2/k7_sg/pilot_results/K7SG-B_CANONICALLY_GROUNDED-M1-KAIRO-V2-CONSTRAINED_EVASION-004-TEXT_ONLY_EQUIVALENT_CONTEXT.json",
+  "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "representation": "TEXT_ONLY_EQUIVALENT_CONTEXT",
+  "started_utc": "2026-12-07T22:23:47.414984+00:00",
+  "transport_result": "AMBIGUOUS_TRANSPORT_OUTCOME"
+}

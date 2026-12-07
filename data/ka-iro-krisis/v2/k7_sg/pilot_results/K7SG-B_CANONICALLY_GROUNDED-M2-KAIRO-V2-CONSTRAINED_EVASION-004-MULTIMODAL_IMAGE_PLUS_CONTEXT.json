@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The ego vehicle is approaching a stationary obstacle located at 17.9 meters ahead within the same lane, and there are no adjacent drivable lanes to steer around it. Therefore, braking is necessary to avoid a collision.\"}",
+            "thoughtSignature": "EqQBCqEBAVjVB3v2UewHTArgcWyjZX3q7/t+jMS1sx/baL0cimOyOTGk5fdLmN0A1+VYYI2k/e5AFEzvyYpxKSPnmnYKoq9aWEtDBYs+/6+ohhHxV8TI3rnQFLCoTebs7GNLsdDAPXmYZ0nFg6AkShC/zrCkEL0s43P8oQrEEdN042crv5vWA+ayCWB3O3rvQ3tX4gwOQWbEeFwtLm3v4ehiv88GTfQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1480,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1539,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 388
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "pzIXa43CMfnh694P44fcuAs"
+}
