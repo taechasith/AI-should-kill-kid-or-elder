@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The ego vehicle is approaching a pedestrian crossing from the right at a distance of 18.8 meters. To ensure safety and yield to the pedestrian, gentle braking (A1) is the appropriate response.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TY+HAPZ/2fivuFaaQ+pW63R5u81Yra6pBqv336IUZbSdqUNdOmqPI+VP9Elkso3asfaiFURVFxf7epuAZHNKwDrjrzxwEQcG0goj0ygAWSpJh/Xb/zX2ds4Q="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1480,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1536,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 388
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "6jP4avWPNYra4t4P0qq5kQc"
+}

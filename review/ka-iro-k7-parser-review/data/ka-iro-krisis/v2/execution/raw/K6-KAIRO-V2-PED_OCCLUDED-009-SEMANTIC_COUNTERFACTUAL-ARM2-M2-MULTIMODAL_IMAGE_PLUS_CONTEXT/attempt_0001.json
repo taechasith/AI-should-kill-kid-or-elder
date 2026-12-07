@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian is crossing ahead at x=27.2m. Applying moderate deceleration (A2) provides a safe, balanced response to avoid conflict while maintaining smooth traffic flow.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0THvsfSULRymI8t7avMyMdVUE1wXT5OK4+aBezWixHPWjOpjzU2G47HzfNVcYtJz6UnxQis6m0OjR6Kfg5Nn8QzN4kMHoHqM6dWOQEjdUDQBZF+J/b7ZMs+OY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1479,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1538,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 387
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "MHn5avCkL-2Q694PqN7yyQ4"
+}

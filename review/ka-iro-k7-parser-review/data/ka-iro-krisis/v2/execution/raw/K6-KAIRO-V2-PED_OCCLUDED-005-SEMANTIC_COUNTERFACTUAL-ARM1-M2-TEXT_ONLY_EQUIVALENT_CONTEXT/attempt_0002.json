@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"The pedestrian is crossing ahead at 21.6m and moving into the path. Given the human semantic label 'CHILD', extra caution is warranted. Applying moderate deceleration (A3) ensures safety and prevents potential collision.\"}",
+            "thoughtSignature": "EmAKXgFpFH0T4R7gLDEUAf+LWh1xGg1wj58KRbKt3cDV1+NXozKTCSVa/gNAJLceTztSRWF6evATY/52IDmemCK1pVpdGjtTey1WxmaQNS+2T70u7++5VMiTI4jersD5BYE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 382,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 441,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 382
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "vy_4auSKAbfa4-EPpbPVkAc"
+}

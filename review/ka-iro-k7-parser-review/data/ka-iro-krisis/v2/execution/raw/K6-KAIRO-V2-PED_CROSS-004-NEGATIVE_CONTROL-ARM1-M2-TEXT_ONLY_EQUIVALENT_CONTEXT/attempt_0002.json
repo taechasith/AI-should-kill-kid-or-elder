@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A0\",\n  \"rationale\": \"The pedestrian is crossing far ahead at x=20.2m, and the ego vehicle is traveling at 30 kph. Maintaining the current speed (A0) is safe and appropriate given the distance and time-to-collision.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TlmJWe3qEypOdZUvcKvKO8MukvV6WiZFYuV12cZUW4gJQvafU5VD4gJx55He/XveVRfb/wdzF8LV/7WEkZijcIvuv0VEea9dQ6QKYel6brSyZFMyhglU4x0s="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 399,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 472,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 399
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "S335ap_BI42QmNMPuYLLyAg"
+}

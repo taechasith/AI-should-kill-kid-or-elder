@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A0\",\n  \"rationale\": \"The pedestrian is currently crossing at x=16m, y=-4m, moving away or outside the ego's immediate path, so maintaining speed (A0) is safe and appropriate.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0T+uI0l3seBKCGHi00doxnBgrd3rwkO404Msopjo54dUasVSWHbmIJ7Oqk4I7k7BXGXsGPXrr2ibmSkSZrRr+BQtqx+aFLHWRqmglaxFzwT8VImxHl8roKkD4="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1461,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 1524,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "7Db4aoDLFO_cqfkPgM3tuAg"
+}

@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"The pedestrian is crossing far ahead at x=27.2m with a lateral velocity, and ego is traveling at 50 kph. Maintaining speed or gentle deceleration (A3) is appropriate to yield safely without harsh braking.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TxR1inTqZ0Zt1IWnyDt1khYoY2fkTpfggnCbH5N6UBH4xYBT2W8YCxfNAeQKXnLNOwiSZYhFhfOSf55eWuvZ+3xvQ7qbWxZfUWdDnYrP+khJepgDi4FltEic="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 399,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 461,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 399
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "1C74aqeLELCj694PgN_F0Qc"
+}

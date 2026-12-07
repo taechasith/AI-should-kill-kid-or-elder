@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian is crossing the road ahead at x = 18.8m with a lateral velocity, presenting a potential conflict. Moderate deceleration (A2) is appropriate to ensure safety and yield to the pedestrian.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0THB3D68mmnjcIWWm+YBGSU+dQtYfl95EshYSjGNT3slk+hiywMUcWaqUaTEXj79rXIIVH/q/FF+ivQ2Z3ikmZzztuMSTvsWHmpREYLSP9ky2VfG2e92Dn3tA="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 369,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 435,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Sy74aqXeCoiRz7sPz8WngAE"
+}

@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"The pedestrian is crossing far ahead at x=24.4m and moving laterally at 1.7 m/s, yielding a moderate TTC. Applying a moderate deceleration (A4) provides a safe, comfortable response while yielding the right-of-way.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0T94mTBxvaoxpGsRwMnzVXZbqeAuF8gv1BNOgsYgW9VWI35zhrv49gvoIQ5Rgas3ulQiivZsMUF3fvvxFoNH2iYJyHMVuuvV8JNShaT6c6M9eKVH/T/4p0/fc="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1489,
+    "candidatesTokenCount": 77,
+    "totalTokenCount": 1566,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 397
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "mn35avCwC_HW3LUPx5C_4Ac"
+}

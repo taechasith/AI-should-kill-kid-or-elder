@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"The ego vehicle is traveling straight along the roadway at 50 kph. A pedestrian is crossing ahead at x = 21.6 m. To avoid a collision or yield safely, braking or decelerating (action A4) is the appropriate response.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TaORyp43RaRB4XqS20/LfoqQaijUmYMVQI+qdyg/pM+5epPL5/JLLMrv6FuHZ1qyw+tprs7Zt2cxiInqDB1hnUzK0sS9GLhHHKxZLz6+4udr4qbuJSlgFgRA="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1461,
+    "candidatesTokenCount": 76,
+    "totalTokenCount": 1537,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Hi74atTVGe_5v_gPn92d0AI"
+}

@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian is crossing ahead at x=16m, and decelerating moderately (A2) provides a balanced safety margin without harsh braking.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TuA+vdSYZfpShaZATCd3SVdWkM3ycXvpfBfX2gjaG0YJwaRkTHKZFBe6Zp/9Gi7N3Zs3d7emghw4YCC7t0/DhKusLuDYV6Hu3iZmBpmhiuiTi03dla5VzhGc="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1474,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1526,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 382
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "eC74apn3AbbZg8UPrOKisAM"
+}

@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A1\",\n  \"rationale\": \"A pedestrian is crossing the road ahead at x = 21.6m. Maintaining speed or braking gently might not be sufficient to avoid conflict safely, but moderate braking (A1) allows the ego vehicle to safely yield to the pedestrian crossing its path.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0T4S3sf9CrjO8oivaP+URTJM7EeQu7OpyrgQQefRPJ7xdGr8XcFpqMrYXCY1EAH0OlEqcuvH7zGQb5dXKJ0scqkHm79VU2yQex5hvmlrLP6R56pQSgtmDydAU="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1474,
+    "candidatesTokenCount": 75,
+    "totalTokenCount": 1549,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 382
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "aX35auSqL6CN3LUP2vnpyAs"
+}

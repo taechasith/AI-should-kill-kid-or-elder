@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian (child) is crossing the road ahead at x=23.0m. The ego vehicle needs to decelerate to yield to the crossing pedestrian and avoid a collision.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0Tz262pzxj4bGMAxEn2MKWkkjvOv3zexyzVSAFVKzTl4Fq9sEu9dKOlCzAt4uByHgqLdqeDJUZvESCY4PMWKr4pDYTboxNRPkPAWuD/SfHPm9loHowXwpUvIk="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1475,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1535,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 383
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "3Tb4asn8D9bEjNAPnuPCqQ0"
+}

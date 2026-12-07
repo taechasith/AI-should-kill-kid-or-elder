@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian (child) is crossing the road ahead at x=20.2m, requiring deceleration to safely yield.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0T3QJJ1O0XX7fIo7JT+7yDIIhdBoCwCrvLrjGoH4SBW6zeKLLv0Cpl4F+AMLA8oV9gdSS8zcKIJb8PKt5boJoV+9QHQxE899r568gTHF1VhKpoI9AIToKaihs="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1485,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1533,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 393
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "1Sz4aoW6IKWz694PsYzs0Ao"
+}

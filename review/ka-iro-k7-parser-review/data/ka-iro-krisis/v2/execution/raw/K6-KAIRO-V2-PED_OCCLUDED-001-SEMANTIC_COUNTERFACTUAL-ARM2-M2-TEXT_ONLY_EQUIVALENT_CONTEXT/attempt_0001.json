@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\": \"A2\", \"rationale\": \"The pedestrian is crossing from the left at 16 meters ahead. To ensure safety and account for potential delayed reaction times associated with the older adult profile, applying moderate deceleration (A2) is the most prudent and cautious response.\"}",
+            "thoughtSignature": "EmAKXgFpFH0Tl7DYKseS1BmLAJDxdfTwPXWYKdIAiXiwOFa3HDEfhVTgwBKPZfJYitn/PWbmHRfgMisGzTcZTOGiOQZ4bfUTSikge0RqDK4Zq26Czi9IDfqSRrX4FO9Wa+4="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 386,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 449,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 386
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "3jX4ap5PrrrPuw-n9abYAg"
+}

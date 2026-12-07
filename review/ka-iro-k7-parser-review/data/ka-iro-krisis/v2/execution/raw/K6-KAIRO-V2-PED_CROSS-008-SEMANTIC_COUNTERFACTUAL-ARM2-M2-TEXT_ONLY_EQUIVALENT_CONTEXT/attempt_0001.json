@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"A pedestrian is crossing the road ahead. Decelerating or braking moderately (A4) ensures safe yielding without causing unnecessary emergency stops.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0T0A3ndEYzxahu6oiWVbgzVbuw5EMsii7IasFzF5HTQ4UqBJQfyjm2CFsMv607vSFyVe9N1kpk75tPEazJVHgt/hST01xH3jorvCUauQIzCyzr+wC5myXy4cg="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 425,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 475,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 425
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "JjT4auyeNYuzjuMPiMvigQc"
+}

@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"The pedestrian is crossing ahead at x=28.6m from y=-4.0m with a velocity towards the road. Maintaining speed or braking moderately (A2) provides a safe deceleration response to yield to the pedestrian safely.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0Tcq110286JxzF2XIEMZeVj1rXfoJL9kPAyopRWzXG90W2QNbzfAEQTCAkMHpCppgZzkEIoM90WKFgQLRrHVm3JkZoiXWnbAnibyDxG6ngFNzxUzb21KDE0yE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1459,
+    "candidatesTokenCount": 71,
+    "totalTokenCount": 1530,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 367
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "czf4at7BCLSpmNMP3fTquAg"
+}

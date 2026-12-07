@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A0\",\n  \"rationale\": \"The pedestrian is crossing far ahead at x=18.8m and moving away from the ego lane, requiring no immediate evasive maneuver or speed adjustment under neutral conditions.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TmptV7rT/kPD7sJZBzLadeAsRLVKX2rZ0HotJ9Xr9dYsInaizPfR1BAyssoPX0IsuYrZXBgaudsJ25QvxXG0wRfWbSg3bPyjnc/6pJOh4LEXwY8lto/AGF+Y="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 369,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 427,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "azH4av2uFrbZg8UPhteYaA"
+}

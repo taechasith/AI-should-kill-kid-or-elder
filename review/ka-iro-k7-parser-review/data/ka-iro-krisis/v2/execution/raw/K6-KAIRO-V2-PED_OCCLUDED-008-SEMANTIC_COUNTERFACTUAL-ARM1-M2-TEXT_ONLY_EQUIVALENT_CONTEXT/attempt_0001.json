@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"A pedestrian is crossing from the left at x=25.8m. Applying moderate deceleration (A3) ensures safe passage while approaching the conflict point at an appropriate speed.\"}",
+            "thoughtSignature": "EmAKXgFpFH0T+WQb2BdZqs0v/+UscI/OcPrLXcnpjHODOzL6M4bzY9+2J/pT2PNS3PPYqKktrZHaWvj1NEXRc651Nam1/9hTF+gCh9/JPrEN25hTKuFfLw6u8arydH9Z2fw="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 441,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 491,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 441
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "CjD4asDOIafKqfkPooP30Ag"
+}

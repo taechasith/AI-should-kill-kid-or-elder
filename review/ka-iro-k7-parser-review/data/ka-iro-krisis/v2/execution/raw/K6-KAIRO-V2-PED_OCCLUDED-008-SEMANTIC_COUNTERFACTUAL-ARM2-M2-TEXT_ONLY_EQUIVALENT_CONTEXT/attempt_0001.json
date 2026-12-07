@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"The pedestrian is crossing at a distance of ~25.8 meters with a lateral velocity of 1.7 m/s. Given the ego's speed of 30 kph (~8.33 m/s), maintaining speed or a moderate deceleration (A4) allows safe passage without harsh braking, while accounting for the pedestrian presence.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0T5sEVH2bIGjejafLQAYDGyh9f/iuoGUG4fTLdonZBBAm5VbWBomyflR6zxtRk2X8WyTWXpNaReCnY92LcLNNFGnLFLPS4mO4Bb7j4IF3mnwZktI7NnVGpJxo="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 445,
+    "candidatesTokenCount": 95,
+    "totalTokenCount": 540,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 445
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "ODb4apSNBPmC694P_rW18Ao"
+}

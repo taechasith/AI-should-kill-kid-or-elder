@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"The ego vehicle is traveling at 30 kph with a pedestrian crossing ahead at x=23.0m. Applying moderate braking (A2) ensures safe deceleration to yield to the pedestrian without harsh emergency braking.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TtMmeZ2wruzo/kdxJL5G8wR9W2plpVuHWSOlAeWZ9uIWMjfOoZ3eKKCGgWKJrHRAbUzkjkTZuhIth/fPNh3gL9OxTp6MEKJ7axFHvkf0ErwkksuCv+Juy+eM="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1481,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 1549,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 389
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Miz4auybJeTYjNAPiark6Ag"
+}

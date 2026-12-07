@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"A pedestrian is crossing the road ahead at x=27.2m, requiring deceleration or braking to ensure safety.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TSNBF758R6uJkD73Tc/A6v9mGwL2NmqI8VAonG3x1CJqhgIJLKnt7m3RXn3jm3+LQr1UNumgHm4xMIgRFOc+HjkO8vToe7gXKciVM/c17UhoEJpyMmeCtssk="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 389,
+    "candidatesTokenCount": 47,
+    "totalTokenCount": 436,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 389
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "8C34aq2aKtmw3LUPl8a5uAE"
+}

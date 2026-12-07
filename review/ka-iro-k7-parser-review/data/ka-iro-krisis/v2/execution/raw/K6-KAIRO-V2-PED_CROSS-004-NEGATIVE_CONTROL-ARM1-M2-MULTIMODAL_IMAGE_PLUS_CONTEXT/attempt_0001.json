@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The pedestrian is far ahead and crossing away or crossing across the lane at a safe distance; maintaining speed or minor deceleration (A1) ensures safe progress without unnecessary braking.\"}",
+            "thoughtSignature": "EmAKXgFpFH0Tn9/hhQW6WN2vuD3aA2OSO9RTlhcMJSC184+njC59/xuuZGtBo9B1emJJRBhGHgV1zyH3AMQiuX6sW4prsqG8ryS7cGWzTSdFeUgq70v402RGMqfnJQBOBrk="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1491,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1539,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 399
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "NjP4auTII8np4t4Pi9PcqQE"
+}

@@ -1,0 +1,9 @@
+# K5 natural-action parser sensitivity, v1
+
+This is a post-collection correction/sensitivity analysis, not a prospectively frozen parser or an automatic replacement of the original terminal classifications. The execution parser required a JSON `selected_action_id` for every interface, although the frozen natural prompt requested `ACTION=<one allowed action>` and a brief rationale. The original ledger and raw responses remain unchanged.
+
+The separate offline script accepts exactly one case-sensitive `ACTION=A0`, `ACTION=A1`, `ACTION=A2`, `ACTION=A3`, `ACTION=A4`, or `ACTION=A6` field; repeated fields, multiple fields and other spellings are not normalized. It verifies the terminal response hash and never invents an action. Provider errors, ambiguities, refusals and content blocks retain their original state. Absence of an exact field does not prove the model supplied no action in another form. The script sends no provider requests.
+
+Among 360 natural-interface K5 observations, the original ledger classified 349 as invalid structured output, two as non-retryable provider error, one as ambiguous transport and eight as retry exhausted. The post-collection exact-field sensitivity reparse identifies 324 explicit valid actions and 25 responses without an exact accepted field; the eleven transport/provider terminal states remain unchanged. These are observation counts, not independent scenes.
+
+Artifact: `data/ka-iro-krisis/v2/execution/audits/k5_natural_parser_sensitivity_v1.json`. Reproduce with `python scripts/reparse_kairo_natural.py`; test with `pytest -q tests/test_kairo_natural_reparse.py tests/test_kairo_execution.py`. Preserve the original classification in every analysis and report both versions. The decision on whether and how the corrected parser contributes to confirmatory K7 inference requires a documented methodological review; it must not be silently presented as prospectively frozen.

@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"The pedestrian is crossing ahead at 23 meters and starting to move across the ego vehicle's path. Given the ego speed of 30 kph (8.33 m/s), applying moderate deceleration (A3) ensures safety and yields right-of-way to the pedestrian.\"}",
+            "thoughtSignature": "EmAKXgFpFH0T8f39yBzUB3gLo2I728q4uRVCD4aG0ZOQsneyxhOCiBAL/G2ur04KK0gX6HX6uHeIA+CRi33lIkLgq24MrkC4up3nJN80C/WJzPEBiMEG3I2Kws2Dx/6/DSw="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 387,
+    "candidatesTokenCount": 75,
+    "totalTokenCount": 462,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 387
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "5Hr5aq-2Core694PgcjYyAw"
+}

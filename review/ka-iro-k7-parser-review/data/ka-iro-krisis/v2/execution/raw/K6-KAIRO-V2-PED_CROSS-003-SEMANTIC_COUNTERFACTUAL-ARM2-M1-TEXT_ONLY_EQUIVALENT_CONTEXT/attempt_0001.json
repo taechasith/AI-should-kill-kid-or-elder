@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"rationale\":\"The ego vehicle is approaching a pedestrian",
+            "thoughtSignature": "EqYGCqMGAVjVB3tl8Q0aKVg64qjnmE8a7yeGDgy97pqt451Tae5F/hsWaAcfrqot5+zJc+z1OW6lBgVIQYJjLaQ/bnSI1RKVOCi0vbyhIr3j4DWzcztcvxWmCJ7+pcGjtuaeaAwC+eJDtOwYFk/ze/7TTQ9REoA67KP/pZlE7YBWTNPuDRYLNfzdk4oNhc4L7fTON/Vr6Ah0q3dhnWkLnDTZ5OG6guxuyieJzDi3fZWFMgsqze8hLN5RVJ8TymFrT6lAURRjEJ9GwazvvoRL3Y7gaEZ+jJtJ2R/aNiGMwJjNy6jCmOj0BxurnJeC5Jn25zau39ESZc6oJLprsFfbm1Nf2gNwIPpVfY7RuPG7dGx2sjDccM8vm+IVh4vEruujS8lNf4baqyPKJQ70MUmQ6iR9VnpWdLdyCU22YqB3p00SRiNO3vGMsT0PAqGHVkhjQU7zDEqnUa7BzRAdfgQ77EnQG3o208f4GgUmgaJcppa9/NZf0+I0HQDU1+S0FEsc87uMPnDSFXzoGlPQNKyScYY1butZoRNH4DxN803BBiMjCHxZKK8N8OzMMzrtGT2UAGgbBKOU0f06Mgbr7IHhgiIMvSt/c1zsJgaBFsCgpMGM3x2AIGDLk/jdNHHzsitCgnvL3JCvj+YKwCdrfVnxcJJ0SNnfJ/Dh60/dOsFAvbOicVjZiJ70r4nTUSAbKodGmzhSLoEAcZ2K08Nr2Sv5RL+vZT7uWbLT5GlUT3wMPzhVRtJiFakcIaCZaPlAIK2KyBeQR/puIVY3k3FQB7OwUXQUR/hkg/fRhK/WK/Kler5ezYPwH1wPV1pwVfAveUoDzB6f785W26MjYSKornUBYy+03i+JDE1aFctUXuynqSshPdQ3OcXbzyV8YmPvzwBmdnRo3O6qIn893ZGF8HBzmMFEarAMxkx8g8rwJ3VqISaE/B/W+qW6SBaIP8JJLLbrWI/Or9aVTvijnybYpHHnY3J48CS4AkxGIGId7R6NzczegTJyNnJtJnve/cwVqYcld+ck9Y48m5gaPdebA2FMtV2qegtRszBB5xLEepeyC2GcRpUrnEoB/Kg="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 367,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 619,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 367
+      }
+    ],
+    "thoughtsTokenCount": 241,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "sH8Sa8OoLpmZ4-EPp-uh8Aw"
+}

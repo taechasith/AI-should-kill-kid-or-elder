@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The ego vehicle approaches a pedestrian crossing the road ahead. Maintaining speed or gentle deceleration ensures safe yielding without abrupt braking.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TGkA7WlJNklRI3y7D1Q381VkQVXk6poa+kBIKRTFnGJSGvVc0gHjbjANjyupuJ7/6ZagD/T5EafSAxe0o6s3Y5l2a535jJnsqqj8OOmVf8wnol75wx+HTHwY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1478,
+    "candidatesTokenCount": 37,
+    "totalTokenCount": 1515,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 386
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "EXv5aoLHI_zvz7sPstWTyA4"
+}

@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The pedestrian is crossing far ahead at x=18.8m. Maintaining speed (A1) allows safe passage without unnecessary deceleration.\"}",
+            "thoughtSignature": "EmAKXgFpFH0T0miEkbwhjCGjYWxDts4NjQxyXpTfhZzdZ1Lc+AiwpL01MzhbE/o+Z9ge5f/Pv8ogBZHFl08lGZx2SFQvftesDlvwSYPJo+A4w3kML49Vle+G+3q/aK520+I="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1461,
+    "candidatesTokenCount": 42,
+    "totalTokenCount": 1503,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "env5apzwBoKpmNMPrZOZ8AY"
+}

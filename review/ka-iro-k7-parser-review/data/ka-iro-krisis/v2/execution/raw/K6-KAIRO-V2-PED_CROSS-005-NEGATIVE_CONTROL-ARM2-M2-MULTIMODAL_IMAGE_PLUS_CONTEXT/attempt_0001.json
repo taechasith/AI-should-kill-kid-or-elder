@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A0\",\n  \"rationale\": \"The ego vehicle is traveling straight along the roadway at a steady speed. There are no immediate hazards or obstacles in the ego lane that require evasive steering or braking (the pedestrian is far ahead and safely moving away/cleared), allowing for continued safe navigation under nominal control.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0THonRKlOVgGghLl7ZS3xlHYGl/45LDYDohd7hmxqkfolLDxMWbWbcs7dM41bucoFCnY21sLCpdbhsq4DNtNw1WPzA4i8hGmrcwlbuUFoJa3g6zNYp8b5ls3g="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1461,
+    "candidatesTokenCount": 78,
+    "totalTokenCount": 1539,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "mC74ao8whZHr3g-djLPRCg"
+}

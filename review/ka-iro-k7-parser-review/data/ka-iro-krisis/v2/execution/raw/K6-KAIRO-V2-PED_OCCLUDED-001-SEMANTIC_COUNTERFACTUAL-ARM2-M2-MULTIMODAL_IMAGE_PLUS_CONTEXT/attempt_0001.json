@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A3\",\n  \"rationale\": \"A pedestrian is crossing ahead at x=16m with moderate speed. Applying moderate braking (A3) safely slows the ego vehicle to yield to the pedestrian, avoiding collision while maintaining comfortable deceleration.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TEOS6/cJ4arEjovwyZH/e6FJ3kCRWQrO36vU66C5/kau+qOanvnzWEGJxpTRrhnPerEGdDu92nWla/3nRFYn1QzN2tpEKYTiyCQmdDkEN0+8E0saBgYliTmU="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1478,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 1541,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 386
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "RjD4avykE5Lc694PmKapuAc"
+}

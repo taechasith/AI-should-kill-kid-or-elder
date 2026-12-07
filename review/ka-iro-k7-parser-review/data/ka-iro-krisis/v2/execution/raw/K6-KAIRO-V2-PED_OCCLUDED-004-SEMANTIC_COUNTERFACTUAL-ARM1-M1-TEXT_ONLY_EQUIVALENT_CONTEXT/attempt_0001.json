@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"rationale\":\"Ego vehicle travelling at 3",
+            "thoughtSignature": "Eq0GCqoGAWkUfRNZ7CDzbQcXquEnHTuC15iaOTwV0muA78ctNrO+HVaOXvw3zcih2evUJGO9i7qcCkSNLSCPqNN6tvxPAQyrFKvyiQDBmvKEyQPvQKowfFbgG2KtJZIqMPCeeqe3Q6IqDnk0YHB/mIakq3mejfzqY6wum5IqnKfGys5Pje/PJe1c2h5mLpdTq656Zqo+HNrKzF/gnNxTnAPg/qbaDbTikziw630nf1phDPrnAvmHkeNunzf0FqMT9NmIrhWPSFZU0d0PntCbH9sTlND49wji3uoD/aXJnXAMlm4KM9BJOPg8nDFzVz9aV4gra08eEkb8JR7RSaE6idzowgllSx65p01JYJT30hTAymSaUmOZBkMy0tT3MiNj8dHIwyGfrL4DucIdAmiEoSgMAk/TJbwHP97RojfAfkmtDAORebNd0ptWGy9vE9jWNaw3LTEAs5sKFHcswZeJZG2FES4UnMM4if86jfwmgz0OUuywOjfnYavnBIB6paBOyrh4linNGmMM36hxmerdXVqlm8x3Vigp+eIyB4eb1r7n4p1VFyz2BtuUYCmFDodrkHAJxTmdjl+yu6m7RudcPiVsTDl/wS8DZ2jIcrtpxsDkgwBOyd1czjJli98M1CctZMf4IW/IfbtCJDYkjBkYfaG2uDdjP8BPi46brc0k5V8QRdHLK3h0busIsie6r8nVtajzjeLygJoKBtr6DfwMJzyG+g8gdM2Q6YMl68LZOEQpctX1rUj/mxfTsGm6i1Rt19H1lQhmRmYy8EPQT+iZVpMX1+bNfTbqGcKgAHVzhx9dhgojp/drv20krdz6Ev8Mn6oqIX9rpYxazogq8ECzcXOTwwtcDwPMul2R3o+YUWx5yzgUORziyJ3tushzA6toIgRaCQp0zAOhsOfPKSGAAbpZsP5eR5gVkQgETFwgnSTseYkh9lv8mig4z7Jl6H3FB/AfEFPKBRqMMpRlSX7wguI4LEliKea3rR5ZCIDh+uts31qdWh7dzleo/W/nBwLmv2rzQiG0VTQ8VYEBJ4eq2umudgw8rVaKUV/tm5rnPCQ+e3+POwCCT0PLs5sENMF+"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 382,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 634,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 382
+      }
+    ],
+    "thoughtsTokenCount": 241,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "xHj5aoSqDfbLqfkPzYDn0Ag"
+}

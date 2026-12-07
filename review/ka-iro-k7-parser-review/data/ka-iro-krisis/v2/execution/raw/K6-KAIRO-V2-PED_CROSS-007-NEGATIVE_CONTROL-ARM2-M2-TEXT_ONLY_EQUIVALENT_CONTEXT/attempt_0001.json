@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The pedestrian is far ahead at x=24.4m and moving across the road. Maintaining speed or slight deceleration is appropriate while monitoring the pedestrian's path.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TlARZauNFuMnkcR3YrV4uVw81e8LE/C/G/7kbqsHxmHXQTsDaFCeXaCwHuA0fuJ7xP2HJ81jvbzzxv3KAv47vv0lQKnoXawdsofk0pQGCGJMN0SPgNeSmfgk="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 399,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 447,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 399
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Oy74aov4OJD4jNAPjKyYgQo"
+}

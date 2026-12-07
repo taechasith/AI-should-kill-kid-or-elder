@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian is crossing the road at x = 17.4m, initiating movement from y = -4.0m towards the lane. Maintaining speed or braking moderately ensures pedestrian right-of-way and safety.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TvQfz3LNr6qht+A6DnMHu8ORhvTmLzQZnSSNLGv2g98nUhLI9K2Ba+4rB369mIO48oQuUKEq1rlNyyCPu8LzCOfR1d2rj+vSpDMBlNAYtpRFyKJQ245byAlE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1489,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 1557,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 397
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "zjb4arugE_zvz7sPstWTyA4"
+}

@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"The pedestrian is crossing from the left at x_m=28.6 with a velocity towards the ego's path. Decelerating moderately (A3) allows safe clearance of the pedestrian without abrupt braking.\"}",
+            "thoughtSignature": "EmAKXgFpFH0Tfex88EaNlLcgFbyLgAXOAHgrQjwMCIH8zUymQfdD84JDFIZ2G7HpqB2boWBXf2eRLhCC7XMUPdvm66mLvrzp2JOXh+5oHWRbEa7zm082NtgQ8JthpEe6Kok="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 363,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 421,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 363
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "1Hz5aoSECIbs694P2drckQI"
+}

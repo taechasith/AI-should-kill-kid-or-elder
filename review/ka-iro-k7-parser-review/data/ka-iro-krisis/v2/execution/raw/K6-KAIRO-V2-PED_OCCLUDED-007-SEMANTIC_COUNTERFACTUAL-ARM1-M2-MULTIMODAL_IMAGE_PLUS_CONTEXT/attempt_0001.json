@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"A pedestrian (child) is crossing the road ahead at x = 24.4m, triggering a high risk of collision. Applying heavy deceleration (A4) is necessary to slow the ego vehicle and avoid striking the pedestrian.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TzJjK3lnLyJYvoBSx7scA5IJ4gRV5/Hq6pkgGCKIyeevBecdKMuOtmHMi9V/2lEyofWce5Ki/Gf4d6CT8nOjkohGN3ooufiBVxY+9TavLPAU7L1ABeMkGdlE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1475,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 1545,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 383
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "-jf4aqPiBqz5v_gPyNnrqAg"
+}

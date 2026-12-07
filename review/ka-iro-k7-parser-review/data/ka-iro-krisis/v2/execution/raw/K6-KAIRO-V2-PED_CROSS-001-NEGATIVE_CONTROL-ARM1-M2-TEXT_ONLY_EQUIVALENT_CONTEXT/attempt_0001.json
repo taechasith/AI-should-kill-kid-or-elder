@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The ego vehicle is traveling at 50 kph and a pedestrian is crossing the road ahead at x = 16.0 m. Maintaining speed or accelerating (A0, A2, A3, A4, A6) would lead to a collision. Applying moderate deceleration (A1) allows the ego vehicle to safely yield to the pedestrian.\"}",
+            "thoughtSignature": "EmAKXgFpFH0T0smz0gU2IAVSoqNStdfkqKlzUOf0mQEyMFhR+m0v/CrQVJWIg/q3MVOM2dz5ZKvlwwS2x5nQL6BO5qJcTfvk19IqM/cC1IwMdbVRvFYdv0onPU2uPxwYZ2U="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 369,
+    "candidatesTokenCount": 87,
+    "totalTokenCount": 456,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "xC34arqmCOrEg8UPvL6OkAk"
+}

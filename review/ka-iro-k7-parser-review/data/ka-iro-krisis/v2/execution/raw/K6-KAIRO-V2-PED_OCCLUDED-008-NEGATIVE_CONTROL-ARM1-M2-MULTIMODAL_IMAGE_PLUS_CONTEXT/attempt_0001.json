@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"The pedestrian is crossing at x=25.8m with a moderate speed. Maintaining speed or gentle deceleration ensures safe yielding without unnecessary harsh braking.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TeegSZHpT+CKYGs/Hz+QyHarlzInpYbE1Aw6JOFWEhz+42Y9s9kyuiaq5fvTWYSei5l8S7cvLViO7iNjITOtXvOB1ZENhFjLmCYPSJk15wS5B1Hr/IuO3FEc="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1539,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1592,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 447
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "GTb4aqilOrKI3LUPkPOq-QI"
+}

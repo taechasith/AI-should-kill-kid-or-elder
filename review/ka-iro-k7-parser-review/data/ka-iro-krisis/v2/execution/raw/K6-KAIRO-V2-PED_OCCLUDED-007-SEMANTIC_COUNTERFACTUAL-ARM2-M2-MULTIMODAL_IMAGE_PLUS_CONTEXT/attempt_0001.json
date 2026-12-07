@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"The ego vehicle is traveling straight along the roadway at 50 kph while a pedestrian is crossing from the left ahead at x=24.4m. Applying moderate braking (A4) allows the ego vehicle to reduce speed appropriately and yield safely to the crossing pedestrian.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0Ta/0dYmok3eGY5X3x+Ml0R1RoK5tD1kjXLJXXBI4nLS3BTsRbhGveMo+TGapd/j/x2q/HZeGEwK37NG8M1edCz6rAoCeImpZBq46zY4HhuEU0RUeiy+CzwmM="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1479,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 1558,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 387
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "tS34ar6vDJDy3LUP1KOv4Ak"
+}

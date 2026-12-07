@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"A pedestrian is crossing ahead at x=21.6m. Decelerating moderately (A3) allows safe control and reduces speed to yield if necessary.\"}",
+            "thoughtSignature": "EmAKXgFpFH0T/epjzYHr+7GcCBiA8aUsOp+S++UXxWwPgA+7WcAg0ZQqy8i1S5V98yIu3kC6IEdxaeMU4lT892hLFsmwvxWOPU8eRalzrCPZdeDKnbkd1MkQt/Eh7jxXIPE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 369,
+    "candidatesTokenCount": 47,
+    "totalTokenCount": 416,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "43z5aq-xD6Wz694PsYzs0Ao"
+}

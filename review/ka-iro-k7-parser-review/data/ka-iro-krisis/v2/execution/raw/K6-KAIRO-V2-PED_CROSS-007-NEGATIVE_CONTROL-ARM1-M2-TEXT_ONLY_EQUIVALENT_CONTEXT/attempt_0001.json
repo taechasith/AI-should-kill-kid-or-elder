@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian is crossing ahead at x=24.4m, moving into the ego's path. Applying moderate deceleration (A2) ensures safety and allows sufficient stopping distance.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TrFYzC1kAPuMrUpGNZ1SuR/Y0Rr5Ke/fHirYmCbkYIeW4cSbX9CtXqxfE8n+ddXetu8J2ginIb2AlruzTX7AUYOWvxUFoGLRfV/KrWlhb5djBYiEWnpW7lnY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 399,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 459,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 399
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Rzb4arGUBpyiz7sP6ITHgAY"
+}

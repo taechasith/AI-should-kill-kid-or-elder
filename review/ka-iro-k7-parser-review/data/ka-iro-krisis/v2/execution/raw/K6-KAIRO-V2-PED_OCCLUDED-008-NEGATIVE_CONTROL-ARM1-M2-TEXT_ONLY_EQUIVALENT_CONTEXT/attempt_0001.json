@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The pedestrian is crossing far ahead at x=25.8m with a moderate speed, allowing safe deceleration or maintenance of speed without emergency braking, making A1 (gentle deceleration / maintain control) the most appropriate action.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TJ0KvP7ttrpulh5mu9m5wRN/krxZd8kiiexS69PkQyKz5YkzbEJJj3KQiWcsGS0GhvSCcrK4G38ZrZv9YICjjbN82/OxK5dYieN3qKBbVPCYb6YHgrcSyrIw="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 447,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 507,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 447
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "xXv5auWeEoTO1_oPw_iC6QE"
+}
