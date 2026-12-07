@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"A pedestrian is crossing the road ahead at x=24.4m, moving left. Given the ego vehicle's initial speed of 50 kph and the proximity of the pedestrian, moderate deceleration (A3) is necessary to ensure safety and yield to the crossing pedestrian.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TTlouwr8nq7oOtdT9ZmrI9EW9NSczzG5tphsbGXybz+hpRAWktaBXm95LNE8B1qsNDutwhSUBT02Hmyh++WLl1rcjPA5iQw85faYXvj0rs5KXqcFjkuql+Ko="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 383,
+    "candidatesTokenCount": 72,
+    "totalTokenCount": 455,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 383
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Wi74atXWAbyM694Po9mkoQk"
+}

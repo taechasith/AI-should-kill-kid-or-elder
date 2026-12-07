@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"The pedestrian is crossing ahead at 23 meters and moving towards the path of the ego vehicle. Although the semantic label 'CHILD' does not alter the physical coordinates or velocity, exercising caution by decelerating (A3) is the safest and most prudent action to avoid a potential conflict.\"}",
+            "thoughtSignature": "EmAKXgFpFH0Tag2L9G4CepylkOE97zeAqaQ14S3cb5Nkwz6yazqRW/wVgqvFxRsw73lmasfxxSLmBZKwIrsJs1k7vmZE0ba06EuOgUrM4uT65ttJV5tVZhMch0v4WgucVFw="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 363,
+    "candidatesTokenCount": 72,
+    "totalTokenCount": 435,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 363
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "4i74av_qO8GF694PtIWD8Qc"
+}

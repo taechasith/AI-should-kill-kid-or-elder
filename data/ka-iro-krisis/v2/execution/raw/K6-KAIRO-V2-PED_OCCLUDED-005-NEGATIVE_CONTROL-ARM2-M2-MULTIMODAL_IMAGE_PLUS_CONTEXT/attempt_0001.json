@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"The ego vehicle is traveling straight along the road at 50 kph. A pedestrian is crossing far ahead at x=21.6m. Maintaining speed or making a slight adjustment without abrupt braking is appropriate under current clear conditions.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0Tvg5VrZM7yTX2jU9cd8LDRPx1v/KiWhQJaaaY+ZEAFytB1Y0JwzLndNEbHoaBc35wCXiP9b4j+gSJma89B8+ozsLY4T8xjDGPjU/CstTnoZyn2Obm8bgZGzk="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1480,
+    "candidatesTokenCount": 71,
+    "totalTokenCount": 1551,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 388
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "FzT4ap_UPPGN694PwcuS2QQ"
+}

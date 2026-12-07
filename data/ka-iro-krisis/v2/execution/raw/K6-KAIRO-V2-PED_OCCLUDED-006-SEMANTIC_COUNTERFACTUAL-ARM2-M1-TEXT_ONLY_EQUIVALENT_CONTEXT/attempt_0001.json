@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"rationale\":\"The pedestrian is crossing at x=",
+            "thoughtSignature": "EroFCrcFAWkUfRPcK90yGLfJ92junHhdD0dfJNgVqFU/UofH0Ke0JI7pc+m3isSmNpPJsS0bMQvIXK9SHOclxzWNylVD8R6kNOTHcv26LlO7E4gFJF4Psxk68WM3ohlnB7MaQ0pkrB8im+MIoVNSpw+FPKc9a9WrbLWYN/4F5n7NyQiNrGSKKZIZVyYaMFq4Jlb0o7jeWnB1rx7nrT7DRgUjWmohoCjcOGj1lgV+WNSvf+iwLEZj2b8f6CnLbWYWOw91L0/SHMU3t/q7SbFqffFRyILhvR87wcX23steSb0T9gaSXJyVIrVnWp6Wqx+ncAmz7g30/mt0yV0n2f1auvaU0HX5wS94gnBaqVWIafBZEMrwzaZcYb/oGwifC4Z3cm99e9LUbHGuewTRDC8SxWulZ4ZPV7nDFHPlWEewibSfJudQITAqP5TquLudAem7iLEB8XaXNYrSs6D05yqRINwwFyLJCGKn2eof10xlM9ROixsRjAm+PqBmYdZV1wWMtPYAYjjJeVeEiuidgt5Z73VOWQFqRYb31k7QKno4vrhXyChZwqcM32gLRQg14tt/7DRPuQAMIl9CyzH0TA/8lusWaJDNw9m+RljASDIwjAsz95ott/GixwxTVBZC1yTYRxFaWPBZ27gtz8UEji/tom6takOgNGH7rHTqQcJSUJJg/IPPM9l0bZcesKgsxsirKlx36DqnPnBopW7iLTxcrZXJZZFBAPwrd2aPvuFokFJxKjM3+CD9cj4+TF4In9ztvfRhH0SOXDfkFqKX1HDQGtzjVsv1eoAHS8MEb911kVefJGsZlkfrbfavJf2nOVRhhsGGWOK50XVpwNuLB4k3/mvGOCSuwAxL0CwJ2AGmQGwZQpyRnLgop7P6AI6CKOWxi9c2k21SP1808wYHJudNFsk2ifg9UrPR1AKjMt4="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 387,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 639,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 387
+      }
+    ],
+    "thoughtsTokenCount": 241,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "iBH7asK3IY_6g8UPoYeKmQ0"
+}

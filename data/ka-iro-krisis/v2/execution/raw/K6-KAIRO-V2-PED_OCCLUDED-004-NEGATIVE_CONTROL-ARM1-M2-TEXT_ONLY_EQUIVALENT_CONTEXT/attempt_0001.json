@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"A pedestrian is crossing the road ahead at x=20.2m with lateral motion. The ego vehicle needs to decelerate or yield to ensure safety, making moderate braking (A4) the appropriate action.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TcenzEXmqmAuvlXJK/RDzLInKLjVlT+qztl8wUtGJdPXTyroCdnPckrC3TP008kVz/l8tGClXgV/pL6y4b+wDLpfJTtXEn0QK8UHcN4BRMu4cugsXTF4sHkQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 388,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 454,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 388
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "sDL4auHKCPKQ3LUPsNeTyAc"
+}

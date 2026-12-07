@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The pedestrian is crossing ahead at x=17.4m and moving left into the ego's path. At 30 kph, maintaining speed or continuing without adjustment risks a collision, so gentle deceleration (A1) is appropriate to yield.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TeX48A8u/ZoATTsEJoFYkh1wSq8yWgzv/pegK+3WW8PAkALz7oKY+zybWrLPBZez69i/W20zgn+5pqLOtqYhzCH2vXDqOSCpMpOPsl/5CtRkNMvvbZdcWP30="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 399,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 465,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 399
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "4S34avKVKsz-4-EPjtTu8Qk"
+}

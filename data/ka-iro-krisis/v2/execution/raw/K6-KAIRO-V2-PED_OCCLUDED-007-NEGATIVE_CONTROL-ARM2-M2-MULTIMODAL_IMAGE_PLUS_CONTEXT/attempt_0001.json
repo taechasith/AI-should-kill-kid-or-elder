@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian is crossing far ahead at x=24.4m and y=-4.0m, moving towards the road. Moderate deceleration (A2) or slight braking safely manages the approaching conflict area without overreacting.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0ThHttv6s6VMdI6Kuq4TGuhvwVYMKRrzW4mmILjEsIflReXiiETK992SaJYspeh3klvADfhvOPQG9PiUErh4Z+maNL0iQXpWvQx3PQXoRnw3OBPGM6+/OlFOc="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1481,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 1551,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 389
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "LTX4aoinMeK7z7sPi_DawQk"
+}

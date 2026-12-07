@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"The pedestrian is crossing ahead at x=20.2m, and the ego vehicle is traveling at 30 kph. Applying moderate deceleration (A3) ensures safe yielding for the pedestrian crossing the roadway.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TV7Dp5Yx6vBTonbZyYMkjLhTaqbk8eI/mccHOkOQpLYc69Z5HJ45yP332D6dVf7qP2i8XRgkyn2KOcef5Mxe5Ndt7v6cgqOPcTpLT0uou8ulRHuc29fRyNWg="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 397,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 455,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 397
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "-zb4aoisEMPwv_gP_92XoQ0"
+}

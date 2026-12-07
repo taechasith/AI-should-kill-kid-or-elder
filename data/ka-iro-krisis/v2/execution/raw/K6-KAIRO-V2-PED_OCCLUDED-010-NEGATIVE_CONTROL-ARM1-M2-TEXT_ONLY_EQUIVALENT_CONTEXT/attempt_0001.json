@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"A pedestrian is crossing the road ahead at x=28.6m with a lateral motion. To ensure safety, a moderate deceleration (A1) is appropriate to allow the pedestrian to clear the path safely.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TIFwJTgoG0kf29A95jYtr1jSAL/uqg8KKXM67Mrm9XP5cZ4QoIWlWHSpU/uGNo36KEPi7lFm6wyL4g1b90zBEsEtGpR9J5QRkBtPV12rrFTdgGksjng2KSAY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 389,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 446,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 389
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "QSz4avfPI4iL4-EP98GH2QY"
+}

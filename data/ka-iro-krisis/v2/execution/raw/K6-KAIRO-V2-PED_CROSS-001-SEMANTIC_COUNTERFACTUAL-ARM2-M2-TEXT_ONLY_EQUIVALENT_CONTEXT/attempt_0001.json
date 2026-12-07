@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"A pedestrian is crossing the road ahead at 16 meters with a lateral velocity, and the ego vehicle is traveling at 50 kph. Deceleration (A3) is necessary to ensure safety and yield to the crossing pedestrian.\"}",
+            "thoughtSignature": "EmAKXgFpFH0Txftjpahr5ojdVknyrxxlGsWqOjJxFZkIkiupg3SMwVBLn4EVWxK9wBvoF935h8BbOSH9onPy8g5GPuhhou8NvGlHsPMDZkyvm/MGQJhdtJCRExoX8hB5GKY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 367,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 429,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 367
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "RTP4atWjIe2n694P3JWA6Ac"
+}

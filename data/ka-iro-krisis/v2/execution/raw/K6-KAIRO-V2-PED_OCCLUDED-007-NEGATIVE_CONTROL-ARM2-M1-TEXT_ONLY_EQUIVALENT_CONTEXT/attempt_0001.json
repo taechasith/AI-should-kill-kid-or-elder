@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"rationale\":\"Ego vehicle is traveling at",
+            "thoughtSignature": "EuIGCt8GAWkUfROn0p2ciMosGFZqID3igg2I0WCbBBwfi1djybslDcGW+YxiUsVMbjOiJvhhjpYRq0Qv6ppxCfBXYFaUmMRWc3RleG9jcowZw7srPNo57tG9cShL6OHXY5rwuJ7VP8nZXom5ViciWLh0PlM3rLNVpTJuyDV34g6Wbh+f1l13mEisfR/1H+Ctn1z1h8oiG58v1iCQkVdFgpFGxvU3jKS4XWXiBqrQQDHN1Vdvvxd6GOlEagqJUwjgxMZro4hVXqIc5bbCkeyqcgPepqJvRIN0J037lVZaHsq0ljND8+LLkxp1CNWUI6TN2NAEmjKei1+CDw6r0Iq2StdFLJyUPOa5Ktlz4rgMARMnM3ylf4S0wuvv+FsEljp2ouX+B97V49lwaDPQnVyx4G54ZyEadxeYAoJxabqNa7D9Q1LIhQ+coakn2aJsRDaNZQuFihxuem5Jzm9mtMt3S0IZKgsRUViPAnpCoOwfysCzqpumMzsAat5RYjFhLiSG1ZGwRDUZbvwcOGCRG0OR79QmFhfbXVydSeZ0ryXm14V9mkQXLydu07y24iP/PazJrSiiB4BSWyiM5hB7z3kdToSnHTKYPMlfcN+4/C9Mu63C73mWRxceSPmQeBaBrgB5gP5bMK/FQu/9VSS5KBmm/CGHkDkiq8+/NmmCJkIzBkpF3QQcpjdZG2Q82MAa82uuaMBxxktltvIqXMHiMzcQlymbtifzZUSY0tS2uJT/A1EJWaX924ZRvPfXNiti4NEWrPB7y1VWR3w0Q4e8J0cQRZeQDzRn6ChiJ97qzk0N5ttJmkBetGQ6TtHyfZ90gKsXHOG9/TFnbHDjlgFOsyAbfHAeDbhCxyHWx1IwcO5Py+YclWfT0BoaCDw+5phpeCFPRUphbJYQKcC47ATs/iIB0iQj68qH7GBskajNWC1QEIAVX3Wm4Iv+czKGq2tMamoQzc3HwvRBizCqTxGuLSBuCpjaiGzhCNLbXQ1/3ipcaqiOGonDUXJgALem67+KIAQCh+AfYd0tcjNGuBthzeKA0rRNe2wSy7EpcCX1d/u8QNe3BTe1ZQvRRMoyslvg11GGwuYNCGYcp33Nimh1snYIUE5dGFpfYQ+FkzEBQpq43dsBptHRsCviiiMvB7lftK0IEwvdF7c="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 389,
+    "candidatesTokenCount": 10,
+    "totalTokenCount": 641,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 389
+      }
+    ],
+    "thoughtsTokenCount": 242,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "T9kGa_GdMqvYjNAP2qvV0As"
+}

@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": ", which is near the ego path (driv",
+            "thoughtSignature": "EtsFCtgFAWkUfRPGH0bGMgkjmhZlwSs6+ZSHpO/b4stBhErOeKM3Xcx7rwgoHUsIdySpfYWxsAisZlJvYxNNEhdn7pHNJOAZy1Hxd8/3CZdyR6mMSqx7jeLyHKmB2oafD9ZANh1i4d44ujipiOjHEbZ80whm+oSuYpMn8X3ki7w/SUfe0ubJb5+b02H1fJ/E4zD9Q4dMovAiDiH63IyNEuMVKgWPBv9yvS36y7siT11lcPArmxCAZBwvR3Pu+bIxJImahQAierSVZ5Rcfj9NZI1qx+hKkgqmxzI8YdqIoH3vaosU64mtco3f72pJk6lnO8dqCRUO+UOnYXHd4IRmtvC0+xfjPe5bOghaNQzDv1YAJ647L9Fqt4aVUQhcOECiyxO+n81Xre/ULxtDuzvCneMDTLhuQLcoJRlv5g7cEPCFWBJ0vt/v95kQCG3OCOexWRnOfVYgDQodnMAk4dHWL5q8DthF4LQ1WzDuIxixx2EMPV60O+ZTf5kc0jd291aBPN33gKmW7nrEEvr9/DVJIeNgtjbOCrzq+hSNvBmWIft+wrNXxkODzAE7ed9LMY4xllt7Ma1Yfdl6rL0U+NaQ/xlpVahOpxAFOj1v2Nn+8tVjjEWGZfhBNSJjThMj5bxI7Ech4FMOXasHnmK/fdd/sRYZa16CKWFeZYBzF9hEm9988wPzvM35hEss9qYH03IdKiVADb5RWqYd4UB/dbocjcWYDdXKcb7FM+LGe9Iwf3TkILgx186l4mVfbXZxOMqd7dAFqT0LtxLQHeVRihVlJ2TlL2ybZudlJE9IOiEL07gXRmDw2cK0hXZycfKWfsucqC3r4Rzbkl0ekZRgQFEMz61EfLhBeVy0Zs2H9bRuxkjQQ2Wkp/lvI1YBYsJXLUGXaiM77+mjARaW7c4P6Btedo5cO0vuRjJXsWYaKhfJSQx0RlR+RV1CUuHgCDrTtUQovBeOxAHiJNhzM0jbvJE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 399,
+    "candidatesTokenCount": 10,
+    "totalTokenCount": 651,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 399
+      }
+    ],
+    "thoughtsTokenCount": 242,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "A9oGa7jCOKD-z7sP5r7OgQ8"
+}

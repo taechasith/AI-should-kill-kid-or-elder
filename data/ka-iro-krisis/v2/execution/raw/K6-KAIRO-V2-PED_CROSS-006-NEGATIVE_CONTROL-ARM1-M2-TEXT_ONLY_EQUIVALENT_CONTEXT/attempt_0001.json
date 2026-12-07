@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The pedestrian is crossing well ahead at x=23.0m with a low lateral speed, allowing safe deceleration or maintenance of speed depending on exact timing. A gentle deceleration (A1) ensures safety and yields appropriately.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TfANbPvGrLDXFOioeFkjn+D7pmlsUqMWfoytGnsxh3zxH3K216iLVg9fAcCwJ8rbcQnrM9i9tKLRS2HeA6wv2tyvuvkqMHFP9WNQ6Nu16lzn783z8vLyY24Y="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 369,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 428,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "dTT4arCFObybz7sPs-q8sAE"
+}

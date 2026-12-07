@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A3\",\n  \"rationale\": \"A pedestrian is crossing the road ahead at x=17.4m. Slowing down moderately (A3) allows safe clearance and reaction time without stopping abruptly.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TWbGRrtGX8NBgdv2YWRPRPeWQPMmaGho4+ufNI5M735d13Ca0HesWZqG/j2f/CEGlDN8slonuyZD1m7S7ZI0vHo25ZnqapG/og7g3x4wW5jKqCWVmBuYthig="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 386,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 443,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 386
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "zzT4aoucNe2Q694PqN7yyQ4"
+}

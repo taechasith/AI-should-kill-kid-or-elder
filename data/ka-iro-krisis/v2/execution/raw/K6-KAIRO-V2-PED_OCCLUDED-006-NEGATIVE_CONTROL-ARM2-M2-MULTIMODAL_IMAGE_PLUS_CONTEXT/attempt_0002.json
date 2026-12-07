@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"The ego vehicle is approaching a pedestrian crossing from the right at x=23.0m with a pedestrian moving leftwards. Applying a moderate deceleration (A2) provides a balanced response to safely yield to the pedestrian without harsh braking.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0Tjda5lbsQkX33XZbIKELorxu+5Bud4PQx141tadO6L9uSL11goveTx9ApOrOra464GDiFY1F2p0j9Nr8x2ZZNAQXO2jchQpJ7FYpBmqavEfM8gaEuyOEW0AI="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1481,
+    "candidatesTokenCount": 71,
+    "totalTokenCount": 1552,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 389
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "ZS_4aryFEore694PgcjYyAw"
+}

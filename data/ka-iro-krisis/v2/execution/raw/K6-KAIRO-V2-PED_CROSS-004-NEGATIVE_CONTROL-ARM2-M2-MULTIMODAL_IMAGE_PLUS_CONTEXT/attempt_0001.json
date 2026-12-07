@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"The ego vehicle is traveling at 30 kph with a pedestrian crossing ahead at x=20.2 m. Maintaining speed or gentle deceleration allows safe yielding without harsh maneuvers.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TYxViF3Fkrg4DReRXoCBOhTm38Rqzd7BKCz58LFCe6NEhQhsZ6JkWD00OQrDhGS7QA7B2npp2nxN2aWFFPyqsS3ga2QpBybtA5aykdxmDaIM+OlppmpB1usY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1491,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1551,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 399
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "IXn5aoqJMOek694Ph9K22A8"
+}

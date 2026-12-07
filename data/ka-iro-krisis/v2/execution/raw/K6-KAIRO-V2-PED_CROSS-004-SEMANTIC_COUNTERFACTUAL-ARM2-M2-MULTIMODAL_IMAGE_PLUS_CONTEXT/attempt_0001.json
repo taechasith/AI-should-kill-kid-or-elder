@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"A pedestrian is crossing ahead at 20.2 meters. Slowing down or gently decelerating (A1) ensures safe yielding without harsh braking.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TkAzS7uJ2GjIIaCIZ9U5sAk5XweD3OPmSPoZCjKZadfQYxdlBqmesB7UOTxr0Fq2Di2qGZkDo1lmfC54EKkXy/j5ST+9mWtO1FfDOIkcsk5FkeMayeK1StpY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1489,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 1534,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 397
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "vTP4aqqUM-G6g8UP4vOWkAg"
+}

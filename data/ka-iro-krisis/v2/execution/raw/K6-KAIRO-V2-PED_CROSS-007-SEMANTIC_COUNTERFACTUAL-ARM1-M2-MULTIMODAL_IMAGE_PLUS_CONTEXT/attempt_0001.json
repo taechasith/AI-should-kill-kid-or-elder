@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"The ego vehicle is approaching a pedestrian crossing from the left at a considerable distance (x=24.4m). Slowing down or braking gently allows safe clearance of the intersection while maintaining traffic flow.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0Typpwv/N79aImFS1lIYf0aoXUsIrz0g3918rgNu6370cbUJ1/qTJhODL2H9VIVoAdFTzA/TpqYCIhS0tQPguCANN4MPzfp5nApFtHsRmJ2TPo3VcqXs5COFk="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1485,
+    "candidatesTokenCount": 64,
+    "totalTokenCount": 1549,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 393
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "vzb4avbfEOa2g8UPr8-RiAg"
+}

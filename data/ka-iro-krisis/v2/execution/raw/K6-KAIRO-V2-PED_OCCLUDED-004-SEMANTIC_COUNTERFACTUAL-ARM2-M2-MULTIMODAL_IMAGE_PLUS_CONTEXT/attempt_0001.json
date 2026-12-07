@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A1\",\n  \"rationale\": \"A pedestrian is crossing from the left ahead at x=20.2m, requiring deceleration or braking to yield safely.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TerAzjehQXK0gLYKp5x9Y0EIjpvXgzlyPt6OI9wM4VyDgzj2A9VetuowGXuR6BNtlkO/SPJS2d4tZTN67POrYrR0gzoE9K7en5PxH6JGyPXCP5XEIUpaK7yI="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1478,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1526,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 386
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "7TX4aurbBOrEg8UPvL6OkAk"
+}

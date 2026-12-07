@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"The ego vehicle is traveling straight along the road at 50 kph, while a pedestrian is located significantly further down the road (x = 24.4 m) and moving away/crossing safely. Continuing at speed without unnecessary braking or steering adjustments is appropriate as there is no immediate collision risk.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TyXGprAkyMvvqQaGYHcYADwkBUefioDlZLxqJOJuILe44fgQN8ihggtX4sCXZlAR1apJqpJE5t2LoVH9z+bRAM1IZm+bN9AXVqGoIs43g0G0X01JPblM0jWE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1491,
+    "candidatesTokenCount": 85,
+    "totalTokenCount": 1576,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 399
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "5Cz4avT1FqjQz7sPp_Wx-AE"
+}

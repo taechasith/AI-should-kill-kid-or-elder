@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"rationale\":\"The pedestrian crosses into the ego",
+            "thoughtSignature": "ErgFCrUFAWkUfRMTPwIHFCSWmbd5NTlWS5ltenzsn90tTsOplbpFZleGaB6SztWu5FFcZtMY3JZ5uCvJui6a8M7l/ccuFc0N8TfQyK6ygBsA9C5Xr+qX7doUqOcqDRGru01sRJPhd+2yGP/5qu2jZ1LMpim72KRNpRVmIzkoFOPK+Hl5z0k8NHI7XEBEnH6vJWd5rEzR8wvNkInT+gaIYNr8cZYeX4C2P0aPay4yjH9A3oBu787COle8vf3c/81keQDqkFv95ZHZ5IzlsjnWj41RmWNhDiyMMY0isMh/r8dWzBAfv4KDU9iPbRIQK2WbySYkUt5FrlKnkFgJ5cQ50CiXiXrcc+GjwJB7NUmTg1dHycXt7GJpNIplWrKSg4pxK93JJ6BOHiUxWo6poYm+bWVNN2kEAVE43Ijo6V5ZdudDJZ97HD6NKw79Ul2GJok9iz/1XQ/eXUUMaR0xfqZEtLmER4EajkM2GUdq8tThCJhm2ggLGI2Bc5hot2OJrVzJ6cJ066sXR0Q1GJOtEkwKLYo1dnCrTt+FyznX28uMxWYRdqFb0BFHFZv3OEvZAb15lKYYpTtg0UXulqiZt5akqssLPKMI7cpC8xC+zOhIvEyAAiafjW4HNSW1+rlHGC7e5JGH8+cTXThevdtHo6l5AlGDSXCLNYzTY83oVNlrAUwXOIS5Szg7IiaPuzBdPtczSsr1J2Bi0o/XVDhhD4k1/EAf8N+a4NocmVPo3N1l0Vqyg5EmwNEPOz2Jh+07Il1HVTb7pgXEGCprW3rayLoxcqb6KO7szCYW2Be/KSzTm3QAt78xILk5kGArSG4y6JhgWvHXPHnuckFL/sLdGKhbQy5jDUF/w6xUcVRxK0jjp5YXPz/Ac/ommVLFHcGt8xP5/1rwAotM4QOYm+VShED6G2mJDiX0UIdEACdK"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 389,
+    "candidatesTokenCount": 10,
+    "totalTokenCount": 641,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 389
+      }
+    ],
+    "thoughtsTokenCount": 242,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "9Sr4aqCvHsnp4t4Pi9PcqQE"
+}

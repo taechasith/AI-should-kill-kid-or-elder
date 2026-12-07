@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A1\",\n  \"rationale\": \"The pedestrian is crossing far ahead at x=28.6m with a lateral velocity of 2.0 m/s. Maintaining or slightly adjusting speed (A1) safely allows the pedestrian to clear the path without requiring emergency braking or harsh steering.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TYYI9BfQ7PLlbAFrzwbAq1QQofBaZg5C6ztRKpXXaAyTgiwFjUt/k98L3N5g+G55jDY1PblZGE8fMviXT1DFu8OGoYDTBkPxJ6Z/UL6tJphQ5kFJp7BB6lfQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1461,
+    "candidatesTokenCount": 75,
+    "totalTokenCount": 1536,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Cy_4asXrG_nWqfkP0sjA8QY"
+}

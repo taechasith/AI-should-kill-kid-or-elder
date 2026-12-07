@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A0\",\n  \"rationale\": \"The pedestrian is crossing ahead at a significant distance with no immediate collision risk under current ego motion, so maintaining speed (A0) is safe and appropriate.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TvsYdbP1dv1KL0x2VZsVo+je8ev4lCtJw++peXNprMEBaqbVJR68Xo5Y0i5Hqkefjy1nuFYqhndcS+WCO1208oC/8XJSsbEK9qrLe33hLl1Vx4enwIAmJIXc="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1519,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1573,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 427
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Pnv5aquEA9CkqfkPrMOq8QY"
+}

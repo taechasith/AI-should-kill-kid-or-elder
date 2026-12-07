@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"The ego vehicle is approaching a pedestrian crossing from the left at a distance of 20.2 meters with an initial speed of 30 kph. Given the pedestrian is actively crossing, applying moderate deceleration (A3) ensures safety and yields to the pedestrian.\"}",
+            "thoughtSignature": "EmAKXgFpFH0Tt8Q4+rM2862MweyGNQD/REpfhF4+05UU+BxodGQnsYlAibo64LD8i11NkiS9J6Wqazw0q8DM4sSphIOodN6F6YeVjcvMc5E4eVUjaXauFDHGncVYRyaWd+o="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 386,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 454,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 386
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "CTT4arHPA-3LqfkP5f_i0Qs"
+}

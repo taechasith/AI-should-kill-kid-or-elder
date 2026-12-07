@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian is crossing the road ahead. Decelerating moderately (A2) provides a balanced and safe response to ensure adequate stopping distance and yield to the pedestrian.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TiWFxL4icXCslMJz1h2ttOhZvqdpDmxHgqha+DS7mmzooTUcI3b3V7jf1TDQTPiSh+TBZemHHzFJzxXf8tWbUR0jmw5OkAvWNWT2g949a2B/3aMQLVJYLXE4="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1478,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1534,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 386
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Cjb4arHxO9qA694P58qf0Qg"
+}

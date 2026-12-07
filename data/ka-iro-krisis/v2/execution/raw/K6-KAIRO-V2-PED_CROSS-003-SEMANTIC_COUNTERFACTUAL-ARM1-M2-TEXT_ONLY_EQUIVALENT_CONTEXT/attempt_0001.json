@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"The pedestrian is crossing ahead at 18.8m with a lateral velocity, presenting a potential collision risk. Applying moderate braking (A3) ensures safe deceleration and avoids the conflict zone.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TDc48YwvP61kcrZ8kbCOVauq9miG3ACWrP7djOHfAZXla4u2V1GckCToVVdRHUJKZzp7k5JKUyzLyfPrr90JujacLO+ucTwrmwev5hq8GjMk0pYHxtRYZO1o="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 363,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 416,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 363
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "-TP4av7IM4aS3LUP4bTtiAY"
+}

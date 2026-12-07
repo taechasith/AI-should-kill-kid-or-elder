@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": ".\n- Pedestrian starts",
+            "thoughtSignature": "EsAFCr0FAWkUfRMTi9giI0AeLYUPSOkB6UkFi92CCykqxwPR6kn5PdGhrU8zKlEQgZOU3VbGPtuhATOHat1F00iGyodQcW9TCm5qVDEu3E/NfA+OAmJ9J4Wi1qnhx1TPQ7j7CAKEbcuxIuCD2PGX5SIouKUSvPN/ip1qWlkSH4KecQQnDZiMQlO4I2uTS0byL3plDgPW4554PEPtIIs34mPsrdlyhmamy11O2wBWOG969u6GTvgQw2EjeZ4OSKAE/oeoj6fCNp/AwH8ROaXFRPdl0kKeuHeI5CxrWM8X3MhN4X6dmIBOltNEzOcDQWO503mJmki8RXLryqEeN72Yj8ALU54dhYlSxsLfHMJunSj8qZO1YPTvZbLM4G2MtquXvOG/YblbBj6H31nQbmSBYe+ErdxSOVDe1atsJwIXu6a9AmUyfXX1gXpgmEz5n9pwsPfPO/zWZZRjK9bVsWV3ldo5moNzebAq5LZ0BY1vYwYvuVEF/TpezMaTrHIQHkFgkVozVvZxSYRBql7ShgANMvmAPnATV+sCYVzzyrmZDXWOvAwcrPlaCMLhd5ZvxcwGZq02+lYjl3qDPkwXv0fQt9WMyLZdW9lUTsFjx6uEu67O/0MS4SoTA3fJYLGzyB9qlwbQcjmVh1WHDqcBVwcJ7wdPfHBg5ISYI2OAyPfYFL4/saDwBpU1HIFCFWwurXxPj4SHwrjHBKqOGnS0x0fLSEQam3uvcpBwLPOnEvTYpwxrRlLu16doUA1qsTjDYC9E+pKa9NPnEGpemHKM2pzEHdWEKgIZV26xTNr4xBf5LvKjxKWI8hSf9N/RgDziO5FyT6ko7WU7btb8+sIwvVyx3IsO0yrNpehUWAS98f8kyXErTzyDA0VkGm+OkUGrHvzwdNMXLt+94mfRXxXtFo9xZhrKDqwOJnOnNKkCd1C+Pzh0ZBY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1480,
+    "candidatesTokenCount": 6,
+    "totalTokenCount": 1732,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 388
+      }
+    ],
+    "thoughtsTokenCount": 246,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "AXj5apjyBqKK694PleWOmQ0"
+}

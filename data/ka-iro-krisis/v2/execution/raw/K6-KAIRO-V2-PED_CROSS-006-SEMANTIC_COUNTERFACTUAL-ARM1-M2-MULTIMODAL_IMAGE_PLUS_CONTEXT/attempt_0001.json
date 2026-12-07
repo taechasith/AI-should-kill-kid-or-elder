@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian is crossing near the path ahead. Moderate deceleration or cautious continuation (A2) helps manage the potential conflict while maintaining safe driving practice.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TJ/aGR43Q4MVfZbvWp71VJsfgFgTMQTCHDLXUoRS4t+hH+lk8lZaC1ldQ6BlZ9nf7cODsJo2H/cmIaeptBoLUlt/2BinyNn6mykCslXFLohzw7tVYb5Uca7g="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1455,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1507,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 363
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "sTX4as3uA7bZg8UPhteYaA"
+}

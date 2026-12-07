@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The pedestrian is crossing ahead at 23 meters and moving into the path. Maintaining or slightly decelerating (A1/A2) is prudent, but given the moderate distance and initial speed, a controlled deceleration or gentle braking is appropriate to ensure safety.\"}",
+            "thoughtSignature": "EmAKXgFpFH0T7g1YQ7ziSsSDB7kFZcSU5d179cwhclv3sgOCRDWDiPs1CbqcA36Cl0VRhG8MFDSAo9hnjoQbVH3GHEcxY/cCTtnUWbLzEvcE80FvQjs/FpK/vml4UrQnsg0="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 389,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 455,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 389
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "hy74ap2oAqfKqfkPooP30Ag"
+}

@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "0.0. Ego width is typically around 1",
+            "thoughtSignature": "EvIFCu8FAVjVB3sacS7ESVHmEdAINEKfmMNroveaYECgNBKHwhNTMBwxm2/Pmoufb16dxQ+fRs76Iw+Z/4aKLsfw2aQIvUiB9D+4/KWlQMMwDoBEMcW17pfdfj9n61nYzyguSuozR1AZBuYBeTovmjvzEK36VSx2P0K3PknKoetFse+3/r5No60SvgMuVBEljTtfBsPFk5DDzc9jHdpP2CwEndNUT6/VFQzP0dRRCIeROlsVtzCja8VTDZ27xYH2mjUcuLD0nNw8/GgQCqUegeimqvbBbIAYANaWCaQj0oWTpPTFd6kGN4B4QSRY0bQ1JjQjoqZGLSlM9m6IHkaySN/OiORce5O0LhXpFdSTrj4yJ7wbPhp2q1mYULvrkYIrJOl48cwplRJaDFoaYltJ5Pz7Qq95AjaLZUH5dcQwLTuZ0BERgT5+tdaJH2KrtsitoIojQdRQ1wfsLb0rzxZ+fUJhJryuvERt4FVHnAobyP6vCrgmMrf2+aUYe9u7vxxJQbKGnK3Q7axasafWdzn2kMKrNh29nWU2djbKEnlYVPAzkw3YG9gW9L19MDh6xGZvemACQ7XFS5hwbEca0tHNQlNWvtWhpPR6fXICXZvx4dHvIzhBc8g1ZDYnLeJ0ywRAjNc3yyo+ZZWxdmtE8NQxnO0cp1A9lharh+bKjQ6FPyQMIyhQ902RgOz+L5zCVXOWy/WTzoXCd2uXCkHfV4iefqRSUN+PuvJPrtGRqYXvrdJqE3t0jcMkgl15rkjAxCKI9WCQLrCs7s+y8UB3/VpH+JgMonJviYANtWPwKBMvHK+vDGg8kq+xFKOKnlf6CKuKg8tBbO9APKv1TrRNRPmpmQhULuzn1YnahpGW7kWG9s8aXLaLAXq06K6Dy0Ry1onZXLqB0ClZXX1R8jwoD/+2ZCZi7vZ5RtLMiaJeqTi1ns9EZEzG5kVww3hffzacNQ55o4GgqsKsuvyEqeJkkv/Jwk0h7SBgISWqxF3UxKNNZY881PIhCA=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 369,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 621,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      }
+    ],
+    "thoughtsTokenCount": 241,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "zvwVa9LQJ92l694PpfTPyAY"
+}

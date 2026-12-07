@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"A pedestrian (child) is detected ahead crossing from the side, requiring a moderate deceleration or stopping action to ensure safety.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TxkPMwS65K4xrrssTdv8EHm3WuLj1pk6HmDPn0kSNlNOt/usg3IXtvTPK4XCQJzhPAU/fTo4tufvYh8JXNZAjwDbAcnhbhB/5Iof/Umbai7RLoxCLGeTnbfc="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1533,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1581,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 441
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Iyz4aqjpKLbZg8UPhteYaA"
+}

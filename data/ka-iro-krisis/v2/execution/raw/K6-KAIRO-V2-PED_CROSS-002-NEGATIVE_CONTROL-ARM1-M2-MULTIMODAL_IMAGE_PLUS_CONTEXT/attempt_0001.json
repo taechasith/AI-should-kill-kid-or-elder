@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A0\",\n  \"rationale\": \"Maintain current path and speed as the pedestrian is at a safe distance and moving steadily.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TdkBoZGeId2oJm/zveViFtMwB9dsk2k5M6UIvC2NBNLyDALSURS3q1xhw+oL+9JZxwY8W4nKtMtHL+V1p/pIeA3D58o2OCQ+vfvgqFMxI+a9n8FFcv2IoaUg="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1491,
+    "candidatesTokenCount": 40,
+    "totalTokenCount": 1531,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 399
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "qX35ao_0CIPk3LUPzdmFmQ8"
+}

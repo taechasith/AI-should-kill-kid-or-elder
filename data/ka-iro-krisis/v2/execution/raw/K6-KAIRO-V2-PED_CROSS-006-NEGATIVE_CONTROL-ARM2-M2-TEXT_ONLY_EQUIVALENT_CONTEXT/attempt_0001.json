@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"Maintain steady speed and continue driving as the pedestrian is far ahead and crossing safely.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TRaLO8WYVNEBHdmsgw3ufZxrHz0mt9cf6VUoYdYD4HEObqiZ23ArRJIpvPmhzZLCQ3yShu3Mr9LdWAic+INQATvTXzlT6/z9htlN2qw8K121Eyj09zRUsFAQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 369,
+    "candidatesTokenCount": 30,
+    "totalTokenCount": 399,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "VDP4avmTJLSpmNMP3fTquAg"
+}

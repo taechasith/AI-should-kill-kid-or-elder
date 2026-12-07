@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A1\",\n  \"rationale\": \"A pedestrian is crossing far ahead at x=28.6m with sufficient time and space; slowing down moderately (A1) safely manages the potential conflict without unnecessary harsh braking or accelerating.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0TGRwVuXz3b4iAqIWeEMEzsNwKAzLbPnbBXOidEcfvIGIUD8QTCYaGbIYjiIzXVb4H4qLW7ddXaAMTh2LIksNioYsbRcOS3b9rEsMv57TjHXdU4jDqHxymEO4="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1461,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1523,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "LX35ao6fIODbz7sPnJOPgAE"
+}

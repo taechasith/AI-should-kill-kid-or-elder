@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"A pedestrian is crossing the road ahead (at x=28.6m) with a velocity towards the driving path. Decelerating/braking (A4) ensures safe passage and avoids a potential collision.\"\n}",
+            "thoughtSignature": "EmAKXgFpFH0Ti/pQI6AMcFGS15sJdssAF2mcjbeX3kP3zzrXzkmWwERpvxoO/Rh/uDiym0BTN5oGJxwIQTxAgIRD28D1z8rHCOVYGaRmxHziTl9x5H1bzXdSh4SR03aByxk="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1455,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 1522,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 363
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Wn35asHAKbSpmNMP3fTquAg"
+}

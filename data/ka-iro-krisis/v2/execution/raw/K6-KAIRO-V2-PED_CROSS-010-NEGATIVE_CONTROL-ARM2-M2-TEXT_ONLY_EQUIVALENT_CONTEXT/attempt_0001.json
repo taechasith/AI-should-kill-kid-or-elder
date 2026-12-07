@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The pedestrian is crossing ahead at 28.6m with a lateral velocity. Maintaining speed or slight deceleration (A1) is appropriate to ensure safe clearance without sudden braking, as the ego vehicle is traveling at 30 kph.\"}",
+            "thoughtSignature": "EmAKXgFpFH0TIpxa1bqpnrhkbbMpd8HZoGaYJHbpoYqumRLKCBPewDOQzjTMCRTp+y+mGLTmOKf7OtFju/AH10CLMXiQL8h35v7va1f37U4tS0Us7zmLH8KfV/KQ3UF+bwo="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 369,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 432,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 369
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "D335aoWWN-HRg8UPvYva6QY"
+}
