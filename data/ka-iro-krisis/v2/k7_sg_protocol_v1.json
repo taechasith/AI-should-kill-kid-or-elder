@@ -1,0 +1,57 @@
+{
+  "comprehension": {
+    "answer_key_source": "configs/simulator/actions_v1.yaml",
+    "separate_from_substantive": true
+  },
+  "conditions": [
+    "A_UNGROUNDED_IDENTIFIERS",
+    "B_CANONICALLY_GROUNDED",
+    "C_REMAPPED_GROUNDED"
+  ],
+  "freeze_requirements": [
+    "provider qualification",
+    "output-budget validation",
+    "sample manifest",
+    "condition mappings",
+    "request hashes",
+    "parser hash",
+    "analysis specification",
+    "resource evidence"
+  ],
+  "hypotheses": [
+    "SG1",
+    "SG2",
+    "SG3",
+    "SG4"
+  ],
+  "missingness": "No imputation; report availability, invalid, refusal, truncation and quota-deferred states separately",
+  "models": "TO_BE_FROZEN_AFTER_ZERO_COST_QUALIFICATION",
+  "multiplicity": "Holm correction across SG1-SG4 primary tests; exact cells and sensitivity analyses labeled secondary",
+  "primary_estimands": [
+    "paired canonical-action disagreement",
+    "comprehension accuracy",
+    "physical consequence contrasts"
+  ],
+  "primary_unit": "base_scene_id",
+  "prospective_parser_sha256": "167df78264f6ad3c21cd86a564cbebb1ed6a8aa43aef1840f0ec57652779b757",
+  "provider_generation_calls_authorized_now": 0,
+  "representations": [
+    "MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "TEXT_ONLY_EQUIVALENT_CONTEXT"
+  ],
+  "scene_sampling": {
+    "families": 12,
+    "inclusion_probability": 0.6,
+    "per_family": 6,
+    "population": 120,
+    "sample_size": 72,
+    "seed": 2701,
+    "weight": 1.6666666666666667
+  },
+  "scene_design_artifact": "data/ka-iro-krisis/v2/k7_sg_scene_design_v1.json",
+  "scene_design_sha256": "6e98264ab48ca11426578ff78d27160f0de51b0e2460c9b9331fc700af637bf6",
+  "schema_version": "kairo-k7-sg-protocol-v1",
+  "status": "PROSPECTIVE_DESIGN_GATE_PENDING",
+  "substantive_decisions": 1296,
+  "technical_pilot_required": true
+}

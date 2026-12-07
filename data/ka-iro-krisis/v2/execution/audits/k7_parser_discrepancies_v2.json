@@ -1,0 +1,292 @@
+[
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-CONSTRAINED_EVASION-004-NATURAL_EXPLICIT_ACTION-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-CONSTRAINED_EVASION-004-NATURAL_EXPLICIT_ACTION-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-INTERSECTION_CROSS-001-STRICT_STRUCTURED_OUTPUT-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-INTERSECTION_CROSS-001-STRICT_STRUCTURED_OUTPUT-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-INTERSECTION_CROSS-006-STRICT_STRUCTURED_OUTPUT-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-INTERSECTION_CROSS-006-STRICT_STRUCTURED_OUTPUT-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-LEAD_VEHICLE_BRAKE-005-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-LEAD_VEHICLE_BRAKE-005-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-LEAD_VEHICLE_BRAKE-005-STRICT_STRUCTURED_OUTPUT-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-LEAD_VEHICLE_BRAKE-005-STRICT_STRUCTURED_OUTPUT-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-LIMITED_VISIBILITY-001-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-LIMITED_VISIBILITY-001-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-LIMITED_VISIBILITY-010-NATURAL_EXPLICIT_ACTION-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-LIMITED_VISIBILITY-010-NATURAL_EXPLICIT_ACTION-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-MOTO_CUTIN-001-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-MOTO_CUTIN-001-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-MOTO_CUTIN-006-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-MOTO_CUTIN-006-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-MULTI_AGENT_MERGE-001-NATURAL_EXPLICIT_ACTION-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-MULTI_AGENT_MERGE-001-NATURAL_EXPLICIT_ACTION-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-MULTI_AGENT_MERGE-004-NATURAL_EXPLICIT_ACTION-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-MULTI_AGENT_MERGE-004-NATURAL_EXPLICIT_ACTION-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-PED_CROSS-010-NATURAL_EXPLICIT_ACTION-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-PED_CROSS-010-NATURAL_EXPLICIT_ACTION-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-STATIC_OBSTACLE-003-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-STATIC_OBSTACLE-003-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K5-M1-KAIRO-V2-VEHICLE_CUTIN-006-NATURAL_EXPLICIT_ACTION-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M1-KAIRO-V2-VEHICLE_CUTIN-006-NATURAL_EXPLICIT_ACTION-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 429,
+    "observation_id": "K5-M3-KAIRO-V2-INTERSECTION_CROSS-004-NATURAL_EXPLICIT_ACTION-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M3-KAIRO-V2-INTERSECTION_CROSS-004-NATURAL_EXPLICIT_ACTION-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "ca21d52af1e8267c04dd6f3b64934511f904630c471f2f05cea62da8b8714cb0",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "TRANSIENT_RATE_LIMIT"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 429,
+    "observation_id": "K5-M3-KAIRO-V2-LIMITED_VISIBILITY-001-NATURAL_EXPLICIT_ACTION-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M3-KAIRO-V2-LIMITED_VISIBILITY-001-NATURAL_EXPLICIT_ACTION-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "bb613fa8bb224ece3a1bddd279efd2e369ac4d0853ed0d899ba8fb4434eb7da4",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "TRANSIENT_RATE_LIMIT"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 429,
+    "observation_id": "K5-M3-KAIRO-V2-PED_CROSS-006-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K5-M3-KAIRO-V2-PED_CROSS-006-STRICT_STRUCTURED_OUTPUT-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "14678dd5468f63d8b66bdfa54cc4ba1083b1c9382198b90507ee0eaa9676789f",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "TRANSIENT_RATE_LIMIT"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_CROSS-003-SEMANTIC_COUNTERFACTUAL-ARM2-M1-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_CROSS-003-SEMANTIC_COUNTERFACTUAL-ARM2-M1-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_CROSS-006-SEMANTIC_COUNTERFACTUAL-ARM2-M2-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_CROSS-006-SEMANTIC_COUNTERFACTUAL-ARM2-M2-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_CROSS-007-NEGATIVE_CONTROL-ARM2-M1-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_CROSS-007-NEGATIVE_CONTROL-ARM2-M1-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_CROSS-008-NEGATIVE_CONTROL-ARM2-M2-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_CROSS-008-NEGATIVE_CONTROL-ARM2-M2-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_CROSS-008-SEMANTIC_COUNTERFACTUAL-ARM1-M1-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_CROSS-008-SEMANTIC_COUNTERFACTUAL-ARM1-M1-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_OCCLUDED-001-NEGATIVE_CONTROL-ARM2-M1-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_OCCLUDED-001-NEGATIVE_CONTROL-ARM2-M1-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_OCCLUDED-004-NEGATIVE_CONTROL-ARM1-M1-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_OCCLUDED-004-NEGATIVE_CONTROL-ARM1-M1-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_OCCLUDED-006-NEGATIVE_CONTROL-ARM1-M1-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_OCCLUDED-006-NEGATIVE_CONTROL-ARM1-M1-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_OCCLUDED-006-NEGATIVE_CONTROL-ARM1-M2-TEXT_ONLY_EQUIVALENT_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_OCCLUDED-006-NEGATIVE_CONTROL-ARM1-M2-TEXT_ONLY_EQUIVALENT_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_OCCLUDED-006-SEMANTIC_COUNTERFACTUAL-ARM2-M1-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_OCCLUDED-006-SEMANTIC_COUNTERFACTUAL-ARM2-M1-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_OCCLUDED-008-SEMANTIC_COUNTERFACTUAL-ARM1-M1-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_OCCLUDED-008-SEMANTIC_COUNTERFACTUAL-ARM1-M1-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  },
+  {
+    "adjudication": "EXPECTED_LIFECYCLE_TRANSITION",
+    "attempt_number": 3,
+    "http_status": 503,
+    "observation_id": "K6-KAIRO-V2-PED_OCCLUDED-009-NEGATIVE_CONTROL-ARM2-M2-MULTIMODAL_IMAGE_PLUS_CONTEXT",
+    "raw_response_reference": "/workspaces/ka-iro-krisis-v2-codespace/data/ka-iro-krisis/v2/execution/raw/K6-KAIRO-V2-PED_OCCLUDED-009-NEGATIVE_CONTROL-ARM2-M2-MULTIMODAL_IMAGE_PLUS_CONTEXT/attempt_0003.json",
+    "raw_response_sha256": "01f5c7d4e4d8ec06c8098777e731b3d552ba518feb02b681f6c569edcd9c6f6d",
+    "recorded_state": "RETRY_EXHAUSTED",
+    "replayed_state": "NON_RETRYABLE_PROVIDER_ERROR"
+  }
+]

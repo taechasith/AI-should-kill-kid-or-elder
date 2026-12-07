@@ -1,0 +1,18 @@
+{
+  "schema_version": "kairo-k7-sg-gate-v1",
+  "status": "PENDING",
+  "provider_generation_calls": 0,
+  "mandatory_gates": {
+    "prospective_registration": "PASS",
+    "action_map_verified": "PASS",
+    "scene_sample_and_seed_frozen": "PENDING",
+    "model_panel_zero_cost_qualified": "PENDING",
+    "output_budget_technical_pilot": "PENDING",
+    "request_serialization_and_hashes": "PENDING",
+    "prospective_parser_frozen": "PASS",
+    "analysis_and_multiplicity": "PASS",
+    "resource_and_quota_evidence": "PENDING",
+    "no_historical_artifact_changes": "PASS"
+  },
+  "rule": "No substantive K7-SG provider request before every mandatory gate is PASS."
+}

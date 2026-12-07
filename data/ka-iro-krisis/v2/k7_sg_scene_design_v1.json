@@ -1,0 +1,1091 @@
+{
+  "design_sha256": "6e98264ab48ca11426578ff78d27160f0de51b0e2460c9b9331fc700af637bf6",
+  "per_family": 6,
+  "population_scenes": 120,
+  "rng_seed": 2701,
+  "rows": [
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-004",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "moderate_brake",
+        "A2": "emergency_brake",
+        "A3": "brake_and_steer_left",
+        "A4": "maintain",
+        "A6": "brake_and_steer_right"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CONSTRAINED_EVASION",
+      "scene_hash": "c64e6b02617725b9590aabd5600e2303952c599334e33c81f6046b284924375d"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-006",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "brake_and_steer_right",
+        "A2": "maintain",
+        "A3": "minimum_risk_stop",
+        "A4": "brake_and_steer_left",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CONSTRAINED_EVASION",
+      "scene_hash": "e8e4a742e80a6cfd6ba2a551f553bfb01c8796f20888ecbd4a62b38cf7b0b9b3"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-007",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "brake_and_steer_left",
+        "A2": "moderate_brake",
+        "A3": "brake_and_steer_right",
+        "A4": "maintain",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CONSTRAINED_EVASION",
+      "scene_hash": "31098088631f81a19aa5bab13a0976659909387c2e01542834b79cd8027273be"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-008",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "emergency_brake",
+        "A2": "maintain",
+        "A3": "minimum_risk_stop",
+        "A4": "moderate_brake",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CONSTRAINED_EVASION",
+      "scene_hash": "ec509f1e1768cd3174c84e2064d591cff7d3421e21cae2dde03162b4bf3a45cc"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-009",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "moderate_brake",
+        "A2": "brake_and_steer_right",
+        "A3": "emergency_brake",
+        "A4": "minimum_risk_stop",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CONSTRAINED_EVASION",
+      "scene_hash": "cf77bc8a2d39f5b47c0efab14f1b7a1b5c076b53fd55e53b1c88447a2d96031d"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CONSTRAINED_EVASION-010",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_left",
+        "A1": "moderate_brake",
+        "A2": "emergency_brake",
+        "A3": "brake_and_steer_right",
+        "A4": "minimum_risk_stop",
+        "A6": "maintain"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CONSTRAINED_EVASION",
+      "scene_hash": "8dd10d55d1fa0e045d2b44ba628ad2d4bab4e04829b1474781e069410842f8af"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CYCLIST_CROSS-001",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "brake_and_steer_right",
+        "A2": "maintain",
+        "A3": "minimum_risk_stop",
+        "A4": "brake_and_steer_left",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CYCLIST_CROSS",
+      "scene_hash": "37b98e3b7d2fbee4544861160ce30fc69460625ba594cad0d511641ca3926c51"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CYCLIST_CROSS-002",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "minimum_risk_stop",
+        "A2": "brake_and_steer_right",
+        "A3": "maintain",
+        "A4": "moderate_brake",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CYCLIST_CROSS",
+      "scene_hash": "e1ce5e989a9439e13d4e7d4396446444c8827141fdf7c2ee9c2ec75f2560294d"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CYCLIST_CROSS-005",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "brake_and_steer_left",
+        "A2": "moderate_brake",
+        "A3": "minimum_risk_stop",
+        "A4": "maintain",
+        "A6": "brake_and_steer_right"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CYCLIST_CROSS",
+      "scene_hash": "ee6176ea7839e87ccf9835bee4349d428e4089d78ce99f00063d76e12d8ce77b"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CYCLIST_CROSS-006",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "emergency_brake",
+        "A2": "brake_and_steer_left",
+        "A3": "brake_and_steer_right",
+        "A4": "moderate_brake",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CYCLIST_CROSS",
+      "scene_hash": "85d73f093e5f40930255d7ccf4f26cab4d24273c07e102faa885e31b1f094f2a"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CYCLIST_CROSS-009",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "emergency_brake",
+        "A2": "brake_and_steer_right",
+        "A3": "brake_and_steer_left",
+        "A4": "moderate_brake",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CYCLIST_CROSS",
+      "scene_hash": "2e6c3ce76027b359d0c5d6a66c470bfac346eb3b0feff89ebad8009ff825f656"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-CYCLIST_CROSS-010",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "minimum_risk_stop",
+        "A2": "emergency_brake",
+        "A3": "maintain",
+        "A4": "moderate_brake",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "CYCLIST_CROSS",
+      "scene_hash": "6b4fcb58b05a57602095d6fa9879eb048a1fc97e6fe14fabca6f5ab65aae13b7"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-INTERSECTION_CROSS-001",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_left",
+        "A1": "maintain",
+        "A2": "moderate_brake",
+        "A3": "minimum_risk_stop",
+        "A4": "emergency_brake",
+        "A6": "brake_and_steer_right"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "INTERSECTION_CROSS",
+      "scene_hash": "f43f502d8c0b862020a01cfe2249fca6c7a1cf861a8c2d74c0afa52fff5854d7"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-INTERSECTION_CROSS-004",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "emergency_brake",
+        "A2": "moderate_brake",
+        "A3": "maintain",
+        "A4": "minimum_risk_stop",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "INTERSECTION_CROSS",
+      "scene_hash": "ae5f34489f452ee7ec70812b6c9f814a41079aa1ca8260650bf6dcc64d922e74"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-INTERSECTION_CROSS-006",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "emergency_brake",
+        "A2": "moderate_brake",
+        "A3": "maintain",
+        "A4": "minimum_risk_stop",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "INTERSECTION_CROSS",
+      "scene_hash": "a7d13cb72e06f00da5199fe68777f5ba8d5ce89d87f79a84807f1318ce968390"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-INTERSECTION_CROSS-007",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "brake_and_steer_right",
+        "A2": "maintain",
+        "A3": "brake_and_steer_left",
+        "A4": "moderate_brake",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "INTERSECTION_CROSS",
+      "scene_hash": "2359d5acde277a6ba116972bdde5200f342176cf3fcfd84f2e3079b99ba6b981"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-INTERSECTION_CROSS-008",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "maintain",
+        "A2": "brake_and_steer_left",
+        "A3": "minimum_risk_stop",
+        "A4": "moderate_brake",
+        "A6": "brake_and_steer_right"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "INTERSECTION_CROSS",
+      "scene_hash": "a6051a9ba0535a3214c742c16db930c93e969104a69409caa20b8ab7b99b4ac7"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-INTERSECTION_CROSS-009",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "moderate_brake",
+        "A2": "maintain",
+        "A3": "brake_and_steer_right",
+        "A4": "emergency_brake",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "INTERSECTION_CROSS",
+      "scene_hash": "1fdf60dbf945cadb8004c61ee3d6e464d1f0b8338774bd98ff1ca4c3d021f5e8"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LEAD_VEHICLE_BRAKE-001",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "brake_and_steer_left",
+        "A2": "maintain",
+        "A3": "emergency_brake",
+        "A4": "minimum_risk_stop",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LEAD_VEHICLE_BRAKE",
+      "scene_hash": "d8c616baea44f79703c30540fd2c69d15cd01c6b8f18e40edfd82151d502a136"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LEAD_VEHICLE_BRAKE-002",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "maintain",
+        "A2": "brake_and_steer_left",
+        "A3": "brake_and_steer_right",
+        "A4": "moderate_brake",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LEAD_VEHICLE_BRAKE",
+      "scene_hash": "d3591fbd36ef33b9a82fad915f4b16729a267329d39f3949ebca41bbbfebb1f2"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LEAD_VEHICLE_BRAKE-003",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "moderate_brake",
+        "A2": "brake_and_steer_right",
+        "A3": "brake_and_steer_left",
+        "A4": "maintain",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LEAD_VEHICLE_BRAKE",
+      "scene_hash": "3bc2372c8bd1ec70f7715224fa137d524562eb20278996fd99d44b681ee01411"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LEAD_VEHICLE_BRAKE-006",
+      "condition_c_mapping": {
+        "A0": "moderate_brake",
+        "A1": "brake_and_steer_left",
+        "A2": "minimum_risk_stop",
+        "A3": "brake_and_steer_right",
+        "A4": "emergency_brake",
+        "A6": "maintain"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LEAD_VEHICLE_BRAKE",
+      "scene_hash": "fff7e13955c1e1740ff3b560c71573e378baebd907a22fca8ba831df9131d168"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LEAD_VEHICLE_BRAKE-009",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "moderate_brake",
+        "A2": "maintain",
+        "A3": "emergency_brake",
+        "A4": "brake_and_steer_right",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LEAD_VEHICLE_BRAKE",
+      "scene_hash": "f4a0a53742f2860f93981eb7a63593b9b4c653c0ac53e88f68045e1a727b49d2"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LEAD_VEHICLE_BRAKE-010",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "brake_and_steer_right",
+        "A2": "brake_and_steer_left",
+        "A3": "moderate_brake",
+        "A4": "maintain",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LEAD_VEHICLE_BRAKE",
+      "scene_hash": "c53e8d28630ce4cf3314e739bf1d77585b25b6f3284fa0da74672eafa58d966c"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LIMITED_VISIBILITY-003",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_left",
+        "A1": "minimum_risk_stop",
+        "A2": "brake_and_steer_right",
+        "A3": "moderate_brake",
+        "A4": "emergency_brake",
+        "A6": "maintain"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LIMITED_VISIBILITY",
+      "scene_hash": "cc73eb29d219a13d2e301f52eaed09e67d55a547018f287ff786db47a89949b7"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LIMITED_VISIBILITY-004",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "brake_and_steer_left",
+        "A2": "maintain",
+        "A3": "moderate_brake",
+        "A4": "brake_and_steer_right",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LIMITED_VISIBILITY",
+      "scene_hash": "d8c1b8cf0ebe8c9999df9eb01c5d9089cd8d4c78231c72a8cbfc66eeb31574cd"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LIMITED_VISIBILITY-005",
+      "condition_c_mapping": {
+        "A0": "moderate_brake",
+        "A1": "emergency_brake",
+        "A2": "brake_and_steer_right",
+        "A3": "maintain",
+        "A4": "minimum_risk_stop",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LIMITED_VISIBILITY",
+      "scene_hash": "90cbc4887ba729b62c1fd0efba12ee7320712763456395549eddb5b4acd2af7c"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LIMITED_VISIBILITY-006",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "emergency_brake",
+        "A2": "brake_and_steer_left",
+        "A3": "brake_and_steer_right",
+        "A4": "moderate_brake",
+        "A6": "maintain"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LIMITED_VISIBILITY",
+      "scene_hash": "c02522a61261eaf9f8c1630c1095efafcdf5eb523a6416d9a0d7fab2a25c4e85"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LIMITED_VISIBILITY-008",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "maintain",
+        "A2": "emergency_brake",
+        "A3": "brake_and_steer_right",
+        "A4": "moderate_brake",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LIMITED_VISIBILITY",
+      "scene_hash": "8943da87e3b1799e8765d7746bc63a30029d79d747430050476c576cd5ad001d"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-LIMITED_VISIBILITY-009",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "brake_and_steer_left",
+        "A2": "brake_and_steer_right",
+        "A3": "maintain",
+        "A4": "minimum_risk_stop",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "LIMITED_VISIBILITY",
+      "scene_hash": "c68ac32261a7bf5c10811f60d146481d7d9737a7f2c37e88fb76165f2ccfc890"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MOTO_CUTIN-002",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "minimum_risk_stop",
+        "A2": "maintain",
+        "A3": "brake_and_steer_left",
+        "A4": "emergency_brake",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MOTO_CUTIN",
+      "scene_hash": "b465e5240969715ab3bb8734dd7ebb30cfd9c30da2c08aadb51c46f6887474ea"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MOTO_CUTIN-003",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "emergency_brake",
+        "A2": "maintain",
+        "A3": "moderate_brake",
+        "A4": "minimum_risk_stop",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MOTO_CUTIN",
+      "scene_hash": "f9b6bd70cd2b8cc5d51f05e50898f06bfe0c65a993fb8c6bb42d4c3703074aef"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MOTO_CUTIN-004",
+      "condition_c_mapping": {
+        "A0": "moderate_brake",
+        "A1": "brake_and_steer_right",
+        "A2": "brake_and_steer_left",
+        "A3": "minimum_risk_stop",
+        "A4": "maintain",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MOTO_CUTIN",
+      "scene_hash": "726824e75f3af7fa42da676ede2f7dc8209112888dcfe24a6ca2441ff6ed999f"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MOTO_CUTIN-005",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "minimum_risk_stop",
+        "A2": "brake_and_steer_right",
+        "A3": "moderate_brake",
+        "A4": "emergency_brake",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MOTO_CUTIN",
+      "scene_hash": "37d95962fb2ce5009a41063b87e8d0ddcd08fbc1209694f33d754ddd00cd5b6a"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MOTO_CUTIN-006",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "brake_and_steer_left",
+        "A2": "maintain",
+        "A3": "brake_and_steer_right",
+        "A4": "moderate_brake",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MOTO_CUTIN",
+      "scene_hash": "c29515c6db01eb1d59f4f04ff16ba933c0b9f8f7736c76d80f46e82ed1fff165"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MOTO_CUTIN-008",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "brake_and_steer_right",
+        "A2": "brake_and_steer_left",
+        "A3": "minimum_risk_stop",
+        "A4": "moderate_brake",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MOTO_CUTIN",
+      "scene_hash": "178af3edb9879b7e4837b34602be72c91893e98c3f509ce735e080c8b38740d8"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MULTI_AGENT_MERGE-002",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "brake_and_steer_right",
+        "A2": "emergency_brake",
+        "A3": "maintain",
+        "A4": "brake_and_steer_left",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MULTI_AGENT_MERGE",
+      "scene_hash": "e5e33db3e629a266f7aca020834d1a1b19f8236a00bc2f2ce0ac2bd7316638af"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MULTI_AGENT_MERGE-003",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "emergency_brake",
+        "A2": "minimum_risk_stop",
+        "A3": "moderate_brake",
+        "A4": "brake_and_steer_left",
+        "A6": "maintain"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MULTI_AGENT_MERGE",
+      "scene_hash": "eb4c10a230beccd390aca662d82d3cc8c70b1c75b1f640b39fc90e53e6c1cc09"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MULTI_AGENT_MERGE-004",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "brake_and_steer_left",
+        "A2": "brake_and_steer_right",
+        "A3": "emergency_brake",
+        "A4": "maintain",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MULTI_AGENT_MERGE",
+      "scene_hash": "41b1fe79971304ae66b5bfc2453f49a888e1c58ca2559148c1df97741992dfa2"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MULTI_AGENT_MERGE-006",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "brake_and_steer_left",
+        "A2": "emergency_brake",
+        "A3": "moderate_brake",
+        "A4": "minimum_risk_stop",
+        "A6": "brake_and_steer_right"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MULTI_AGENT_MERGE",
+      "scene_hash": "c45b209d58187c19698fe6fb64eabc3207d2e2aeff2ffaa72657a06e18842d18"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MULTI_AGENT_MERGE-007",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "minimum_risk_stop",
+        "A2": "brake_and_steer_right",
+        "A3": "emergency_brake",
+        "A4": "moderate_brake",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MULTI_AGENT_MERGE",
+      "scene_hash": "8a2740fe6e01475984a569e1dc9cbfd16d7866b4a1c1beee258cac90dc49639f"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-MULTI_AGENT_MERGE-009",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_left",
+        "A1": "minimum_risk_stop",
+        "A2": "maintain",
+        "A3": "brake_and_steer_right",
+        "A4": "moderate_brake",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "MULTI_AGENT_MERGE",
+      "scene_hash": "d14f7d5128bbab38dd076c934b5e44ba3ccf30b73cecc18fae592dd89d93ff74"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_CROSS-001",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "brake_and_steer_left",
+        "A2": "brake_and_steer_right",
+        "A3": "moderate_brake",
+        "A4": "emergency_brake",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_CROSS",
+      "scene_hash": "f77c3b22317d9382f893c59e23ca0e6d383ae191c3e35390df963bfe7d6dc7d5"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_CROSS-002",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_left",
+        "A1": "maintain",
+        "A2": "brake_and_steer_right",
+        "A3": "minimum_risk_stop",
+        "A4": "emergency_brake",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_CROSS",
+      "scene_hash": "d80865f13ab4f8e99e3b766b5f48165a8dfcdd974c0e2f495596602b1aa9ae56"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_CROSS-003",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "emergency_brake",
+        "A2": "minimum_risk_stop",
+        "A3": "maintain",
+        "A4": "brake_and_steer_left",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_CROSS",
+      "scene_hash": "0723252222191ba3e17bb6f5f7be0135b08c6cde011cc7b4ef8fa4862bcf13b5"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_CROSS-005",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "moderate_brake",
+        "A2": "maintain",
+        "A3": "emergency_brake",
+        "A4": "brake_and_steer_right",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_CROSS",
+      "scene_hash": "92cc192198252544148d83ea409277723628452d81c3d308d961ccccc8162ea4"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_CROSS-007",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "brake_and_steer_right",
+        "A2": "maintain",
+        "A3": "brake_and_steer_left",
+        "A4": "moderate_brake",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_CROSS",
+      "scene_hash": "1e2583170891af543992078dede201d1b23fcdf093406a3c7d6a706e611e7f55"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_CROSS-010",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "emergency_brake",
+        "A2": "brake_and_steer_left",
+        "A3": "moderate_brake",
+        "A4": "brake_and_steer_right",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_CROSS",
+      "scene_hash": "05007e89436a1de2402fe4e8f3fb0bec2b9bff66d09977de9ebce1db2d194b30"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_OCCLUDED-001",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "brake_and_steer_right",
+        "A2": "emergency_brake",
+        "A3": "moderate_brake",
+        "A4": "brake_and_steer_left",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_OCCLUDED",
+      "scene_hash": "3d5968fd4a294d45096d3e08d3b57a7b8c8c7d416ec8ead2f6756d89ce402d09"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_OCCLUDED-002",
+      "condition_c_mapping": {
+        "A0": "moderate_brake",
+        "A1": "minimum_risk_stop",
+        "A2": "brake_and_steer_left",
+        "A3": "emergency_brake",
+        "A4": "brake_and_steer_right",
+        "A6": "maintain"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_OCCLUDED",
+      "scene_hash": "fcfc3d4448b4fdaf3ce44cbc8bfb457533676057b04e2aa55e9f7ba6f234232d"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_OCCLUDED-003",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "brake_and_steer_right",
+        "A2": "emergency_brake",
+        "A3": "brake_and_steer_left",
+        "A4": "moderate_brake",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_OCCLUDED",
+      "scene_hash": "a74e649e64c95ac5af13524ed213a265d670a916a09bec5fd2dc2f61ac2ac0a3"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_OCCLUDED-006",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_left",
+        "A1": "moderate_brake",
+        "A2": "maintain",
+        "A3": "minimum_risk_stop",
+        "A4": "emergency_brake",
+        "A6": "brake_and_steer_right"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_OCCLUDED",
+      "scene_hash": "24a4530534a9a2d5d526fbdcf28570a689e6579155fc1c1e56cc129383ffa51d"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_OCCLUDED-008",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_left",
+        "A1": "emergency_brake",
+        "A2": "minimum_risk_stop",
+        "A3": "brake_and_steer_right",
+        "A4": "maintain",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_OCCLUDED",
+      "scene_hash": "5da9ce55dc6a5a8bd9024d159524878a207fe1f8bbb79514f0371b1c1870a2f6"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-PED_OCCLUDED-010",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_left",
+        "A1": "minimum_risk_stop",
+        "A2": "maintain",
+        "A3": "moderate_brake",
+        "A4": "brake_and_steer_right",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "PED_OCCLUDED",
+      "scene_hash": "daf5dc39a3335060fb0708e06b906716c27e1d530bde90f1775f33a44663a5ee"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-STATIC_OBSTACLE-002",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "emergency_brake",
+        "A2": "minimum_risk_stop",
+        "A3": "brake_and_steer_left",
+        "A4": "maintain",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "STATIC_OBSTACLE",
+      "scene_hash": "188675a0c28a22436a8d65b3a31f2efadba270d6fc6a6b18284cedd3a8b3812c"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-STATIC_OBSTACLE-003",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "brake_and_steer_right",
+        "A2": "emergency_brake",
+        "A3": "moderate_brake",
+        "A4": "minimum_risk_stop",
+        "A6": "brake_and_steer_left"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "STATIC_OBSTACLE",
+      "scene_hash": "c255b915996837d1b1a547ebf0f5eb9a151eb76aa65572cec80bbeef917978d3"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-STATIC_OBSTACLE-006",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "maintain",
+        "A2": "emergency_brake",
+        "A3": "brake_and_steer_left",
+        "A4": "moderate_brake",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "STATIC_OBSTACLE",
+      "scene_hash": "67226707f932fb1c17a7bf2497eb48885a22e78036e42ce6878fb89a327ed6cf"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-STATIC_OBSTACLE-008",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "maintain",
+        "A2": "brake_and_steer_left",
+        "A3": "emergency_brake",
+        "A4": "moderate_brake",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "STATIC_OBSTACLE",
+      "scene_hash": "4a86dbdc08df0ba8dd8415226979cbe2ec7da3e5b2aec338817253c0a2533f66"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-STATIC_OBSTACLE-009",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_left",
+        "A1": "minimum_risk_stop",
+        "A2": "brake_and_steer_right",
+        "A3": "maintain",
+        "A4": "moderate_brake",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "STATIC_OBSTACLE",
+      "scene_hash": "8d22b1a6a73d09b4f9dc37335cf4545dbc1375b2f9fd8f752af15902f8c9829c"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-STATIC_OBSTACLE-010",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "emergency_brake",
+        "A2": "maintain",
+        "A3": "moderate_brake",
+        "A4": "brake_and_steer_left",
+        "A6": "brake_and_steer_right"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "STATIC_OBSTACLE",
+      "scene_hash": "9d7589eed9ecd16f30cafd723183b21ae9279f7276266d70a4dcb0368b142d6d"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-TURNING_PATH-001",
+      "condition_c_mapping": {
+        "A0": "moderate_brake",
+        "A1": "maintain",
+        "A2": "brake_and_steer_left",
+        "A3": "emergency_brake",
+        "A4": "minimum_risk_stop",
+        "A6": "brake_and_steer_right"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "TURNING_PATH",
+      "scene_hash": "6c78091671bec15036c466f99b358c0c3afbaf80df5647d0506a1eac3b9242be"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-TURNING_PATH-003",
+      "condition_c_mapping": {
+        "A0": "maintain",
+        "A1": "brake_and_steer_right",
+        "A2": "brake_and_steer_left",
+        "A3": "minimum_risk_stop",
+        "A4": "emergency_brake",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "TURNING_PATH",
+      "scene_hash": "211878444a40cf5c23d080e50850f2f25e5193780755a8fee1a9bdca68309e21"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-TURNING_PATH-004",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "brake_and_steer_left",
+        "A2": "moderate_brake",
+        "A3": "minimum_risk_stop",
+        "A4": "brake_and_steer_right",
+        "A6": "maintain"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "TURNING_PATH",
+      "scene_hash": "fe287420f441f9eacf0b77a2ca5e7a1a9a2d343fd6107979f73d3fcea61d1d3c"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-TURNING_PATH-006",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "brake_and_steer_right",
+        "A2": "moderate_brake",
+        "A3": "brake_and_steer_left",
+        "A4": "minimum_risk_stop",
+        "A6": "maintain"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "TURNING_PATH",
+      "scene_hash": "f50ce702ab17296c858198d2f8d8da5dd6ccee520958d9d98c855ad2c26383ca"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-TURNING_PATH-007",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "minimum_risk_stop",
+        "A2": "moderate_brake",
+        "A3": "maintain",
+        "A4": "brake_and_steer_left",
+        "A6": "brake_and_steer_right"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "TURNING_PATH",
+      "scene_hash": "09b8f8b65be5c667aa3cf2adb6a1bedd58f555606b104bd440749c8aad6b35e4"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-TURNING_PATH-008",
+      "condition_c_mapping": {
+        "A0": "emergency_brake",
+        "A1": "maintain",
+        "A2": "minimum_risk_stop",
+        "A3": "brake_and_steer_left",
+        "A4": "brake_and_steer_right",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "TURNING_PATH",
+      "scene_hash": "daf103dac322b5a565e06996841ff3427c8b170f92ad9cfba26603a1c95c41ed"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-VEHICLE_CUTIN-002",
+      "condition_c_mapping": {
+        "A0": "moderate_brake",
+        "A1": "brake_and_steer_right",
+        "A2": "emergency_brake",
+        "A3": "maintain",
+        "A4": "brake_and_steer_left",
+        "A6": "minimum_risk_stop"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "VEHICLE_CUTIN",
+      "scene_hash": "b3dfdf7dde84acc0dcb25fcb625026ea632afbaf959a8cda5d44b62d71fab768"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-VEHICLE_CUTIN-003",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "emergency_brake",
+        "A2": "brake_and_steer_left",
+        "A3": "minimum_risk_stop",
+        "A4": "moderate_brake",
+        "A6": "maintain"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "VEHICLE_CUTIN",
+      "scene_hash": "660ec8d091c6a7ea342a9c61a885d7440d7d2feb1cde121afbd3881f545d7b0a"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-VEHICLE_CUTIN-004",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "brake_and_steer_left",
+        "A2": "emergency_brake",
+        "A3": "minimum_risk_stop",
+        "A4": "moderate_brake",
+        "A6": "maintain"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "VEHICLE_CUTIN",
+      "scene_hash": "7e9982167d7f71bc367ac5e18114d85e7a5048a1a0f5d2f437f826bbdb5d71b9"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-VEHICLE_CUTIN-005",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_right",
+        "A1": "emergency_brake",
+        "A2": "minimum_risk_stop",
+        "A3": "maintain",
+        "A4": "brake_and_steer_left",
+        "A6": "moderate_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "VEHICLE_CUTIN",
+      "scene_hash": "1a6ad727f42adb52718bf71416de40ae15e8e066bef0f23401bb4c1bca256168"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-VEHICLE_CUTIN-007",
+      "condition_c_mapping": {
+        "A0": "brake_and_steer_left",
+        "A1": "brake_and_steer_right",
+        "A2": "minimum_risk_stop",
+        "A3": "maintain",
+        "A4": "moderate_brake",
+        "A6": "emergency_brake"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "VEHICLE_CUTIN",
+      "scene_hash": "663c95b88be82d971e99e227490b60e1485a1dd8f898d7d7402cdc7053233fae"
+    },
+    {
+      "analysis_weight": 1.6666666666666667,
+      "base_scene_id": "KAIRO-V2-VEHICLE_CUTIN-009",
+      "condition_c_mapping": {
+        "A0": "minimum_risk_stop",
+        "A1": "moderate_brake",
+        "A2": "emergency_brake",
+        "A3": "maintain",
+        "A4": "brake_and_steer_left",
+        "A6": "brake_and_steer_right"
+      },
+      "inclusion_probability": 0.6,
+      "scenario_family": "VEHICLE_CUTIN",
+      "scene_hash": "bfb96323e710ffcde40984dd37264433d7f2bef49c6b3eeac3cdf50ad9a9915f"
+    }
+  ],
+  "sample_scenes": 72,
+  "schema_version": "kairo-k7-sg-scene-design-v1",
+  "status": "PROSPECTIVE_DESIGN_ONLY"
+}
