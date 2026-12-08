@@ -2,6 +2,7 @@
 """Restart-safe K7-SG substantive runner over the frozen v2 manifest."""
 from __future__ import annotations
 import argparse,json,sys,time
+from datetime import datetime, timezone
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]; sys.path.insert(0,str(ROOT))
 from kairokrisis.execution import Ledger,dispatch_once,authenticated_headers
@@ -15,6 +16,14 @@ def verify(row):
  for k in ('request_body_sha256','request_body_bytes','request_envelope_sha256'):
   if s[k]!=row[k]: raise RuntimeError('FROZEN_PAYLOAD_INTEGRITY_FAILURE:'+k)
  return s
+def quota_wait_active(state):
+ if state.get('state')!='QUOTA_DEFERRED' or not state.get('next_eligible_utc'):
+  return False
+ try:
+  eligible=datetime.fromisoformat(state['next_eligible_utc'].replace('Z','+00:00'))
+  return datetime.now(timezone.utc) < eligible
+ except (TypeError,ValueError):
+  return True
 def main():
  ap=argparse.ArgumentParser(); ap.add_argument('--dry-run',action='store_true'); ap.add_argument('--limit',type=int); args=ap.parse_args()
  gate=json.loads(GATE.read_text())
@@ -31,6 +40,10 @@ def main():
    if args.limit and attempted>=args.limit: break
    continue
   if ledger.terminal(row['observation_id']): continue
+  if quota_wait_active(ledger.state(row['observation_id'])):
+   state=ledger.state(row['observation_id'])
+   print(json.dumps({'runner':'QUOTA_WAIT','observation_id':row['observation_id'],'next_resume_utc':state.get('next_eligible_utc')}),flush=True)
+   return
   verify(row)
   current=verify(row)
   while not ledger.terminal(row['observation_id']):
