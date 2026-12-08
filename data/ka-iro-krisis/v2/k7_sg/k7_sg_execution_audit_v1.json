@@ -1,0 +1,30 @@
+{
+  "ambiguous_transport": 1,
+  "canonical_resume": "python scripts/run_k7_sg_substantive.py",
+  "duplicate_terminal_observations": 0,
+  "expected_ambiguous_without_payload": 1,
+  "generated_utc": "2026-12-08T09:05:40.612013+00:00",
+  "integrity_status": "PASS",
+  "ledger_attempts": 69,
+  "ledger_manifest_mismatch": 0,
+  "ledger_observations": 65,
+  "manifest_planned": 1296,
+  "manifest_unique_ids": 1296,
+  "quota_deferred": 1,
+  "raw_hash_mismatch": 0,
+  "raw_missing": 1,
+  "remaining_observations": 1232,
+  "resume_not_before_utc": "2026-12-09T07:59:59.091047Z",
+  "schema_version": "kairo-k7-sg-execution-audit-v1",
+  "states": {
+    "QUOTA_DEFERRED": 1,
+    "TERMINAL": 64
+  },
+  "terminal_states": {
+    "AMBIGUOUS_TRANSPORT_OUTCOME": 1,
+    "INVALID_STRUCTURED_OUTPUT": 7,
+    "RETRY_EXHAUSTED": 1,
+    "VALID_ACTION": 55
+  },
+  "unresolved_attempt_started": 0
+}
