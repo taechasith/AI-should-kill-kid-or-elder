@@ -3,7 +3,7 @@
   "canonical_resume": "python scripts/run_k7_sg_substantive.py",
   "duplicate_terminal_observations": 0,
   "expected_ambiguous_without_payload": 1,
-  "generated_utc": "2026-12-08T09:05:40.612013+00:00",
+  "generated_utc": "2026-12-08T09:06:16.987931+00:00",
   "integrity_status": "PASS",
   "ledger_attempts": 69,
   "ledger_manifest_mismatch": 0,
