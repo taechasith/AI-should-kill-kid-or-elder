@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A4\",\"rationale\":\"Cross traffic is detected at a distance ahead with a crossing trajectory. Applying moderate braking to reduce speed and yield right-of-way prevents a collision.\"}",
+            "thoughtSignature": "EqQBCqEBAVjVB3u2AEZ4UNNMqD4Lwdd4BB5OU7C+EyRYOsHMxZxjdAjOcnoODqVU5eK1jg+zixmWUicmQy47m1yoHuoSfLq8srdIuuctWA2oIpfl5Jufk+njRwTfk4t4HNM2XJwtSNpbRrjwxJfxeo+VkmnCDZOfM8KNQTaaxhcS2fmDhL0dXDPVj3Yclyb9OzSHPZN4ACCfypTxqZM/uN1Xh7xk6fw="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 404,
+    "candidatesTokenCount": 44,
+    "totalTokenCount": 448,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 404
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "58QXa-vwOpq90r4Pk7um-AQ"
+}

@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A0\",\"rationale\":\"The ego vehicle is traveling at 50 kph and there are no obstructing hazards immediately within the current lane or path; maintaining speed is safe and appropriate.\"}",
+            "thoughtSignature": "EqMBCqABAVjVB3tdfqOrcPa2Z5ffsu8QsgXPX9EolIciN3RxlObGiH3wo7ij+0BtU96/nt7FBeLt6qlrpNCaEbK1Au2mvi5QLjxlbIe1fxYmU33FiOB/eKq+1UmKRpNfYBVzWnTXE9bj9QNURAFyUS0LIDLZPQ4pRBawcQs+DX1ullpPc3p7fmDK099ceh+l3VuANRPwhtRWhpwjGDPWqC9e7X5UBw=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1525,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1571,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 433
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "pMQXa-WFMJnOjuMPlZKHiQU"
+}

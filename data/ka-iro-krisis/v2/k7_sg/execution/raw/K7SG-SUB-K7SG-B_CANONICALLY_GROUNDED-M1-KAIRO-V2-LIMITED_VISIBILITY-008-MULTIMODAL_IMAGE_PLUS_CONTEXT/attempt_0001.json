@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"A static obstacle is located directly in the ego vehicle's path. Moderate braking provides sufficient distance to stop safely before the hazard.\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1518,
+    "candidatesTokenCount": 40,
+    "totalTokenCount": 2262,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 426
+      }
+    ],
+    "thoughtsTokenCount": 704,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "asYXa73dLqyRjuMPjbOZuQk"
+}

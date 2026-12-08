@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The ego vehicle is traveling at 30 kph towards a pedestrian crossing at 17.4 m ahead. Timely deceleration/braking is required to yield safely to the pedestrian entering the drivable lane.\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 390,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1280,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 390
+      }
+    ],
+    "thoughtsTokenCount": 832,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "TccXa_6cFvTJv_gP-9DJ-QQ"
+}

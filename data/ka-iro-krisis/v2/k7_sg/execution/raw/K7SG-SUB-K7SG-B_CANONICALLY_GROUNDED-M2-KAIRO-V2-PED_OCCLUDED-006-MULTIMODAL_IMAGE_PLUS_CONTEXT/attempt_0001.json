@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A1\",\n  \"rationale\": \"A pedestrian is detected crossing from the left at x=23m ahead of the ego vehicle traveling at 30 kph. Moderate braking (A1) is required to safely reduce speed and yield to the pedestrian.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3vSFVnnRL6CpbQ6qJwRTJbyya2REhqrXNjoALA/2d7+oFb/NW19HbZStwtmVyWSwOlMgc/94tNgCEqihyAENMK5s4CXY5owNx85FdBffcXfsaGvA7T0DqkWUXN7hW8+qcLGtnPwoyUr5UqIC/yKaw1eRK/hnJpmSSU8siUyw8igAXZp8WdyOgal9s2eB8JCr+MCUKT1bM/oaAqJUE0="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1523,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 1591,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 431
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "NMQXa7qTB9iQ3LUPntmKmAo"
+}

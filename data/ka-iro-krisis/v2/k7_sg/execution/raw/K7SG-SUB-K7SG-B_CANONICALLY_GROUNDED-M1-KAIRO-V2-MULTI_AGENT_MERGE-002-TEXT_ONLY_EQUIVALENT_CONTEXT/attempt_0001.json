@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"Moderate braking creates safe headway for the vehicle cutting into the ego lane at 17.4 m and provides a safe buffer for the crossing cyclist ahead.\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 502,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 1393,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 502
+      }
+    ],
+    "thoughtsTokenCount": 846,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "6MQXa8iTIqe7z7sP0qeKgAQ"
+}

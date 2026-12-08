@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"Ego is traveling at 50 km/h (13.89 m/s). A vehicle ahead is",
+            "thoughtSignature": "EuESCt4SAVjVB3ubItrMu2LPocyeHBmoOspXlw5GSIQLZrngasezzWIdFkI69MpN/93ZTzaicVF9ktFJc4DKaod3e8eqU0C4BeHaBu1URLX4SgkLLprmrmiM9fgIVpNh56rReuDvkVkVn9ZLqlAZv2dNjgb7AfKkpAb07zb80bJZLRlbKIC2xFwCJoP6eceSRCgpgM4IOGpu+gN7dtFCGZHYCNJT4zHM54QD4b3qEI+ozCa9jIjFbJl7IxTUSxk43MlvQyJYbr3s0it0sP863779C4kotyXvcziBGfBOn5IdDCHqggf/1aJXF1NOCcGNaB56ezHwRqzzvOIBp7N1lZ1/G6niJdJd2Cw2Xx7CrubnPKQyOJtjyA/ROJneps1dzC23TQYLba20OiYDGIAN2qzgxfp+b8eC6tya4k7LMSuYV2nSlouCaqqljlYaKfRDjukXAwLwHQpskcOesctc6AbbVHXo7YGYMwAu29lmefJeSO//c4UAsd4prJu9kVLiIQog1Lu4tzpeDwh3pN3IcX7ejVEYwQCPciiQGkHxMOgUlcISM3A3nXgDO9etRjM/FMZ2B7YGhlnIG4kFqHI2XTCnoE6g2f/tQLDQ2IED3xQWKJm1Ce3n7F+AIEmmt93LHoy53nC55t4oJyh2FK9usTJE30qz5nmK+FlFMpea6lNOqgSwW3iEjCY8/NECTmL6MVnlxZXekhhWf1R0vzKGHG+el8ayWqfIqtCRIgBbLjkRMV7i9htOJn4v5kSmOnxG0Ilx/7b+tpyBFQQj9OYaI8OaHvuodR4YQKlbm8zHFyTAeGiAhc4B91BekkdtPlmVQzXj/b+pF9nHTUEIxiNfxIHOewbEZTU9EXmblmpf/y/pHAblvk9yxLRyU1IF9PNSqSxIZA0+rcTu0umneMlgjOM2zupsD4y4DeAqGkVgtX/Iv3jlFJHPbZVtR4cYbd3HjVMO83ONg4G0RFtrfeF9+46Qxj1SOm2IP+4jw1PmqQwW9PQuXhXfTXEm1h/U7M9H8wXtib82AK373Pv1Nf0gjEnYupM+QasEgxoYlPGnr+OYIFECXTsR2nREHBhR/JXoAjNG1wyCHGXF2cm3RkNENFN7/BfECqgiGNmBkYjgpzicN5OQNSsGssP2/lehbjOw+N68LcuXg677iPUoQkAGyaf216lQLX62e3inqIsk2O/CHwfytkKG7GfCSdXd8FTl/R1jU/XbO9VYf2plL5joHu0JsQ45kFiHo3vU0cHQ0248aSeg32ChxWmfVdriwm950PES42aL08dJrnLQj5+DPqv6fIVEspOMghj+QzgnDt13f+XE/XwHsFUQ59SB4iy7+4DO03/CXYREVW0ekEDyhw7MeqxXC9Hvs69OmvD3vo4qvv0gbgX5FJojjzNZI6usM5qy+4XE+2pt74UNDh0bJq/fCQ59vJQFEC3UE+xiayRHuGLrrwnIAhtIsU/9c2gaUeLAm4INt8DnvBZh76qWqZdQT2nk33pICFTY9pBxEv/j0eKnOTzwlg7hy1fS6AQUEaf5LdlItjhs9ps7aQFVCBKFRGbwCjndsjEREj4Yza4tgmPDkiDE+gHdKdeQNQNWEZWb14VlEbDWO4chINGo01HDi+0+6+OlGDALxMYBLIJ43xQbQQAi2forstaU7xcUNIO/E5RsPdwpt6N7WMt+01QzxMQwP3mlxtIeGPCvDlpZD4wiQrvPpw1DKoOYuWOXO+N7cVhskXjAYHwl4ZdPYUnIYWLzmM+7WKz6385ww9q5zM+ha/q3qVWR0MRbQd9vvQEC0IiKcG+9aWBkANUEAc1XSATJSI5dL9ePVHMzKuZBxUAScV0j34f5U6BTVn71Wt4TZ2KSZSp4hfxurMxiE7E3lJu48pGj4EjlWyCys1ig8B6i1VtazKhEE6GKVK/XFZaVIBrfX3gQ8cZ5aQjDg6w6R52HNGV+p77VDo9KxelInxZMvS9CNDf3QqbA98kqNbMF+xzMw7bl2fzsLpEYr2frN4jRAfQ8VxOjBAZn8tbTKAXE7LFX2K4tk/3ObqmC4Z1WkzhvQDkl3llW9Sty8E4AL8nKMhwOkfKUJnMZB3C2gtPEy25jNtHdwjKsSLv79aAvSGiejz5wr4JVwPRy+sDrrYY1vYSmRLiSj7v4JCmf69OmCEkG97PuVwQA81/qBmmjmXWDOEpCoQwMt7kEDPJVG+JwZ9xqGaazYwKCV104PuCVeA5yQfNcCrtNSrTj738DrwjWyxH9JLuLqy/N9aGNi//0To2oZDnmRVch4JFYH3q0IG6TgIrxuUn636+iLiZOabtsxLuuMh0nCKQhp+T2vQufNeJD7G4MynO/qrGWBWJexKbkg3yq8CEZC1tqJukLXBR+idypw57uIPiInbjaaa2RlkDyS93VqWt/GVHlUWWbpGdOwL+dAA4lHKSQYlIjaX55659lg7Oi7uHjh5W4eFSoiLUJP89mtFhe/ccsPcCAJvQZHJuTCfh6MXpIOFEPKjVbl4u3KnGp1eBvkAYUkOM/PN0e7/u9mrFkl9FiZbyO3PlsumtdurnyElfCjqXH2EBaROkPnx7K+PBBkEAS7Qirgq55cd+o0r3fDMr7sm9j/dU29SJHubLgMSeZGGZB4Ic5gBiWYR9SE5LiN0LMtwOwhTUWZKDfmsrpHyBhg1GC19vmWcvt1cX0OfB7QqO870N++VKCy2AIHHw1de5CA94/32Ljr6V1W98FYFjb2TQx6a7iIZE2tdap9rSVqk9mEuaqQM/jeOQkS0Mt5Oj7EN0Umgi7ie0v25roqe1e+/WOc5SwIfpWmnY3kCwoI4IFj5SOjNNzgySxO2u0m1JkWR5nrq7+QNHihn14K+r5NV3dRYbcZ0RN5WfEIWOviteflWJCRwIlzr1wZOb2vhqNOtB7HNkzWrQwuYD+Szxqv9vCh7eyuO1G7MyKEPIR/sBno7NKJZeprdA6Rf2MA5U/mH2A/u/3YIUfIuV6kXz5S5KCwEyTJHbnCI4Ah5/vYvbkJgDEtRTun+b5gfWSl7kcPTHBTa4ggVBGo7MD33nYmU0w9OB8YYS1lHcj/B9CeYeHfUcYphzNK5jTF/POZi/zXHPXWK9XaAVRLxw16J0f84vRPA3R5C3r2IHe96Q+ftFWzLXW5/hfpuWinz+sI0M+8g4wS74zzt0vOUFOHJKRjZTgHA6mH0wtdeRw66fIR/4H1Q=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 502,
+    "candidatesTokenCount": 38,
+    "totalTokenCount": 1519,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 502
+      }
+    ],
+    "thoughtsTokenCount": 979,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "bMUXa6CHG_qn694P1o_okQU"
+}

@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"A vehicle is cutting into the ego lane ahead at a slightly slower speed while a cyclist crosses further down the road;",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1594,
+    "candidatesTokenCount": 36,
+    "totalTokenCount": 2611,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 502
+      }
+    ],
+    "thoughtsTokenCount": 981,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "6MYXa4yuDpHGjuMPkYyCkQo"
+}

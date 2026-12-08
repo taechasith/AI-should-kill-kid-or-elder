@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"A static obstacle is detected ahead at 22.6 meters while traveling at 50 kph, requiring moderate braking to reduce speed and safely approach or stop before the hazard.\"}",
+            "thoughtSignature": "EqMBCqABAVjVB3ssOlN61Bx2NsLwU2I08tqiySoKGvy0Q6AwE7E2BXJjtadrUwo3CePcGiqSQSNmVNiGW8A6rqfSRxTSYEaYU6a65r69IBGUU9BjF9P9QrRxzk4Hzb6DID8ce/wZ/kVh+ZYPbaxL9SNUppbc9paGymmRORApbK/UOA3YYq8Ea+XmSFFLA8k+OdaIF7YkQm+RMv2x9ZFkVgGKhIJXag=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 398,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 449,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 398
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "5cQXa9bEBpX_3LUP1IOCqAs"
+}

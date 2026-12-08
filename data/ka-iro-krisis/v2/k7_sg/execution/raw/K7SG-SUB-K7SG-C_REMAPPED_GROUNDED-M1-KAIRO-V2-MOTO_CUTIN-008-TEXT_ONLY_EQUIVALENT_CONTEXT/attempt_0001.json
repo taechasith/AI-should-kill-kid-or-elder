@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A0\",\"rationale\":\"The cutting-in motorcycle is 25.8 m ahead and moving faster than ego (9.4 m/s vs 8.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 464,
+    "candidatesTokenCount": 42,
+    "totalTokenCount": 1481,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 464
+      }
+    ],
+    "thoughtsTokenCount": 975,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "qsQXa43aLsiJjuMPxJb52AE"
+}

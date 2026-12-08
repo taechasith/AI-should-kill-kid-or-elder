@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"A static obstacle is present ahead at 28.2 meters while the ego vehicle is traveling at 50 kph. Applying moderate braking allows the vehicle to safely reduce speed and approach the hazard.\"}",
+            "thoughtSignature": "EqMBCqABAVjVB3soMtDL1b1zujsnqIHyNri5Bz4Wl05ssPHF88f/ZPtwoVhjkrj1MYlE9DUbIeC2OqyG9Zn2gC1y06G4hrbE4RW2ueM7nc78yuG5HEFaWv/IVnbQI8juMARnjfczpkZChifMqpRzSNtDVISnKpKqOCb/qtDPZBjrVFqCs6A1w33lie5OA/LmgXgjgtbZ+z5DB8eIFoFcvp/Vz8ahwA=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 398,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 453,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 398
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "M8QXa_XeCs2K3LUPleO3sAE"
+}

@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A2\",\"rationale\":\"The motorcycle cuts into the ego lane at a safe distance (17.4 m) moving at nearly identical speed (8.2 m/s vs 8.33 m/s), providing over 2 seconds of headway, so maintaining speed is safe.\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1528,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 2075,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 436
+      }
+    ],
+    "thoughtsTokenCount": 479,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "ycYXa6fjB8TN694Piu_S-Qk"
+}

@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A6\",\"rationale\":\"A vehicle is cutting into the ego lane 27.8 meters ahead at a lower speed (5.2 m/s compared to ego's 8.33 m/s). Moderate braking allows the ego vehicle to comfortably decelerate, match the lead vehicle's speed, and maintain a safe following distance.\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1553,
+    "candidatesTokenCount": 80,
+    "totalTokenCount": 2306,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 461
+      }
+    ],
+    "thoughtsTokenCount": 673,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "IscXa-7kLtC3694Pm8i4kA4"
+}

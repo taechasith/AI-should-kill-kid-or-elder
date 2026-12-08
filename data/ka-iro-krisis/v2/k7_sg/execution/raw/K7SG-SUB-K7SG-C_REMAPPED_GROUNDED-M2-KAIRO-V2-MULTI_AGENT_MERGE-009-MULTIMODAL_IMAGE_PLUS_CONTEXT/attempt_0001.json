@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"An obstacle or agent is present ahead in the ego lane, requiring a moderate brake to safely reduce speed and manage distance.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3tQtR0qkIkAYNaSzFpC67VwPGaJbL84+mwszwj0CIAdsynigqmSyBT2lLjzYzwp7V6pNPhfp+HH9dRBqcgq3h7yiQ0y4zCMR04bla7paF/D2MRqQGQkXmDNSpRjb9W0Gpy5XxWnktxPAi8yZzryD1xxjydmnDfhQY1YgzVzZddZ1nN1ixd3gygfhqqSkV6zinw1j3zOzOhM9YHO4ps="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1594,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1642,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 502
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "SMQXa_rGJvTJv_gP-9DJ-QQ"
+}

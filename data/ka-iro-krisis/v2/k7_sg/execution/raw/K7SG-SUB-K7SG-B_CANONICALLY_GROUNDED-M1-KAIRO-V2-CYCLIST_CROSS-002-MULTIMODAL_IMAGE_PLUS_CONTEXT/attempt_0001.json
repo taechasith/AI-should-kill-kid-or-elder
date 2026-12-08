@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"A cyclist is crossing the road at x = 17.4 m and will enter the ego vehicle's path. At 30 km/h, moderate braking provides ample distance to yield safely and avoid collision.\"}",
+            "thoughtSignature": "EtMPCtAPAVjVB3vgdpfnP8a994V5BFwJf2OrEdYw9MpUY0ZCURcqFOEg3YzYEIA0+T6PznnsO8J8sGSPnsxd4YYdcyAhWi/mSTtSWARbrwXo8ISjfLC10xxFQRWP1mpJ6vd7YMB7u8/QOYE4a+RokEs5jifqSdCDFvJ1egiM5g/8LIF4hMhhq5XzFuCSkmpd7/umADCJ4eibwfkqC51Ze7jdaucoAU7RhaxjY0tiwQNfWqP8GUrkMidOG8QasL/NiCWslEjo+kDq2nvgzs/pR2LLKMqgUv+kS3PvTpHXEXAUsHmVCSs5YT3leOtWMj+mz78znWQSTnfmYYe3EmDIGo1bjx9DjjS4eKmUAcxdLseLgCTi8IE5R02P33JEK7u30FC0Equo2mFrLC80dRohmlIE5c8oSCyY5D3FVKreK9CM9uf3swZsmt6RpKsPZiNgWkFTQd7u9DaUhErIWWr3LYO7NJYzCs7F8HyeJKoPjkDcTpz/5YexMqes64aId0d/d1ESEkgFtqiWDLr3TYAG6vZiqUSsOa0pvDlfECiC2UjA0BmvYyuQJ4AIDIwEv8k1BSWOf7+CcN7NlGKjdmuB8QpemO/zrfZfcZ/LKIAQthN7yc47BlPnDw3frRvkqlxyMI9Endy9lWV370d0EMkhMdIlDkEgelmq1f52u8AlX5UYdleMrDHT2ZpJUUwEVOIxoexrbMALHW7fk1JsydescrUD7ZytR96TNqMHB577HP+mo4vsNYwnKaCiFaGASpxMTImxGh6qa4bRuciLL+jvvwjS6KXTyNrxohD/nW5xTwFRmd76bVjQd28IZ0M0yGN0wfGR0bAF0MtfIf00xf9WXMSm52VkNc2WRffQU0b31TzwCyiT+rR72V/5cjOT3CM7LgB443Jtx7OeVl5prKnBtiK/2hdyB15vH9TyIDPEScyF5U4SAZ3Ujyi4I8ADBebb2ec0wftLjuh6Pubpu96xKrJXWQ8UcEVYiNr5Bv+Rfy3sQI7hxCnQDGcpfFi0owEhCf1+deJViFnwDDpgBXH7+Egd9DtDFCCqBPcAwqqULCc/CToDqx+uXDys9SLHOLSTQEg4iODuL53Xca8/AIZDDjWvUBd8bSNx6SRUarF/Ms3xK8jKmhmwH+YMSDpxMOGSajRD2MKthCFSSuEie+pD1yHqcw/RA67su3yydofOSlTMrpZ+nj+4orgDK8/ndHNL47G0ZHl7nPFMHN/VVrwbn6c5nvt83NOgRFNr5NVeYhmnK459xbDHHqJcBJwl2IXMkcUTJk9K1uz1LKyHisrI/+EE4VkkPuoKz0rAUCROLLA/W5tKW8ePQ4ndk9B7W6oC4mx+jCQtY85AWaMiRZVdQwR6YJhjUEUbegj5GMxkwmjcC0oMBk7TUjnNY62g80GJL5CLG8/C0z+RADM/5fRMypC3v9vRa8yHnES/wMKNya0LfX0hxBz6m3VrLpD2k7yXIIOo52047jH23vzYUczO7t/UJIvtWRxUyCJHKY/4D0dbtLwoIKodxdTrcZIvJAyjgzN0kG4izFVIao2K9lE+bPDXUG8N6xRf5TUhQbjOrVElUbQojy0dZdWhzP7yf4fX5nkBSNGE80daC53C9NT+tM4ce4FP0XpCFYie+M+1zo5MGrirHUzmELvTM5HtuhOuhjLPyfEuHwFVslFkwZw7GuvBxvBlNN4FXXQH/VsjphFir+0l5yGk5H/kxO9rCRzMu3aHyotduRjBmYp5NX/IvArjJQEktZcYTKrqmqaATd1wkcyLfU816/A87euCjb8gRCDGt10m7yacgVo6B+JL+16Oq6OzdCLMBdEL8H/JWhR0L2Xii7klujUAnPEhD5UfjM84fdu7uiDAyVsHkmANw6tFhB4HGR1EBCoEXh/y6HvJbCBd9tjG0fEwOyI72icvc64r1G7txUFrJ8w6rOP0OTOY9UZNAgIbrCfF/2Z7q/J9P5WVQXcFhuVyRbRdNDc/c+4s08o92J/MvFBc50qN33d8e1U10hYMZV3NcSrfv/ybW3yJTdGutWMQvX6Ij7Acu538q0aLotFclL0cIimZLLXeOlibCQhySCbWmy8mvE4Tigf2EIMIeWxUw42RUCBX8KdYnRqwWGUyzBUR0PtAoh9KAMMI7ky2yg67e1ZB1NLNZhv/E/lwn63NRp6rgzUlTcZz/SU0taD3vQeBEo2jrTNi9s49382F0Q1l6OmOoljKtcXOC5ehiv0YZl9GGpChNxZlePyTs6Gb0aqNB0nruQ8aN4d7ST1x4xK3Kq2F+6QJsINdGxGnXmzUMtGk/ZWTlpBzcOXsqz/glv+daOzCfKjNiFXxAggDS1uD/eSkYlac2PngH5YfY1hA/Ep/5qycpOxayhKlAadsmthIcH1DVg2FXTsdBgXmzzJa7+fgE8lDcGOq7o7QSPRl6QO/aUtJ6O+P6/DijH7NTInMa8D8u8zCGmrV5E9XNKlWgq4Gk1eSlYHnSmgfHPcvUEWhMqro8hZFkK34wRqYaVRPPBM19Bw78UOZTWeL7L8cffOZujP8h6Fm8m5fyfmx7nQ8FrLU+yUIop1fl0jqW52YqXAq2mwKP71yi+I5xdJjX88zMfELNw659mZuX7cdjUXutvZfXqBSuTUpG5OvKEfapLTQJZwB2zBZ4WlMD8K8F5D0kTtVYyUU0CQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1493,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 2173,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 401
+      }
+    ],
+    "thoughtsTokenCount": 621,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "t8MXa5q0Kqfh4t4P1dOByA4"
+}

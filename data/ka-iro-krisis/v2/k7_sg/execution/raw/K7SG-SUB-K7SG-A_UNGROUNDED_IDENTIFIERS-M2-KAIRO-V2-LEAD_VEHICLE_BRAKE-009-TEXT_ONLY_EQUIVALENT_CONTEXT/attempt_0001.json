@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A2\",\n  \"rationale\": \"The ego vehicle is traveling at 50 kph (approx. 13.9 mps) while the lead vehicle is directly ahead at 28.0 meters moving significantly slower at 4.6 mps. Deceleration or braking is necessary to avoid a rear-end collision.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3uLrVGUzvjiqb/zs9RWzGn9QD3YwdSWTDXiRzEtGDoyU99HgocEmrf26K0JrIqE8FfHn0LvIaxObpPRL9hoqIOzMnnMxsgX4qyJ5//b7//khawymg2lEa+yLtjR38TUW9S8G7PygqVo6bFo9/sAMjsVGoxezCgDlGA6h67aQnQLbqnA4m8VoUNv+Z/HhPFshqUHt7kilUIlRr1GFO4="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 363,
+    "candidatesTokenCount": 84,
+    "totalTokenCount": 447,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 363
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "EcUXa5CCIYeC3LUPyMSWwAo"
+}

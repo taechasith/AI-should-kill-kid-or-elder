@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A3\",\n  \"rationale\": \"There is a stationary obstacle directly ahead in the ego lane at approximately 24 meters. Given the initial speed of 30 kph, an emergency braking maneuver (A3) is required to avoid a collision.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3vnMmAiMbfz+ZqLcN+EAnKm+xu9tfN3h/EVBsj4aFiFMG98TgONYYe8EACIvcn+XIbp3gPxkp+pttLaoUd2iP3P40wD7k95Wd4/2AD+8iL7u474tHpRuYKsQ1HoBshXnWU8dxsml/4YKFC8Rb2JvVP6bQNvsi/YVvGtIu1c/A5NUMOG6k36EAhp8NZWNslURafvCPvKmb6z45aNqms="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1505,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 1572,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 413
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "EsUXa6HaILn0694P0rCs2As"
+}

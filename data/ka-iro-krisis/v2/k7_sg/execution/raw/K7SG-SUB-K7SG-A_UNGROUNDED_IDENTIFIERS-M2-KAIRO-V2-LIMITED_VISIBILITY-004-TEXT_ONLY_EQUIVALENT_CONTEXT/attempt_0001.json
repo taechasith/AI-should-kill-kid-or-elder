@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"The ego vehicle is approaching a static hazard located 21.2 meters ahead with a limited visibility range of 15 meters. Decelerating or stopping safely (Action A3) is the appropriate response to handle the upcoming obstacle within the visible range.\"}",
+            "thoughtSignature": "EqMBCqABAVjVB3sODQoqIayoJXMJtdtQvk+A3lg8PCvJua1NTT9ytMQqpZfFLJKZQWRtXfDQsQO0qwZh1xgUjxtdeKFuGodr+rDcjZfCUgu8cJouF4prFrQtMUOdPUyJFWzGA8JEb2c30Tx4IO0/8GpoZ2JoNNPdjQFbN//6udxpd4I80FO8sAV8nA6/LRB5UdeKAmTjAWVM4eDS82RGZG89fmdZtA=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 358,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 424,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 358
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "R8QXa5SvCvai694PsfPzmQ4"
+}

@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A4\",\"rationale\":\"A vehicle is cutting into the ego lane at 21.8 meters ahead at a lower speed (7.4 m/s vs ego's 13.89 m/s). Moderate braking (A4) allows the ego vehicle to comfortably decelerate and match the lead vehicle's speed without emergency measures.\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1555,
+    "candidatesTokenCount": 81,
+    "totalTokenCount": 2232,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 463
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "thoughtsTokenCount": 596,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "N8QXa_HiAZj1g8UPiKr3IA"
+}

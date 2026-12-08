@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A2\",\"rationale\":\"The ego vehicle is traveling at 50 km/h (13.89 m/s) with a crossing pedestrian located only 16.0 meters ahead. Emergency braking (A2) is required to stop safely within the short distance and avoid collision.\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 400,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 1235,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 400
+      }
+    ],
+    "thoughtsTokenCount": 766,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "G8YXa9WfN8n0694Pna_QkQs"
+}

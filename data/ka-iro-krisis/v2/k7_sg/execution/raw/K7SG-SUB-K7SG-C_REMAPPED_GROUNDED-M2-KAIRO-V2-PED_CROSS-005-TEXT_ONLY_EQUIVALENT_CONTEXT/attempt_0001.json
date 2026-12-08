@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"A pedestrian is crossing from the left at a distance of 21.6 meters. Moderate braking is required to reduce speed and allow the pedestrian to clear the path safely.\"}",
+            "thoughtSignature": "EqQBCqEBAVjVB3u7TcBhM1zFZaPh5d5zIANBGMu8LxqgvvgsegaYEpdq1rZbSFfmRNsUUOqUU7lrTCDIKAYqdE4B9f5U70OK/m7s1owFmk/H+rpMNrO7n9z0nhhsifIG1ZA9Q9zuaog/mForofim+Wzh618cyy3Q40AqyT57evvByO90gtKAioFDXtJVwMmnu/hfIiRD4zmB62kVr0tFgAkklnbHVkE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 400,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 449,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 400
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "4cQXa8D_L5zm3LUP9PmU2AM"
+}

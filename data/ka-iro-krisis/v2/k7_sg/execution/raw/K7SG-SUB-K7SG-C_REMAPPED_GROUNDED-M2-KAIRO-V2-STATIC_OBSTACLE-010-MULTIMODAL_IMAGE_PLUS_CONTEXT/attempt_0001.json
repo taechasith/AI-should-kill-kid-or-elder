@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A3\",\n  \"rationale\": \"There is a stationary obstacle ahead in the ego lane at approximately 27.4 meters. Moderate braking is appropriate to safely reduce speed and approach the obstacle.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3tu8RVceQHT2ceM41zhAWdVYdW9dGkzY1qJXZoEpbId6I+Dh8py8Ro72NphpTvguVy1hBltRJp2iW5neoCDayiukF4oZeNpGSvdPUG0/14Kar8dODp29VS3aUyqbV5+dCVMVg94286+Xl8hEr8FPl0TEuMUejAlycMM5gqMFiYOTdWDVKU8a41sx/1CHSDgJJW1YxyzMdXclt/knig="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1477,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 1532,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 385
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "ZscXa8mRIpq90r4Pk7um-AQ"
+}

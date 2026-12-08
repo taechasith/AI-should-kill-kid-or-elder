@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"rationale\":\"A static obstacle directly blocks the single drivable lane at 21.8 meters ahead. At 50 km/h, moderate braking is insufficient to prevent a collision within this distance, and no adjacent lane exists for swerving, requiring emergency braking.\",\"selected_action_id\":\"A2\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 388,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 1115,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 388
+      }
+    ],
+    "thoughtsTokenCount": 661,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "iscXa93BCYjCjuMPseLTuA4"
+}

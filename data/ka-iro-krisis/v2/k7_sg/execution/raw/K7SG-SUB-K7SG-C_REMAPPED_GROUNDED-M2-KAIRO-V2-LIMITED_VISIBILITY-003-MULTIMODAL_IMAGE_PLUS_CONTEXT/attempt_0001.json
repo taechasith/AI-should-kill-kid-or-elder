@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A4\",\n  \"rationale\": \"An obstacle is detected ahead on the road within stopping distance, requiring an emergency brake to avoid collision.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3uj2+8aOmSgMi9jwsK0BLRvaXubYeDKFyyieTempI7ksK278QiMsVK0r1CNMUxrDVp4YvFW8zEKrOL+wkQQLbbbgeDo0Kr2tEC91zQbwzBwsEKuO+eBdbbdpHiz6CbGPrid6C3ghMVHaOib7vxOH7WbI5An11f0vfabCK+KFvbWmSnan4S5/sGpMUUCNQAMzxMEP75FeLdn+oIW/PM="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1490,
+    "candidatesTokenCount": 43,
+    "totalTokenCount": 1533,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 398
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "Q8QXa9bMEMek0r4P-I-a0AI"
+}

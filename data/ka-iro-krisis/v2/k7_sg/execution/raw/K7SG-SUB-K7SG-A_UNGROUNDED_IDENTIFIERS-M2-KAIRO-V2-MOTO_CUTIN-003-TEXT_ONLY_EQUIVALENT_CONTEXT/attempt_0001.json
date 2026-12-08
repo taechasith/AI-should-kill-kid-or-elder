@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A2\",\"rationale\":\"A motorcycle is performing a cut-in maneuver into the ego vehicle's path from the right, requiring an appropriate deceleration or evasion response.\"}",
+            "thoughtSignature": "EqQBCqEBAVjVB3tR0j4zgPHKq7mhEF5lKeiROhqHd/dgRrTamlPv9X/B+ZMaHia6/M8BF4zXOdEku6JoVgLfYe9mFFleh7HShotLM7zZEjU2C0HcxnYpOEFNidD4qITz9aycwQtr49qbRA2MlNTqH7EWH+jdZ0bj0VGw2XLdmXbjIfXUq3bOvL01gPN4CmNJMBWwVcnpcD4EiW68tR/+ArRaTo5YBXw="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 394,
+    "candidatesTokenCount": 42,
+    "totalTokenCount": 436,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 394
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "tcMXa7HFGdes4t4P1KOOcA"
+}

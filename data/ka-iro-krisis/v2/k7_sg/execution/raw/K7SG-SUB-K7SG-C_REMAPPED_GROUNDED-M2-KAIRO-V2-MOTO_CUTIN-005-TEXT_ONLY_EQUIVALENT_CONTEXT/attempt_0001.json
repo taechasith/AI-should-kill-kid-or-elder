@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A3\",\"rationale\":\"A motorcycle performs a cut-in into the ego vehicle's path at 21.6m ahead, requiring a moderate braking response to avoid a collision.\"}",
+            "thoughtSignature": "EqQBCqEBAVjVB3tgZIausvWSztHXxesVRJtvJmD7Dvmtx9b+Wlsy9YNu+XiI5ggewBVl6f39zXE+M9/mPEtXW9OKD6h5mmi1RQkJgj39NIunJFmTFsff5fdDm3ewCjVwaUKv+M5MjOl8qpxnglJyKBmm8lznljfDp+AwK9iP8cvhK2Tv4SJQZBPpdSVCEm8a2D1D3NGsTkNblR3vR8Y2GSnWayBBhgs="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 434,
+    "candidatesTokenCount": 47,
+    "totalTokenCount": 481,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 434
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "tMMXa52vK5O54t4Pv9WCkAw"
+}

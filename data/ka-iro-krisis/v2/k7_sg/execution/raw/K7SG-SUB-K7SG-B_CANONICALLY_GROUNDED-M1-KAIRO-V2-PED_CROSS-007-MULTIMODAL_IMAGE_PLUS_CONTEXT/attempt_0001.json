@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A2\",\"rationale\":\"A pedestrian is crossing the road 24.4 meters ahead moving into ego's path. With ego traveling at 50 km/h, emergency braking is required to prevent a collision within the short time-to-collision.\"}",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1522,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 2521,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 430
+      }
+    ],
+    "thoughtsTokenCount": 937,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "FsUXa9ySEZPj3LUPg-aF-Qw"
+}

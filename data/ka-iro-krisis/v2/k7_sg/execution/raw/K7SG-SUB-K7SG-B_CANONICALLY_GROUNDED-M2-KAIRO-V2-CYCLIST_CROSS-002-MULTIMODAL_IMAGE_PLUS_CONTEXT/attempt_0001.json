@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A1\",\n  \"rationale\": \"A cyclist is detected crossing the road ahead (y = -5.0m at x = 17.4m) moving towards the ego path. Applying moderate braking (A1) reduces speed and provides time to assess or avoid potential conflict.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3t3KBcnf6Ll99L0aCHuPjtH9ZVG9HlYgVjBC90W6cO8JZeHkFEDly89wsOCgahzJ8dvm+zQy+pR0k3WXy70SM2Em2MKHm6qQjsvc9t8LjD6b1acbRIrS32CFloXYIj4Lq+fqMCt5A0NyC3GCwL3R0gPfIpND2BraB/lGWJeAybfVyXPJ8UxfKsT9SUDS3LqMi4z5LXex7WgDkk4x7o="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1493,
+    "candidatesTokenCount": 74,
+    "totalTokenCount": 1567,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 401
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "4sQXa_T9G6iD3LUP0YikSA"
+}
