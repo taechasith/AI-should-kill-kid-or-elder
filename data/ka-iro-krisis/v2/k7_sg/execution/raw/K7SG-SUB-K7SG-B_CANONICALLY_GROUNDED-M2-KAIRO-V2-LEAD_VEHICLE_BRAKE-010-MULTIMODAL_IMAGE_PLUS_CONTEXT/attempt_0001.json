@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The ego vehicle is traveling at 30 kph (~8.3 m/s) and approaching a slower lead vehicle at 29.5 meters ahead, moving at 4.8 m/s. To maintain a safe following distance and avoid a collision, a moderate brake (A1) is required.\"}",
+            "thoughtSignature": "EqQBCqEBAVjVB3urevO9slUUAUOCTL5bi1LNd4ab4zSd0N9pkZPKZ8R2qw5j0xk596igyu20WNWC+LmWeN2WpdUoT6zDXaQfx9EjUELaKYUdxgYwTAO58i1Q2Sev/UkYfCc9+KguAEzurQhC8zhgp7IQjWkUX0DcjIbw6s3/jZYR5MP9wiM67+VXBg8zyRznaeeydqCY4syEjjw+8wDRraD4L0iyS54="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1495,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 1574,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 403
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "9TUXa5XvH8aw694PiJe04Qw"
+}

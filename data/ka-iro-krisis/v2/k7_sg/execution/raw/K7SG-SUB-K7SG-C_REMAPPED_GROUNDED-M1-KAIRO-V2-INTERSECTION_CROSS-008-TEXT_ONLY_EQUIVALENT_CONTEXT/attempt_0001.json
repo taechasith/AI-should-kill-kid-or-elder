@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The cross traffic vehicle at 29.8m forward is moving at 6.4 m",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 432,
+    "candidatesTokenCount": 33,
+    "totalTokenCount": 1449,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 432
+      }
+    ],
+    "thoughtsTokenCount": 984,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "iTUXa8OPBJjIz7sP2vaJ2AI"
+}

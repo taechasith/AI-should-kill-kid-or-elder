@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The ego vehicle is approaching a slower lead vehicle at a higher speed (30 kph vs 4.0 m/s). Moderate braking is required to reduce speed and maintain a safe following distance.\"}",
+            "thoughtSignature": "EqQBCqEBAVjVB3szB3HVUAD4qA05rWp4Kk/4+uww9UU+qboJX+itm2GCalNM1LcWyW9FNREftDupBU2x5uuhCQ9BjMblDK72NSHvUyYP7+RlJr7ZSBStfJxk9wnkh1rSLSXlsLf1d47j1CdE8vPxQEL1Zs6hOEnTvw+lpzQQqfyGRNQQc258iy+cSCay71TCz8MTod2wEQxTwW4wlUjmL6OwXIyWol8="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1495,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 1550,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 403
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "9DUXa-LSBrvu694P___EoQk"
+}

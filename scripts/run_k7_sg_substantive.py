@@ -19,14 +19,19 @@ def main():
  ap=argparse.ArgumentParser(); ap.add_argument('--dry-run',action='store_true'); ap.add_argument('--limit',type=int); args=ap.parse_args()
  gate=json.loads(GATE.read_text())
  if not args.dry_run and gate.get('status')!='READY_FOR_SUBSTANTIVE_EXECUTION': raise SystemExit('K7_SG_GATE_NOT_READY')
- rows=load_rows(); ledger=Ledger(OUT,max_transient_attempts=3); OUT.mkdir(parents=True,exist_ok=True); attempted=0
+ rows=load_rows(); ledger=Ledger(OUT,max_transient_attempts=3); OUT.mkdir(parents=True,exist_ok=True)
+ recovered=ledger.recover()
+ if recovered:
+  print(json.dumps({'recovered_observations':recovered,'recovery_policy':'NO_REPLAY_AMBIGUOUS'}),flush=True)
+ attempted=0
  for row in rows:
-  if ledger.terminal(row['observation_id']): continue
-  verify(row)
   if args.dry_run:
+   verify(row)
    attempted+=1
    if args.limit and attempted>=args.limit: break
    continue
+  if ledger.terminal(row['observation_id']): continue
+  verify(row)
   current=verify(row)
   while not ledger.terminal(row['observation_id']):
    ordinal=ledger.start({**row,'phase':'K7SG'})

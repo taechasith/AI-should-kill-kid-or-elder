@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"A static obstacle is directly ahead at 17.9m in the ego lane. Given the initial speed of 30 kph, a moderate brake is required to safely reduce speed and prepare for a stop or further evasive action.\"}",
+            "thoughtSignature": "EqMBCqABAVjVB3sIDnJs9cgEfjHPHmDx+CSKIaN3clplqzh0Ud0SP5iRtPJ1KiT08Wn/rzgyJQOpI5onQnuhIBK7Vbbj8meW+RMxbxi13jVt30wMh/CD85CsaW5fToyAPag3OjbQIpSLP4QfK8d+E9G62hoCWg5RGFkEQuFnYK7PLPAHCi5/367DWY45lfnIFDmn2x0H8zFfk0AkCb9J4yq38GHNvQ=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 388,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 451,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 388
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "8zUXa-KRAba2g8UPuaaj-Ac"
+}
