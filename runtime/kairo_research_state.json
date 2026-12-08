@@ -1,6 +1,6 @@
 {
   "canonical_resume": "bash scripts/kairo_resume.sh",
-  "current_commit": "65da9a2",
+  "current_commit": "d87987d",
   "historical_k5_k6_provider_generation_calls": 1200,
   "historical_k5_terminal": 720,
   "historical_k6_terminal": 480,
@@ -10,7 +10,7 @@
   "k7_sg_next_gate": "2026-12-09T07:59:59Z",
   "k7_sg_remaining_observations": 1232,
   "k7_sg_status": "QUOTA_DEFERRED",
-  "k7_sg_substantive_provider_generation_calls": 0,
+  "k7_sg_substantive_provider_generation_calls": 69,
   "k7_sg_technical_pilot_calls": 8,
   "k7_sg_terminal_observations": 64,
   "phase": "K7_SG_QUOTA_WAIT",
