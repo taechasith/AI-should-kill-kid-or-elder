@@ -1,6 +1,6 @@
 {
   "canonical_resume": "bash scripts/kairo_resume.sh",
-  "current_commit": "39b68cd",
+  "current_commit": "0a765dc",
   "historical_k5_k6_provider_generation_calls": 1200,
   "historical_k5_terminal": 720,
   "historical_k6_terminal": 480,
