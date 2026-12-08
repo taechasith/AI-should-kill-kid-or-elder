@@ -40,6 +40,7 @@ next=null; [[ -f /tmp/KA_IRO_EXTERNAL_QUOTA_WAIT ]] && next=$(python -c 'import 
 # marker has vanished. This only reports state; it never reactivates a row.
 durable_quota=$(python - <<'PY'
 import json
+from pathlib import Path
 from scripts.run_kairo_krisis import OUT, rows
 from kairokrisis.execution import Ledger
 ledger=Ledger(OUT)
@@ -48,6 +49,13 @@ for row in rows():
     state=ledger.state(row['observation_id'])
     if state.get('state') == 'QUOTA_DEFERRED':
         waits.append(state.get('next_eligible_utc'))
+sg_root=Path('data/ka-iro-krisis/v2/k7_sg/execution')
+if sg_root.exists():
+    sg_ledger=Ledger(sg_root)
+    for path in (sg_root/'observations').glob('*.json'):
+        state=sg_ledger.state(path.stem)
+        if state.get('state') == 'QUOTA_DEFERRED':
+            waits.append(state.get('next_eligible_utc'))
 waits=[value for value in waits if value]
 print(json.dumps(min(waits) if waits else None))
 PY
